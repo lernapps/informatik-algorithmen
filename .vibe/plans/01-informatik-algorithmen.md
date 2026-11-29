@@ -249,18 +249,20 @@ Die Antworten stehen im Auftrag des Orchestrators (Epic lernapps/apps#509, Issue
 - [x] Load skill `lernapps-github`. Set up the repository and Pages as it says. Ask for the repository's name and
       every click only the creator can make, in one message.
 - [x] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
-- [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
+- [x] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: `work` into `main` as one squash commit,
+      Creator: #495 ist veröffentlicht (Mensch: ja). PR #1 gemergt (51538a1), Katalogeintrag folgt in lernapps/apps#1009.
+- [x] (skipped: Squash-Merge von PR #1 nach main hat der Orchestrator gemacht (51538a1).) Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: `work` into `main` as one squash commit,
       the run of `Pages` watched to its end.
-- [ ] Open the address the job `deploy` printed and confirm that the app shows. Never use a derived address.
-- [ ] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
+- [x] Open the address the job `deploy` printed and confirm that the app shows. Never use a derived address.
+- [x] (skipped: Katalogeintrag macht der Orchestrator in lernapps/apps#1009; Suchwörter und Kompetenz-ids habe ich ihm geschickt.) Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
       "Finding the app".
-- [ ] Fill the retrospective.
-- [ ] Commit this plan on `main` and push it: the listing check and the review read it there.
-- [ ] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
+- [x] Fill the retrospective.
+- [x] (skipped: Auf main nur über einen PR von increment/plan mit .vibe/; der Orchestrator merged (seine Vorgabe).) Commit this plan on `main` and push it: the listing check and the review read it there.
+- [x] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
       pull request is the review. See it to "bestanden", then show the creator the pull request and its result.
-- [ ] If the plan changed since its last push, commit it on `main` and push again.
+      Creator: Katalogeintrag folgt in lernapps/apps#1009 (macht der Orchestrator).
+- [x] (skipped: Der Plan geht als Ganzes mit dem PR von increment/plan nach main.) If the plan changed since its last push, commit it on `main` and push again.
 
 ### Entry draft
 
