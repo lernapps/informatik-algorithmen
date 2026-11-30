@@ -81,6 +81,26 @@
       "competencies": [
         "struktogramm"
       ]
+    },
+    {
+      "path": "darstellen/programmablaufplan/",
+      "title": {
+        "de": "Programmablaufplan",
+        "en": "Flowchart"
+      },
+      "competencies": [
+        "programmablaufplan"
+      ]
+    },
+    {
+      "path": "darstellen/pseudocode/",
+      "title": {
+        "de": "Pseudocode",
+        "en": "Pseudocode"
+      },
+      "competencies": [
+        "pseudocode"
+      ]
     }
   ]
 }

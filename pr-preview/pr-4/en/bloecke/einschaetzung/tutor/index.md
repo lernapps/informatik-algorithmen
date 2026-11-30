@@ -57,6 +57,8 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 - no self-assessment
 - “Structogram”
+- “Flowchart”
+- “Pseudocode”
 
 ## The tasks of this self-assessment
 

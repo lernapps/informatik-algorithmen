@@ -57,6 +57,8 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 - keine Selbsteinschätzung
 - „Struktogramm“ · nicht abgefragt
+- „Programmablaufplan“ · nicht abgefragt
+- „Pseudocode“ · nicht abgefragt
 
 ## Die Aufgaben dieser Selbsteinschätzung
 
