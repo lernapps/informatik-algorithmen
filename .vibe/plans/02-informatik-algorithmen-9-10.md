@@ -222,7 +222,7 @@ links↔rechts, Schleife falsch geschachtelt, Parameter fest statt variabel), Vo
 - [x] Seite text/algorithmus-ausfuehren (algorithmus-ausfuehren): Spur von Kikos Zustand, Challenges vorhersage-1/2/3 (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)
 - [x] Seite text/quelltext-aendern (quelltext-aendern): lesen, kommentieren, ändern, Challenges aendern-1/2 (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)
 - [x] Seite text/programm-testen (programm-testen): Testfälle und Grenzfälle, Challenges testen-1/2 (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)
-- [ ] Recap-Seite variablen/das-brauchst-du (datentypen, rechnen-und-vergleichen, logische-verknuepfungen aus informatik-tabellen, verlinkt) (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)
+- [x] Recap-Seite variablen/das-brauchst-du (datentypen, rechnen-und-vergleichen, logische-verknuepfungen aus informatik-tabellen, verlinkt) (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)
 - [ ] Seite variablen/variable (variable): Kiste, Wertzuweisung, Wertetabelle, Challenges variable-1/2/3, tabelle-1/2 (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)
 - [ ] Seite variablen/unterprogramme (unterprogramme): BEFEHL/def, aufrufen, Challenge unterprogramm-1 (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)
 - [ ] Seite variablen/parameter (parameter): Parameter übergeben, Challenges parameter-1/2; Rückblick auf die App (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)

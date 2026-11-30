@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Variablen und Unterprogramme
+  en: Variables and subroutines
+summary:
+  de: "Du lässt Kiko mit Variablen zählen und rechnen, bringst ihm mit Unterprogrammen neue Befehle bei und gibst ihnen mit Parametern Werte mit."
+  en: "You let Kiko count and calculate with variables, teach it new commands with subroutines and give them values with parameters."
+pages: [das-brauchst-du]

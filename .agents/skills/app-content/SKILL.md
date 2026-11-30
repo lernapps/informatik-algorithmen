@@ -87,9 +87,12 @@ Kapitel 4 `text` · Von Blöcken zu Text (9-10, Klasse 9b)
   Challenges `kiko-testen-1`, `kiko-testen-2` (Test-Aufgaben: Programm gegeben, Lernende wählen das Rätsel mit
   „Mit diesem Rätsel testen“; keine Musterlösung, `scripts/challenges.ts` behandelt sie wie Vorhersagen)
 
-Kapitel 5 `variablen` (9-10): folgt (Plan 02); Kapitel 5 beginnt mit der Recap-Seite
-`das-brauchst-du` für `informatik/datentypen`, `informatik/rechnen-und-vergleichen`, `informatik/logische-verknuepfungen`
-(veröffentlicht in `informatik-tabellen`, Kapitel `werte`).
+Kapitel 5 `variablen` · Variablen und Unterprogramme (9-10, Klasse 9b)
+
+- Recap-Seite `src/variablen/das-brauchst-du.yaml` („Das brauchst du hier“, `recap: [informatik/datentypen,
+  informatik/rechnen-und-vergleichen, informatik/logische-verknuepfungen]`, geübt in `informatik-tabellen`, Kapitel
+  `werte`): je Kompetenz der Ich-kann-Satz der Karte und ein Kiko-Beispiel; eine Übung `datentyp-sensor`.
+- `variable`, `unterprogramme`, `parameter`: folgen (Plan 02).
 
 Kapitel 1–4: keine Recap-Seite und kein `ahead`; jede Voraussetzung liegt im Strang und kommt auf einer früheren Seite.
 
