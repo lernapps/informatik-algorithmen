@@ -69,6 +69,14 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 - “Changing source code”
 - “Testing a program”
 
+### Chapter “Variables and subroutines”
+
+- no self-assessment
+- “What you need here”
+- “Variable”
+- “Subroutines”
+- “Parameters”
+
 ## The tasks of this self-assessment
 
 - A1: exercise was-macht-das-programm of the page “Programming with blocks” (always the same task, on its page too: right may be remembered)

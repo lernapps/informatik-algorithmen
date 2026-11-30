@@ -69,6 +69,14 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - „Quelltext ändern“
 - „Programm testen“
 
+### Kapitel „Variablen und Unterprogramme“
+
+- keine Selbsteinschätzung
+- „Das brauchst du hier“
+- „Variable“
+- „Unterprogramme“
+- „Parameter“
+
 ## Die Aufgaben dieser Selbsteinschätzung
 
 - A1: Aufgabe was-macht-das-programm der Seite „Programmieren mit Blöcken“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

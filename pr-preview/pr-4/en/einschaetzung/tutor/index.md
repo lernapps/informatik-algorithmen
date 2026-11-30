@@ -69,6 +69,14 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 - “Changing source code” · not asked
 - “Testing a program” · not asked
 
+### Chapter “Variables and subroutines”
+
+- no self-assessment
+- “What you need here”
+- “Variable” · not asked
+- “Subroutines” · not asked
+- “Parameters” · not asked
+
 ## The tasks of this self-assessment
 
 - A1: exercise welche-sind-algorithmen of the page “What is an algorithm?” (always the same task, on its page too: right may be remembered)

@@ -69,6 +69,14 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - „Quelltext ändern“
 - „Programm testen“
 
+### Kapitel „Variablen und Unterprogramme“
+
+- keine Selbsteinschätzung
+- „Das brauchst du hier“
+- „Variable“
+- „Unterprogramme“
+- „Parameter“
+
 ## Die Aufgaben dieser Selbsteinschätzung
 
 - A1: Aufgabe welche-sind-algorithmen der Seite „Was ist ein Algorithmus?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
