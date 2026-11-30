@@ -58,15 +58,15 @@
 <ul>
 <li><strong>Ablaufverfolgung</strong>: Bei einer Ablaufverfolgung (auch Trace-Tabelle oder Schreibtischtest) führst du ein Programm von Hand aus. Nach jeder ausgeführten Programmzeile schreibst du in eine Zeile der Tabelle, wie Kiko jetzt steht.</li>
 </ul>
-<p>Bild: Python-Programm mit Zeilennummern: 1 for i in range(2):; 2 eingerückt vorwaerts(); 3 eingerückt rechts(). Bildunterschrift: Ein Programm mit Schleife. Kiko startet in (2, 2) und schaut im Bild nach rechts.</p>
+<p>Bild: Python-Programm mit Zeilennummern: 1 for i in range(2):; 2 eingerückt vorwaerts(); 3 eingerückt rechts(). Bildunterschrift: Ein Programm mit Schleife. Kiko startet in (2|2) und schaut im Bild nach rechts.</p>
 <p>Die Ablaufverfolgung dazu: Zeile 2 und 3 kommen zweimal vor.:</p>
 <ul>
-<li>Schritt | Programmzeile | Feld (Spalte, Zeile) | Blick im Bild</li>
-<li>0 | Start | (2, 2) | rechts</li>
-<li>1 | 2 | (3, 2) | rechts</li>
-<li>2 | 3 | (3, 2) | unten</li>
-<li>3 | 2 | (3, 3) | unten</li>
-<li>4 | 3 | (3, 3) | links</li>
+<li>Nr. | Zeile im Programm | Feld | Blick</li>
+<li>0 | Start | (2|2) | rechts</li>
+<li>1 | 2 | (3|2) | rechts</li>
+<li>2 | 3 | (3|2) | unten</li>
+<li>3 | 2 | (3|3) | unten</li>
+<li>4 | 3 | (3|3) | links</li>
 </ul>
 <p><strong>Merke: Merke</strong></p>
 <p>In einer Schleife kommt dieselbe Programmzeile mehrmals in die Tabelle. Eine Drehung ändert nur den Blick, nie das Feld. Eine Bedingung wie „wand_voraus()“ prüfst du genau in dem Schritt, in dem sie dran ist.</p>
@@ -110,24 +110,24 @@
 <li>Aufgabe: Jona hat seine Tabelle bis Schritt 2 ausgefüllt. Was gehört in Schritt 3, zur Programmzeile 3?</li>
 <li>Antwortformat: eine Antwort wählen</li>
 <li>Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):<ul>
-<li>✓ (4, 5), Blick nach oben – Kiko dreht sich auf der Stelle. Wer nach rechts schaut und sich links dreht, schaut nach oben.</li>
-<li>✗ (4, 4), Blick nach oben – Beim Drehen bleibt Kiko auf seinem Feld. Erst Zeile 4 bringt ihn nach (4, 4).</li>
-<li>✗ (4, 5), Blick nach unten – Das wäre eine Drehung nach rechts. „links()“ dreht aus Kikos Sicht nach links.</li>
-<li>✗ (5, 5), Blick nach rechts – Zeile 3 ist kein „vorwaerts()“, sondern eine Drehung.</li>
+<li>✓ (4|5), Blick nach oben – Kiko dreht sich auf der Stelle. Wer nach rechts schaut und sich links dreht, schaut nach oben.</li>
+<li>✗ (4|4), Blick nach oben – Beim Drehen bleibt Kiko auf seinem Feld. Erst Zeile 4 bringt ihn nach (4|4).</li>
+<li>✗ (4|5), Blick nach unten – Das wäre eine Drehung nach rechts. „links()“ dreht aus Kikos Sicht nach links.</li>
+<li>✗ (5|5), Blick nach rechts – Zeile 3 ist kein „vorwaerts()“, sondern eine Drehung.</li>
 </ul>
 </li>
-<li>Lösung: (4, 5), Blick nach oben</li>
+<li>Lösung: (4|5), Blick nach oben</li>
 <li>Erklärung: Nach jeder Programmzeile schreibt Jona auf, wo Kiko steht und wohin er schaut.</li>
 <li>Link: <a href="../?via=tutor#naechste-tabellenzeile">../?via=tutor#naechste-tabellenzeile</a></li>
 </ul>
 <h3>Aufgabe fehler-in-der-tabelle</h3>
 <ul>
-<li>Aufgabe: Kiko startet in (2, 2) und schaut im Bild nach rechts. In welchem Schritt hat Jona sich vertan?</li>
+<li>Aufgabe: Kiko startet in (2|2) und schaut im Bild nach rechts. In welchem Schritt hat Jona sich vertan?</li>
 <li>Antwortformat: eine Zahl eintippen</li>
 <li>Lösung: 3</li>
-<li>Erklärung: Kiko schaut nach unten, also führt „vorwaerts()“ in Schritt 3 nach (3, 3), nicht nach rechts.</li>
+<li>Erklärung: Kiko schaut nach unten, also führt „vorwaerts()“ in Schritt 3 nach (3|3), nicht nach rechts.</li>
 <li>Typische Fehler und was die App sagt:<ul>
-<li>2: Schritt 2 stimmt. Bei „rechts()“ bleibt Kiko auf (3, 2) und schaut danach nach unten.</li>
+<li>2: Schritt 2 stimmt. Bei „rechts()“ bleibt Kiko auf (3|2) und schaut danach nach unten.</li>
 <li>4: Schritt 4 folgt nur aus dem Fehler davor. Wo ging es zum ersten Mal schief?</li>
 </ul>
 </li>
@@ -138,7 +138,7 @@
 <li>Aufgabe: Kiko schaut im Bild nach rechts und führt das Programm aus. Auf welchem Feld endet er?</li>
 <li>Antwortformat: eine Antwort wählen</li>
 <li>Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):<ul>
-<li>✓ Feld A – Richtig: bis vor die Wand nach (6, 4), rechts drehen, also nach unten, dann ein Feld nach (6, 5).</li>
+<li>✓ Feld A – Richtig: bis vor die Wand nach (6|4), rechts drehen, also nach unten, dann ein Feld nach (6|5).</li>
 <li>✗ Feld B – Du hast links gedreht. Wer nach rechts schaut und sich rechts dreht, schaut nach unten.</li>
 <li>✗ Feld C – Die Schleife läuft, bis eine Wand voraus ist. Kiko geht also bis Spalte 6, nicht nur bis 5.</li>
 <li>✗ Feld D – Zeile 4 läuft auch noch, einmal, nach der Drehung.</li>

@@ -58,15 +58,15 @@
 <ul>
 <li><strong>trace table</strong>: In a trace table you run a program by hand. After each program line that runs, you write in one row of the table how Kiko is now.</li>
 </ul>
-<p>Picture: Python program with line numbers: 1 for i in range(2):; 2 indented forward(); 3 indented right(). Caption: A program with a loop. Kiko starts at (2, 2) and faces right on the board.</p>
+<p>Picture: Python program with line numbers: 1 for i in range(2):; 2 indented forward(); 3 indented right(). Caption: A program with a loop. Kiko starts at (2|2) and faces right on the board.</p>
 <p>Its trace table: lines 2 and 3 appear twice.:</p>
 <ul>
-<li>Step | Program line | Square (column, row) | Facing on the board</li>
-<li>0 | start | (2, 2) | right</li>
-<li>1 | 2 | (3, 2) | right</li>
-<li>2 | 3 | (3, 2) | down</li>
-<li>3 | 2 | (3, 3) | down</li>
-<li>4 | 3 | (3, 3) | left</li>
+<li>No. | Line | Square | Facing</li>
+<li>0 | start | (2|2) | right</li>
+<li>1 | 2 | (3|2) | right</li>
+<li>2 | 3 | (3|2) | down</li>
+<li>3 | 2 | (3|3) | down</li>
+<li>4 | 3 | (3|3) | left</li>
 </ul>
 <p><strong>Remember: Remember</strong></p>
 <p>In a loop the same program line appears in the table several times. A turn only changes the facing, never the square. A condition like “wall_ahead()” is checked exactly in the step where it comes up.</p>
@@ -110,24 +110,24 @@
 <li>Task: Jona has filled in his table up to step 2. What belongs in step 3, for program line 3?</li>
 <li>Answer format: choose one answer</li>
 <li>Choices (✓ right, ✗ wrong, with the app&#39;s message):<ul>
-<li>✓ (4, 5), facing up – Kiko turns on the spot. Facing right and turning left, it faces up.</li>
-<li>✗ (4, 4), facing up – When turning, Kiko stays on its square. Only line 4 takes it to (4, 4).</li>
-<li>✗ (4, 5), facing down – That would be a right turn. “left()” turns left from Kiko&#39;s point of view.</li>
-<li>✗ (5, 5), facing right – Line 3 is not “forward()” but a turn.</li>
+<li>✓ (4|5), facing up – Kiko turns on the spot. Facing right and turning left, it faces up.</li>
+<li>✗ (4|4), facing up – When turning, Kiko stays on its square. Only line 4 takes it to (4|4).</li>
+<li>✗ (4|5), facing down – That would be a right turn. “left()” turns left from Kiko&#39;s point of view.</li>
+<li>✗ (5|5), facing right – Line 3 is not “forward()” but a turn.</li>
 </ul>
 </li>
-<li>Solution: (4, 5), facing up</li>
+<li>Solution: (4|5), facing up</li>
 <li>Explanation: After each program line Jona writes down where Kiko is and which way it faces.</li>
 <li>Link: <a href="../?via=tutor#naechste-tabellenzeile">../?via=tutor#naechste-tabellenzeile</a></li>
 </ul>
 <h3>Exercise fehler-in-der-tabelle</h3>
 <ul>
-<li>Task: Kiko starts at (2, 2) and faces right on the board. In which step did Jona make a mistake?</li>
+<li>Task: Kiko starts at (2|2) and faces right on the board. In which step did Jona make a mistake?</li>
 <li>Answer format: type a number</li>
 <li>Solution: 3</li>
-<li>Explanation: Kiko faces down, so “forward()” in step 3 leads to (3, 3), not to the right.</li>
+<li>Explanation: Kiko faces down, so “forward()” in step 3 leads to (3|3), not to the right.</li>
 <li>Typical mistakes and what the app says:<ul>
-<li>2: Step 2 is right. With “right()” Kiko stays on (3, 2) and then faces down.</li>
+<li>2: Step 2 is right. With “right()” Kiko stays on (3|2) and then faces down.</li>
 <li>4: Step 4 only follows from the mistake before it. Where did it first go wrong?</li>
 </ul>
 </li>
@@ -138,7 +138,7 @@
 <li>Task: Kiko faces right on the board and runs the program. Which square does it end on?</li>
 <li>Answer format: choose one answer</li>
 <li>Choices (✓ right, ✗ wrong, with the app&#39;s message):<ul>
-<li>✓ Square A – Right: up to the wall at (6, 4), turn right, so down, then one square to (6, 5).</li>
+<li>✓ Square A – Right: up to the wall at (6|4), turn right, so down, then one square to (6|5).</li>
 <li>✗ Square B – You turned left. Facing right and turning right, Kiko faces down.</li>
 <li>✗ Square C – The loop runs until there is a wall ahead. So Kiko goes up to column 6, not just 5.</li>
 <li>✗ Square D – Line 4 runs too, once, after the turn.</li>

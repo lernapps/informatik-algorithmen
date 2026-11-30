@@ -55,15 +55,15 @@ Running a program by hand: writing down line by line in a trace table where Kiko
 
 - **trace table**: In a trace table you run a program by hand. After each program line that runs, you write in one row of the table how Kiko is now.
 
-Picture: Python program with line numbers: 1 for i in range(2):; 2 indented forward(); 3 indented right(). Caption: A program with a loop. Kiko starts at (2, 2) and faces right on the board.
+Picture: Python program with line numbers: 1 for i in range(2):; 2 indented forward(); 3 indented right(). Caption: A program with a loop. Kiko starts at (2|2) and faces right on the board.
 
 Its trace table: lines 2 and 3 appear twice.:
-- Step | Program line | Square (column, row) | Facing on the board
-- 0 | start | (2, 2) | right
-- 1 | 2 | (3, 2) | right
-- 2 | 3 | (3, 2) | down
-- 3 | 2 | (3, 3) | down
-- 4 | 3 | (3, 3) | left
+- No. | Line | Square | Facing
+- 0 | start | (2|2) | right
+- 1 | 2 | (3|2) | right
+- 2 | 3 | (3|2) | down
+- 3 | 2 | (3|3) | down
+- 4 | 3 | (3|3) | left
 
 **Remember: Remember**
 
@@ -112,22 +112,22 @@ You can now run a program by hand. **Selin** writes: “I found a program from l
 - Task: Jona has filled in his table up to step 2. What belongs in step 3, for program line 3?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ (4, 5), facing up – Kiko turns on the spot. Facing right and turning left, it faces up.
-  - ✗ (4, 4), facing up – When turning, Kiko stays on its square. Only line 4 takes it to (4, 4).
-  - ✗ (4, 5), facing down – That would be a right turn. “left()” turns left from Kiko's point of view.
-  - ✗ (5, 5), facing right – Line 3 is not “forward()” but a turn.
-- Solution: (4, 5), facing up
+  - ✓ (4|5), facing up – Kiko turns on the spot. Facing right and turning left, it faces up.
+  - ✗ (4|4), facing up – When turning, Kiko stays on its square. Only line 4 takes it to (4|4).
+  - ✗ (4|5), facing down – That would be a right turn. “left()” turns left from Kiko's point of view.
+  - ✗ (5|5), facing right – Line 3 is not “forward()” but a turn.
+- Solution: (4|5), facing up
 - Explanation: After each program line Jona writes down where Kiko is and which way it faces.
 - Link: [../?via=tutor#naechste-tabellenzeile](../?via=tutor#naechste-tabellenzeile)
 
 ### Exercise fehler-in-der-tabelle
 
-- Task: Kiko starts at (2, 2) and faces right on the board. In which step did Jona make a mistake?
+- Task: Kiko starts at (2|2) and faces right on the board. In which step did Jona make a mistake?
 - Answer format: type a number
 - Solution: 3
-- Explanation: Kiko faces down, so “forward()” in step 3 leads to (3, 3), not to the right.
+- Explanation: Kiko faces down, so “forward()” in step 3 leads to (3|3), not to the right.
 - Typical mistakes and what the app says:
-  - 2: Step 2 is right. With “right()” Kiko stays on (3, 2) and then faces down.
+  - 2: Step 2 is right. With “right()” Kiko stays on (3|2) and then faces down.
   - 4: Step 4 only follows from the mistake before it. Where did it first go wrong?
 - Link: [../?via=tutor#fehler-in-der-tabelle](../?via=tutor#fehler-in-der-tabelle)
 
@@ -136,7 +136,7 @@ You can now run a program by hand. **Selin** writes: “I found a program from l
 - Task: Kiko faces right on the board and runs the program. Which square does it end on?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Square A – Right: up to the wall at (6, 4), turn right, so down, then one square to (6, 5).
+  - ✓ Square A – Right: up to the wall at (6|4), turn right, so down, then one square to (6|5).
   - ✗ Square B – You turned left. Facing right and turning right, Kiko faces down.
   - ✗ Square C – The loop runs until there is a wall ahead. So Kiko goes up to column 6, not just 5.
   - ✗ Square D – Line 4 runs too, once, after the turn.

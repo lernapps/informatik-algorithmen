@@ -55,12 +55,19 @@ The same program as blocks, structogram, flowchart and pseudocode: from one form
 
 - **representation**: A representation is one way of writing down an algorithm, for example as a structogram. Converting means putting it into another form without changing the order, the nesting or the conditions.
 
-Each building block in each representation:
-- Building block | Structogram | Flowchart | Pseudocode
-- instruction | box | rectangle | one line
-- count-controlled loop | bar, “repeat 3 times” at the top | two loop limits | REPEAT 3 TIMES … END REPEAT
-- condition-controlled loop | bar, “while …” at the top | diamond with an arrow back | WHILE … DO … END WHILE
-- selection | box with two triangles | diamond, paths for yes and no | IF … THEN … ELSE … END IF
+Each building block in a structogram and in a flowchart:
+- Building block | Structo­gram | Flowchart
+- instruction | box | rectangle
+- count-­controlled loop | bar, “repeat 3 times” at the top | two loop limits
+- condition-­controlled loop | bar, “while …” at the top | diamond with an arrow back
+- selection | box with two triangles | diamond, paths for yes and no
+
+Each building block in pseudocode:
+- Building block | Pseudocode
+- instruction | one line
+- count-controlled loop | REPEAT 3 TIMES … END REPEAT
+- condition-controlled loop | WHILE … DO … END WHILE
+- selection | IF … THEN … ELSE … END IF
 
 **Remember: Remember**
 

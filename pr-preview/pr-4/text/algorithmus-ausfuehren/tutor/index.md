@@ -55,15 +55,15 @@ Ein Programm von Hand ausführen: Zeile für Zeile in einer Ablaufverfolgung auf
 
 - **Ablaufverfolgung**: Bei einer Ablaufverfolgung (auch Trace-Tabelle oder Schreibtischtest) führst du ein Programm von Hand aus. Nach jeder ausgeführten Programmzeile schreibst du in eine Zeile der Tabelle, wie Kiko jetzt steht.
 
-Bild: Python-Programm mit Zeilennummern: 1 for i in range(2):; 2 eingerückt vorwaerts(); 3 eingerückt rechts(). Bildunterschrift: Ein Programm mit Schleife. Kiko startet in (2, 2) und schaut im Bild nach rechts.
+Bild: Python-Programm mit Zeilennummern: 1 for i in range(2):; 2 eingerückt vorwaerts(); 3 eingerückt rechts(). Bildunterschrift: Ein Programm mit Schleife. Kiko startet in (2|2) und schaut im Bild nach rechts.
 
 Die Ablaufverfolgung dazu: Zeile 2 und 3 kommen zweimal vor.:
-- Schritt | Programmzeile | Feld (Spalte, Zeile) | Blick im Bild
-- 0 | Start | (2, 2) | rechts
-- 1 | 2 | (3, 2) | rechts
-- 2 | 3 | (3, 2) | unten
-- 3 | 2 | (3, 3) | unten
-- 4 | 3 | (3, 3) | links
+- Nr. | Zeile im Programm | Feld | Blick
+- 0 | Start | (2|2) | rechts
+- 1 | 2 | (3|2) | rechts
+- 2 | 3 | (3|2) | unten
+- 3 | 2 | (3|3) | unten
+- 4 | 3 | (3|3) | links
 
 **Merke: Merke**
 
@@ -112,22 +112,22 @@ Du kannst jetzt ein Programm von Hand ausführen. **Selin** schreibt: „Ich hab
 - Aufgabe: Jona hat seine Tabelle bis Schritt 2 ausgefüllt. Was gehört in Schritt 3, zur Programmzeile 3?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ (4, 5), Blick nach oben – Kiko dreht sich auf der Stelle. Wer nach rechts schaut und sich links dreht, schaut nach oben.
-  - ✗ (4, 4), Blick nach oben – Beim Drehen bleibt Kiko auf seinem Feld. Erst Zeile 4 bringt ihn nach (4, 4).
-  - ✗ (4, 5), Blick nach unten – Das wäre eine Drehung nach rechts. „links()“ dreht aus Kikos Sicht nach links.
-  - ✗ (5, 5), Blick nach rechts – Zeile 3 ist kein „vorwaerts()“, sondern eine Drehung.
-- Lösung: (4, 5), Blick nach oben
+  - ✓ (4|5), Blick nach oben – Kiko dreht sich auf der Stelle. Wer nach rechts schaut und sich links dreht, schaut nach oben.
+  - ✗ (4|4), Blick nach oben – Beim Drehen bleibt Kiko auf seinem Feld. Erst Zeile 4 bringt ihn nach (4|4).
+  - ✗ (4|5), Blick nach unten – Das wäre eine Drehung nach rechts. „links()“ dreht aus Kikos Sicht nach links.
+  - ✗ (5|5), Blick nach rechts – Zeile 3 ist kein „vorwaerts()“, sondern eine Drehung.
+- Lösung: (4|5), Blick nach oben
 - Erklärung: Nach jeder Programmzeile schreibt Jona auf, wo Kiko steht und wohin er schaut.
 - Link: [../?via=tutor#naechste-tabellenzeile](../?via=tutor#naechste-tabellenzeile)
 
 ### Aufgabe fehler-in-der-tabelle
 
-- Aufgabe: Kiko startet in (2, 2) und schaut im Bild nach rechts. In welchem Schritt hat Jona sich vertan?
+- Aufgabe: Kiko startet in (2|2) und schaut im Bild nach rechts. In welchem Schritt hat Jona sich vertan?
 - Antwortformat: eine Zahl eintippen
 - Lösung: 3
-- Erklärung: Kiko schaut nach unten, also führt „vorwaerts()“ in Schritt 3 nach (3, 3), nicht nach rechts.
+- Erklärung: Kiko schaut nach unten, also führt „vorwaerts()“ in Schritt 3 nach (3|3), nicht nach rechts.
 - Typische Fehler und was die App sagt:
-  - 2: Schritt 2 stimmt. Bei „rechts()“ bleibt Kiko auf (3, 2) und schaut danach nach unten.
+  - 2: Schritt 2 stimmt. Bei „rechts()“ bleibt Kiko auf (3|2) und schaut danach nach unten.
   - 4: Schritt 4 folgt nur aus dem Fehler davor. Wo ging es zum ersten Mal schief?
 - Link: [../?via=tutor#fehler-in-der-tabelle](../?via=tutor#fehler-in-der-tabelle)
 
@@ -136,7 +136,7 @@ Du kannst jetzt ein Programm von Hand ausführen. **Selin** schreibt: „Ich hab
 - Aufgabe: Kiko schaut im Bild nach rechts und führt das Programm aus. Auf welchem Feld endet er?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Feld A – Richtig: bis vor die Wand nach (6, 4), rechts drehen, also nach unten, dann ein Feld nach (6, 5).
+  - ✓ Feld A – Richtig: bis vor die Wand nach (6|4), rechts drehen, also nach unten, dann ein Feld nach (6|5).
   - ✗ Feld B – Du hast links gedreht. Wer nach rechts schaut und sich rechts dreht, schaut nach unten.
   - ✗ Feld C – Die Schleife läuft, bis eine Wand voraus ist. Kiko geht also bis Spalte 6, nicht nur bis 5.
   - ✗ Feld D – Zeile 4 läuft auch noch, einmal, nach der Drehung.

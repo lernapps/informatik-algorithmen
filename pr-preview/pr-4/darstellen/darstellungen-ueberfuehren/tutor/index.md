@@ -55,12 +55,19 @@ Dasselbe Programm als Blöcke, Struktogramm, Programmablaufplan und Pseudocode: 
 
 - **Darstellungsform**: Eine Darstellungsform ist eine Art, einen Algorithmus aufzuschreiben, zum Beispiel als Struktogramm. Überführen heißt: in eine andere Form bringen, ohne Reihenfolge, Schachtelung oder Bedingungen zu ändern.
 
-Jeder Baustein in jeder Darstellungsform:
-- Baustein | Struktogramm | Programmablaufplan | Pseudocode
-- Anweisung | Kasten | Rechteck | eine Zeile
-- Zählschleife | Balken, oben „wiederhole 3 mal“ | zwei Schleifenbegrenzungen | WIEDERHOLE 3 MAL … ENDE WIEDERHOLE
-- bedingte Wiederholung | Balken, oben „solange …“ | Raute mit Pfeil zurück | SOLANGE … TUE … ENDE SOLANGE
-- Verzweigung | Kasten mit zwei Dreiecken | Raute, Wege für ja und nein | WENN … DANN … SONST … ENDE WENN
+Jeder Baustein im Struktogramm und im Programmablaufplan:
+- Baustein | Strukto­gramm | Programm­ablauf­plan
+- An­weisung | Kasten | Rechteck
+- Zähl­schleife | Balken, oben „wiederhole 3 mal“ | zwei Schleifen­begren­zungen
+- bedingte Wieder­holung | Balken, oben „solange …“ | Raute mit Pfeil zurück
+- Ver­zweigung | Kasten mit zwei Dreiecken | Raute, Wege für ja und nein
+
+Jeder Baustein im Pseudocode:
+- Baustein | Pseudocode
+- An­weisung | eine Zeile
+- Zähl­schleife | WIEDERHOLE 3 MAL … ENDE WIEDERHOLE
+- bedingte Wiederholung | SOLANGE … TUE … ENDE SOLANGE
+- Ver­zweigung | WENN … DANN … SONST … ENDE WENN
 
 **Merke: Merke**
 
