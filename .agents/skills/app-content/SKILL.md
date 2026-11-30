@@ -66,7 +66,15 @@ Kapitel 3 `darstellen` · Algorithmen aufschreiben (9-10, Klasse 9b)
   `wo-steht-die-schleife`, `pap-zu-struktogramm`, `struktogramm-zu-pseudocode`, `ende-zeilen`,
   `verbessern-ist-nicht-ueberfuehren` · Challenges `kiko-ueberfuehren-1`, `kiko-ueberfuehren-2` (beide Vorhersage)
 
-Kapitel 4 `text` und Kapitel 5 `variablen` (9-10): folgen (Plan 02); Kapitel 5 beginnt mit der Recap-Seite
+Kapitel 4 `text` · Von Blöcken zu Text (9-10, Klasse 9b)
+
+- `textbasierte-programmierung` · „Ich kann ein Programm als Text in einer Programmiersprache schreiben.“ ·
+  `src/text/textbasierte-programmierung.yaml` · Tabelle Block → Python · Übungen `woran-erkennt-python`,
+  `fehler-zeile`, `einrueckung-zaehlen`, `block-zu-python`, `klammern-beim-sensor` · Challenges `kiko-text-1`,
+  `kiko-text-2` (Turtle), `kiko-ueberfuehren-3` (Struktogramm → Python)
+- `algorithmus-ausfuehren`, `quelltext-aendern`, `programm-testen`: folgen (Plan 02).
+
+Kapitel 5 `variablen` (9-10): folgt (Plan 02); Kapitel 5 beginnt mit der Recap-Seite
 `das-brauchst-du` für `informatik/datentypen`, `informatik/rechnen-und-vergleichen`, `informatik/logische-verknuepfungen`
 (veröffentlicht in `informatik-tabellen`, Kapitel `werte`).
 
@@ -291,3 +299,8 @@ Kapitel 1–4: keine Recap-Seite und kein `ahead`; jede Voraussetzung liegt im S
 - Eine Zuordnung, deren linke Seite die Liste darüber wörtlich wiederholt, ist nur Abhaken: links eine Situation,
   rechts die Form oder der Begriff.
 - Eine Übung zu Verschachtelung braucht vorher auf der Seite ein Bild mit Kästen ineinander.
+- Kein Inline-Code mit Backticks in Texten (der Build lehnt ihn ab): Python-Namen in Anführungszeichen,
+  „vorwaerts()“ bzw. “forward()”, oder in einer Tabelle.
+- Ein Wert mit „: “ (Doppelpunkt und Leerzeichen) steht in Anführungszeichen, sonst bricht das YAML.
+- Die Werkstatt meldet fehlende Klammern als Fehler („Hinter wand_voraus fehlen die Klammern“), echtes Python nicht:
+  Eine Aufgabe zu Python-Fallen sagt, ob sie die Werkstatt oder echtes Python meint.

@@ -18,7 +18,7 @@ intro:
     Kiko's programs as structograms, flowcharts, pseudocode and Python text, test them and rebuild them with variables
     and subroutines.
 languages: [de, en]
-chapters: [algorithmen, bloecke, darstellen]
+chapters: [algorithmen, bloecke, darstellen, text]
 sources:
   - title:
       de: "Gesellschaft für Informatik: Bildungsstandards Informatik für die Sekundarstufe I (2025), Abschnitt 5.2 Algorithmen"

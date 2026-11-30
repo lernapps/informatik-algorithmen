@@ -1531,6 +1531,117 @@
           }
         ]
       }
+    },
+    "text-einstieg-bloecke": {
+      "als": "bloecke",
+      "title": {
+        "de": "Das Programm als Blöcke",
+        "en": "The program as blocks"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 3
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              },
+              {
+                "s": "cmd",
+                "name": "links",
+                "args": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "text-einstieg": {
+      "als": "python",
+      "title": {
+        "de": "Dasselbe Programm als Python-Text",
+        "en": "The same program as Python text"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 3
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              },
+              {
+                "s": "cmd",
+                "name": "links",
+                "args": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "text-fehler": {
+      "als": "python",
+      "title": {
+        "de": "Bens Python-Programm",
+        "en": "Ben's Python program"
+      },
+      "texte": {
+        "de": ["for i in range(2):", "    vorwaerts()", "    links", "vorwaerts()"],
+        "en": ["for i in range(2):", "    forward()", "    left", "forward()"]
+      }
+    },
+    "text-einrueckung": {
+      "als": "python",
+      "title": {
+        "de": "Ein Python-Programm",
+        "en": "A Python program"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 3
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              },
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              }
+            ]
+          },
+          {
+            "s": "cmd",
+            "name": "links",
+            "args": []
+          },
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          }
+        ]
+      }
     }
   }
 }
