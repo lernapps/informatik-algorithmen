@@ -102,6 +102,17 @@
         "C": [3, 4],
         "D": [2, 5]
       }
+    },
+    "pap-wo": {
+      "title": "Spielfeld mit Kiko und vier markierten Feldern A bis D",
+      "map": ["#######", "#.....#", "#.....#", "#S....#", "#.....#", "#.....#", "#######"],
+      "facing": "east",
+      "marks": {
+        "A": [6, 6],
+        "B": [3, 2],
+        "C": [6, 2],
+        "D": [6, 3]
+      }
     }
   },
   "programme": {
@@ -765,6 +776,305 @@
               {
                 "s": "cmd",
                 "name": "links",
+                "args": []
+              },
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "pap-einstieg-bloecke": {
+      "als": "bloecke",
+      "title": {
+        "de": "Ein Programm mit solange-Schleife als Blöcke",
+        "en": "A program with a while loop as blocks"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "while",
+            "cond": {
+              "e": "not",
+              "a": {
+                "e": "sense",
+                "name": "wand-voraus",
+                "args": []
+              }
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              }
+            ]
+          },
+          {
+            "s": "cmd",
+            "name": "rechts",
+            "args": []
+          }
+        ]
+      }
+    },
+    "pap-einstieg": {
+      "als": "pap",
+      "title": {
+        "de": "Ein Programmablaufplan mit Schleife",
+        "en": "A flowchart with a loop"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "while",
+            "cond": {
+              "e": "not",
+              "a": {
+                "e": "sense",
+                "name": "wand-voraus",
+                "args": []
+              }
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              }
+            ]
+          },
+          {
+            "s": "cmd",
+            "name": "rechts",
+            "args": []
+          }
+        ]
+      }
+    },
+    "pap-bausteine": {
+      "als": "pap",
+      "title": {
+        "de": "Ein Programmablaufplan mit allen Symbolen",
+        "en": "A flowchart with all symbols"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          },
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 3
+            },
+            "body": [
+              {
+                "s": "if",
+                "cond": {
+                  "e": "sense",
+                  "name": "wand-voraus",
+                  "args": []
+                },
+                "then": [
+                  {
+                    "s": "cmd",
+                    "name": "links",
+                    "args": []
+                  }
+                ],
+                "else": [
+                  {
+                    "s": "cmd",
+                    "name": "vorwaerts",
+                    "args": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "pap-wo": {
+      "als": "pap",
+      "title": {
+        "de": "Ein Programmablaufplan für Kiko",
+        "en": "A flowchart for Kiko"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "while",
+            "cond": {
+              "e": "not",
+              "a": {
+                "e": "sense",
+                "name": "wand-voraus",
+                "args": []
+              }
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              }
+            ]
+          },
+          {
+            "s": "cmd",
+            "name": "links",
+            "args": []
+          },
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          },
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          }
+        ]
+      }
+    },
+    "pap-passt-bloecke": {
+      "als": "bloecke",
+      "title": {
+        "de": "Die Blöcke",
+        "en": "The blocks"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 2
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              },
+              {
+                "s": "cmd",
+                "name": "rechts",
+                "args": []
+              }
+            ]
+          },
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          }
+        ]
+      }
+    },
+    "pap-passt-a": {
+      "als": "pap",
+      "title": {
+        "de": "Programmablaufplan A",
+        "en": "Flowchart A"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 2
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              }
+            ]
+          },
+          {
+            "s": "cmd",
+            "name": "rechts",
+            "args": []
+          },
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          }
+        ]
+      }
+    },
+    "pap-passt-b": {
+      "als": "pap",
+      "title": {
+        "de": "Programmablaufplan B",
+        "en": "Flowchart B"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 2
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              },
+              {
+                "s": "cmd",
+                "name": "rechts",
+                "args": []
+              }
+            ]
+          },
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          }
+        ]
+      }
+    },
+    "pap-passt-c": {
+      "als": "pap",
+      "title": {
+        "de": "Programmablaufplan C",
+        "en": "Flowchart C"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 2
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              },
+              {
+                "s": "cmd",
+                "name": "rechts",
                 "args": []
               },
               {

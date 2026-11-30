@@ -213,7 +213,7 @@ links↔rechts, Schleife falsch geschachtelt, Parameter fest statt variabel), Vo
 - [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [x] Musterseite darstellen/struktogramm (struktogramm) de/en: Struktogramm-Bilder (Layout nach coding), Challenges struktogramm-1/2 als Kopien mit back.url, Prüfskript-Kopie 5fe1448f; Übungen; Kapitel 3 und Einleitung in app.yaml (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)
-- [ ] Seite darstellen/programmablaufplan (programmablaufplan): PAP-Bilder nach DIN 66001, Challenges pap-1/2 (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)
+- [x] Seite darstellen/programmablaufplan (programmablaufplan): PAP-Bilder nach DIN 66001, Challenges pap-1/2 (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)
 - [ ] Seite darstellen/pseudocode (pseudocode): Pseudocode als code-Block de/en, Hinweis klein schreiben erlaubt, Challenges pseudocode-1/2 (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)
 - [ ] Seite darstellen/darstellungen-ueberfuehren (darstellungen-ueberfuehren): dieselbe Aufgabe in vier Ansichten, Challenges ueberfuehren-1/2 (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)
 - [ ] Seite text/textbasierte-programmierung (textbasierte-programmierung): Python-Teilmenge, Challenges text-1/2, ueberfuehren-3 (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)

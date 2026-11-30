@@ -428,6 +428,8 @@ type Node = {
 interface Edge {
   points: [number, number][];
   label?: string;
+  /** Beschriftung links bzw. rechts außen an der Ecke der Raute (Abweichung von coding: sonst überdeckt „ja“ die Raute). */
+  side?: "left" | "right";
   arrow: boolean;
 }
 interface Flow {
@@ -495,6 +497,7 @@ function pLay(stmts: readonly Stmt[], cx: number, y: number, f: Flow, w: Words):
           [lx, top],
         ],
         label: w.t("view-yes"),
+        side: "left",
         arrow: s.then.length > 0,
       });
       f.edges.push({
@@ -504,6 +507,7 @@ function pLay(stmts: readonly Stmt[], cx: number, y: number, f: Flow, w: Words):
           [rx, top],
         ],
         label: w.t("view-no"),
+        side: "right",
         arrow: (s.else ?? []).length > 0,
       });
       const l = s.then.length === 0 ? top : pLay(s.then, lx, top, f, w);
@@ -662,8 +666,13 @@ const STYLE =
 
 const pathOf = (points: [number, number][]): string =>
   points.map(([x, y], i) => `${i === 0 ? "M" : "L"}${x},${y}`).join(" ");
-const labelAt = (points: [number, number][]): { x: number; y: number; anchor: "start" | "end" } => {
+const labelAt = (
+  points: [number, number][],
+  side?: "left" | "right",
+): { x: number; y: number; anchor: "start" | "end" } => {
   const [x0, y0] = points[0] ?? [0, 0];
+  if (side === "left") return { x: x0 - 4, y: y0 - 5, anchor: "end" };
+  if (side === "right") return { x: x0 + 4, y: y0 - 5, anchor: "start" };
   const [x1] = points[1] ?? [x0, y0];
   if (x1 === x0) return { x: x0 + 5, y: y0 + 14, anchor: "start" };
   return x1 < x0 ? { x: x1 - 4, y: y0 - 5, anchor: "end" } : { x: x1 + 4, y: y0 - 5, anchor: "start" };
@@ -727,7 +736,7 @@ export function papSvg(
   const parts = papFlows(program, w).map((f) => {
     const edges = f.edges
       .map((e) => {
-        const l = e.label === undefined ? null : labelAt(e.points);
+        const l = e.label === undefined ? null : labelAt(e.points, e.side);
         return (
           `<path d="${pathOf(e.points)}" class="edge"/>` +
           (e.arrow ? `<path d="${arrowAt(e.points)}" class="head"/>` : "") +

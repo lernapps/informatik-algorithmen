@@ -1,0 +1,400 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Programmablaufplan
+  en: Flowchart
+description:
+  de: "Ein Programm als Weg mit Pfeilen: Programmablaufpläne lesen, mit Oval, Rechteck, Raute und Schleife."
+  en: "A program as a path with arrows: reading flowcharts, with oval, rectangle, diamond and loop."
+competencies: [programmablaufplan]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Lea mag Pfeile
+      en: Lea likes arrows
+    blocks:
+      - type: text
+        text:
+          de: |-
+            **Lea:** Ich hab ein Plakat mit Pfeilen gemacht. Man folgt einfach dem Weg.
+
+            **Selin:** Bei mir sind es Kästen ohne Pfeile.
+
+            **Frau Berg:** Beides geht. Leas Zeichnung heißt Programmablaufplan.
+          en: |-
+            **Lea:** I made a poster with arrows. You just follow the path.
+
+            **Selin:** Mine has boxes without arrows.
+
+            **Frau Berg:** Both work. Lea's drawing is called a flowchart.
+      - type: single-choice
+        id: pfeil-zurueck
+        text:
+          de: Lea hat die Blöcke als Programmablaufplan gezeichnet. Wozu ist der Pfeil, der links wieder nach oben führt?
+          en: Lea has drawn the blocks as a flowchart. What is the arrow for that leads back up on the left?
+        material:
+          - type: figure
+            image:
+              de: images/kiko-pap-einstieg-bloecke-de.svg
+              en: images/kiko-pap-einstieg-bloecke-en.svg
+            alt:
+              de: "Blöcke unter dem Kopf „Programm“: solange nicht Wand voraus tue, darin gehe vorwärts. Danach drehe dich nach rechts."
+              en: "Blocks under the head “Program”: while not wall ahead do, inside it move forward. After that turn right."
+            caption:
+              de: Das Programm als Blöcke
+              en: The program as blocks
+            source:
+              de: eigene Zeichnung nach lernapps.net/coding
+              en: own drawing after lernapps.net/coding
+            licence: CC-BY-4.0
+          - type: figure
+            image:
+              de: images/kiko-pap-einstieg-de.svg
+              en: images/kiko-pap-einstieg-en.svg
+            alt:
+              de: "Ein Programmablaufplan. Vom Oval „Start“ führt ein Pfeil zur Raute „nicht Wand voraus?“. Bei „ja“ geht es nach unten zum Rechteck „gehe vorwärts“, von dort führt ein Pfeil links nach oben zurück vor die Raute. Bei „nein“ führt ein Pfeil rechts vorbei zum Rechteck „drehe dich nach rechts“ und dann zum Oval „Ende“."
+              en: "A flowchart. From the oval “Start” an arrow leads to the diamond “not wall ahead?”. For “yes” it goes down to the rectangle “move forward”, and from there an arrow leads back up on the left to just before the diamond. For “no” an arrow leads past on the right to the rectangle “turn right” and then to the oval “End”."
+            caption:
+              de: Dasselbe Programm als Programmablaufplan
+              en: The same program as a flowchart
+            source:
+              de: eigene Zeichnung nach lernapps.net/coding
+              en: own drawing after lernapps.net/coding
+            licence: CC-BY-4.0
+        options:
+          - text:
+              de: Damit „gehe vorwärts“ wiederholt wird, solange keine Wand voraus ist.
+              en: So that “move forward” is repeated as long as there is no wall ahead.
+            correct: true
+            info:
+              de: Der Pfeil führt zurück zur Frage. Das ist die solange-Schleife der Blöcke.
+              en: The arrow leads back to the question. That is the while loop of the blocks.
+          - text:
+              de: Kiko geht ein Feld zurück.
+              en: Kiko moves one square back.
+            correct: false
+            info:
+              de: Ein Pfeil ist kein Befehl. Er zeigt nur, wo es weitergeht.
+              en: An arrow is not a command. It only shows where to go next.
+          - text:
+              de: Das ganze Programm fängt von vorne an.
+              en: The whole program starts again from the beginning.
+            correct: false
+            info:
+              de: Der Pfeil führt nicht zu „Start“, sondern vor die Raute.
+              en: The arrow does not lead to “Start” but to just before the diamond.
+          - text:
+              de: Kiko dreht sich dort nach rechts.
+              en: Kiko turns right there.
+            correct: false
+            info:
+              de: „drehe dich nach rechts“ kommt erst bei „nein“, nach der Schleife.
+              en: “turn right” only comes for “no”, after the loop.
+        explanation:
+          de: Ein Pfeil zurück nach oben macht eine Schleife. Die Raute fragt jedes Mal neu.
+          en: An arrow back up makes a loop. The diamond asks again each time.
+  - type: section
+    id: idee
+    title:
+      de: Ein Weg mit Pfeilen
+      en: A path with arrows
+    blocks:
+      - type: definition
+        term:
+          de: Programmablaufplan
+          en: flowchart
+        explanation:
+          de: "Ein Programmablaufplan (PAP, auch Flussdiagramm) zeigt einen Algorithmus als Weg: Symbole, verbunden durch Pfeile. Du folgst den Pfeilen von „Start“ bis „Ende“."
+          en: "A flowchart shows an algorithm as a path: symbols connected by arrows. You follow the arrows from “Start” to “End”."
+      - type: figure
+        image:
+          de: images/kiko-pap-bausteine-de.svg
+          en: images/kiko-pap-bausteine-en.svg
+        alt:
+          de: "Ein Programmablaufplan: Oval „Start“, Rechteck „gehe vorwärts“, Kasten mit abgeschrägten oberen Ecken „wiederhole 3 mal“. Darin die Raute „Wand voraus?“: links „ja“ zum Rechteck „drehe dich nach links“, rechts „nein“ zum Rechteck „gehe vorwärts“. Beide Wege treffen sich am Kasten mit abgeschrägten unteren Ecken „Ende der Wiederholung“. Dann Oval „Ende“."
+          en: "A flowchart: oval “Start”, rectangle “move forward”, box with cut top corners “repeat 3 times”. Inside it the diamond “wall ahead?”: on the left “yes” to the rectangle “turn left”, on the right “no” to the rectangle “move forward”. Both paths meet at the box with cut bottom corners “end of loop”. Then oval “End”."
+        caption:
+          de: Dasselbe Programm wie im Struktogramm auf der Seite davor
+          en: The same program as in the structogram on the page before
+        source:
+          de: eigene Zeichnung nach lernapps.net/coding
+          en: own drawing after lernapps.net/coding
+        licence: CC-BY-4.0
+      - type: text
+        text:
+          de: |-
+            - **Oval:** Start oder Ende.
+            - **Rechteck:** eine Anweisung.
+            - **Raute:** eine Frage. Ein Pfeil geht bei „ja“ weiter, einer bei „nein“.
+            - **Schleifenbegrenzung:** zwei Kästen mit abgeschrägten Ecken. Oben steht, wie oft; was dazwischen steht, wird wiederholt.
+            - **Pfeil:** zeigt, was als Nächstes dran ist.
+          en: |-
+            - **Oval:** start or end.
+            - **Rectangle:** one instruction.
+            - **Diamond:** a question. One arrow goes on for “yes”, one for “no”.
+            - **Loop limits:** two boxes with cut corners. The top one says how often; what is between them is repeated.
+            - **Arrow:** shows what comes next.
+      - type: note
+        title:
+          de: Merke
+          en: Remember
+        blocks:
+          - type: text
+            text:
+              de: >-
+                Eine solange-Schleife ist eine Raute mit einem Pfeil zurück vor die Raute. Eine Zählschleife darfst du mit
+                Schleifenbegrenzung zeichnen oder auch als Raute mit Pfeil zurück: Beides ist richtig.
+              en: >-
+                A while loop is a diamond with an arrow back to just before the diamond. A count-controlled loop may be
+                drawn with loop limits or as a diamond with an arrow back: both are correct.
+  - type: section
+    id: ausprobieren
+    title:
+      de: Selbst ausprobieren
+      en: Try it yourself
+    blocks:
+      - type: text
+        text:
+          de: |-
+            **In der Werkstatt, Challenge 1:**
+
+            1. Öffne die [Challenge „Welcher Programmablaufplan passt?“](https://lernapps.net/coding/app/?c=1VbNbhs3EH6VAU8NsJbjtimKzSGIWwdoc0gQFzBQwwcud7RklzuzILlaW4YAPYiSU56hp978JnqSYriW7NQJ2qaXFDpoSQ6_-eF8H3mt5hw6nVR5VChXq1K1ruWDXvcHR6pQySWPqrxWNapSnaE3FgO8DtwE3XW68nqY914T9DrG9EwVCkkMrTMW5p5HY3VI0OlkLMZnalWopGO7Rzxx9DG0JbomAd5bBO0jnGEDnUvweo7OIxWw4A5eLbSH7frdadIhbdcbqFyE5XC3cEI1btebGfyMNQY4xjlaDzGhTeBIvGAHb9DYhKadwYkjhDMntpb9QM2t6XJ00VgkWI7o4NRYj26OVGETkJYDNUjw1cub9zEh5Sh11WA0Nty8b2TqxLRIj0p4VSFNkAWMDoHn6SmQNhYkuoESBiRoxCVGsZDpvM4V0gzObt5bDzUSvPaairyr1jGirxCiblJGrR3Csb_53bQ4gx81EdTh5g_T3q_UbHdcz-8dVbQ8RtDQT4UHnQc6WRhdsqBD4DEWMA_cQbIIPFV5cwv6FhJ_MH9C9Xb9dgYnkoHhrtNUg4tSeQ0BTdLUeJzBc_DMPcSkqY5QYRoRCdLI07x3nUsRvqr4MlclWTBDAsOBMMRHZfaZuAcmqcJVBMuj1BbpKeh5wpAtKk6Ju2wkw5xXwxih0qaFoZ_BD5Y5TqtTQZLVaUKUuag7lJpkMM-mjTP4RbqiDxijJPxmIElYWn3k4Gvp9XTVS7enIQidCrXAEB1TJp1hmrtGrJYOvfx32pEqz69VVKUK2KNOmYodRlkWJBo6gdF-QFV-sypUxfXVfo_palUo0p2YNmjFpQ5NzAYPtn__eHWxKj6ysw5o8SAIM-JB3vFpkKOvBUV-hYrSChLppSq_e1KoK1UePXlcqNFRKxk-Xq1EB5h9xZeqPN-FOPnzjtpbdw8DGHe8RHVxz9H_vWJTd6vyWuqCUT7PLwplLJpWvtWCg8UQdZPzto7ShJpF9AX7BidFmIQRFkwfSKImGKiGBYbGozMW4TcU-5d6r1aTDB5LS-914QV7z2Pu9Yn3E-3vs13YbLjrdUBAoXjFl7dKMfFDiLC7PnS8U9EaO3hOc01NDk2GItRZzh6qr0hlqGF__GkGp1mVaw5JUpUzk0wFa7t-lw9iu94UwFk-hyAJRqj1guneNaWTaNFebYTgkllOS0ZINfA8f2YZchGm9sJ6Bj9FcOJ80_ECd8XYrjdpCCIBBXAAJn-V5WZC6Z6p1UWhFg5HVarKM5o2C8Ld-ZbXSlN0xiZVql73qlC3Wiwtdv6lNfs9uv6jXv9L_J8fy3_O_DPJ-u8P4NsvSm1Eb-S2k1CH4PdPsUNH01PQtQfaNxxcsh3SYa1DTOg90mH_4KV2uKPSp3b_PYDIn67wLpBfh-mlshwCnKJLKIR--Ejcrjc758dyed--O3rdyIbNi92LZrt-q1ar1Z8).
+            2. Hier zeichnet Kiko Linien: „gehe 80 Pixel“ ist ein Strich nach vorn, „drehe dich um 120 Grad nach rechts“ eine Drehung.
+            3. Folge in jedem Plan den Pfeilen und vergleiche Kasten für Kasten mit den Blöcken.
+            4. Wähl einen Plan und drück „Start“.
+
+            **Challenge 2:**
+
+            1. Öffne die [Challenge „Bau nach dem Programmablaufplan“](https://lernapps.net/coding/app/?c=pZXNbtw2EMdfZTC-auU0R12CGnWANEBh1EULJPBhJM2uWFFDlaQsf2CBfZBN-hY55eY32ScJhlrJdt2iQLsXUdr54szvT97j2vmOIhbfZWhqLLA1rVv11K9eY4bRRMtY3GPNWOAZDSBUNVBzBxfebTx1HZWWhnVvSTBDFjUbjK1h7V0HsWFYWzdWDfmI2wwjhXaJ94Nh-NV5SxsGEyKwkb8Jm4Pm7UyEmgXO7MOXqmWBDQsNUBsOHBavHM6NMPxMQ1xCMrz1tOEcDrvPYqomwm8kNVw7T0N4c9jtoWHz8GfU_3-nw26fwcgiagDvTeugTUGSkwkxh3cype3gwpIW0kTgACWbJcTUpkEiC5hkDpdVY9msOYNBaqjZw8WajYX1w9fGR7gb_MPXqtXnXO_ZFFDYiIac85Ak7zme1lmyyefu_9IwRO56S6kFQI8DyGEaDd9QFe0txMYE6KfWwWhik-ZVWle1IYfvoTbUubRrIPhj4BCNE-3jXlyEkawFapjqN4fdp2QkYWTPtVrcctCvY8OiUX2qRdzkZUTxkAhunVqcepqqSXVmTwJYpjpA7UZtZHSpQutcn4HOQ9_Iezce7UqqWjhaPSv4J6fBNo4D9BTiEiZXKEfnba1UxtteubRU3nojscEMr9kH4yTpo3KyNhs17KjH4iOeTD_M8OQyz_NpdXJy8rj6sKzU7irDNVVGNlggU4i4VUk4Z0t3o_GunR-JfQyYoTXS6tNz1aQPwVmSDWOGiWLMcCSpVxPHmCF1qzvDVpOEqHIrZLBWA3UmBq06RO4DFq9fvdK0HPTrx6sMq4arVteoAVbsPc8ZDGsCVajGbYwkn1m_CrFKoKEIdyObSXiSw49czypU4aqAuiPvM-iLOmeQi6T_w-7zcaOH3X51piw-QzsBAg0FiKObCQ05nKdz6QhsYpnkiEaCIjGsEy-AFIixMZaViXJKsc2Om_owmlAptXralGz0MZcoEGJSoRF4TyGyFFpw7blhqE3VTLqfRnbY7XM496rbhy8-KvTtsw0v-zrjOPKkk7QrLTM8qsYJQ-luNNU-Dl7Am00TD7tPObyLULJ1sglKvbiZ6asMrw2PWGBpHVetUjPPsbhHkpAGXGBPPWZ4PAO6CW0jacQBC0xdwkR-Eog2SJySQfNrYAkJSur09S9M-k1iTDkvXX27BK66-tHnKfaLx5VO5IXpoobFLvuvlc56-Z9VJq9jQ3WaH1NPrzJU7DT14O1y450ame5b067Ibpw3selYTmvyIbK1LKf9iwvwdObkn7z_PcA200ONHwv58OS6uWQTWTl-efcedvsF0idHa6839mG3fzvfLIfdJ9xut98A).
+            2. Jede Raute mit Pfeil zurück wird ein Block „solange“. Die Frage der Raute kommt in den Block.
+            3. Was zwischen den Schleifen steht, kommt zwischen die Blöcke.
+            4. Drück „Start“. Kommt Kiko ins Ziel, ist die Challenge geschafft.
+
+            **Ohne Computer:** Zeichne den Weg von deinem Platz zur Tür als Programmablaufplan, mit einer Raute „Tür erreicht?“.
+          en: |-
+            **In the workshop, challenge 1:**
+
+            1. Open the [challenge “Which flowchart matches?”](https://lernapps.net/coding/en/app/?c=1VbNbhs3EH6VAU8NsJbjtimKzSGIWwdoc0gQFzBQwwcud7RklzuzILlaW4YAPYiSU56hp978JnqSYriW7NQJ2qaXFDpoSQ6_-eF8H3mt5hw6nVR5VChXq1K1ruWDXvcHR6pQySWPqrxWNapSnaE3FgO8DtwE3XW68nqY914T9DrG9EwVCkkMrTMW5p5HY3VI0OlkLMZnalWopGO7Rzxx9DG0JbomAd5bBO0jnGEDnUvweo7OIxWw4A5eLbSH7frdadIhbdcbqFyE5XC3cEI1btebGfyMNQY4xjlaDzGhTeBIvGAHb9DYhKadwYkjhDMntpb9QM2t6XJ00VgkWI7o4NRYj26OVGETkJYDNUjw1cub9zEh5Sh11WA0Nty8b2TqxLRIj0p4VSFNkAWMDoHn6SmQNhYkuoESBiRoxCVGsZDpvM4V0gzObt5bDzUSvPaairyr1jGirxCiblJGrR3Csb_53bQ4gx81EdTh5g_T3q_UbHdcz-8dVbQ8RtDQT4UHnQc6WRhdsqBD4DEWMA_cQbIIPFV5cwv6FhJ_MH9C9Xb9dgYnkoHhrtNUg4tSeQ0BTdLUeJzBc_DMPcSkqY5QYRoRCdLI07x3nUsRvqr4MlclWTBDAsOBMMRHZfaZuAcmqcJVBMuj1BbpKeh5wpAtKk6Ju2wkw5xXwxih0qaFoZ_BD5Y5TqtTQZLVaUKUuag7lJpkMM-mjTP4RbqiDxijJPxmIElYWn3k4Gvp9XTVS7enIQidCrXAEB1TJp1hmrtGrJYOvfx32pEqz69VVKUK2KNOmYodRlkWJBo6gdF-QFV-sypUxfXVfo_palUo0p2YNmjFpQ5NzAYPtn__eHWxKj6ysw5o8SAIM-JB3vFpkKOvBUV-hYrSChLppSq_e1KoK1UePXlcqNFRKxk-Xq1EB5h9xZeqPN-FOPnzjtpbdw8DGHe8RHVxz9H_vWJTd6vyWuqCUT7PLwplLJpWvtWCg8UQdZPzto7ShJpF9AX7BidFmIQRFkwfSKImGKiGBYbGozMW4TcU-5d6r1aTDB5LS-914QV7z2Pu9Yn3E-3vs13YbLjrdUBAoXjFl7dKMfFDiLC7PnS8U9EaO3hOc01NDk2GItRZzh6qr0hlqGF__GkGp1mVaw5JUpUzk0wFa7t-lw9iu94UwFk-hyAJRqj1guneNaWTaNFebYTgkllOS0ZINfA8f2YZchGm9sJ6Bj9FcOJ80_ECd8XYrjdpCCIBBXAAJn-V5WZC6Z6p1UWhFg5HVarKM5o2C8Ld-ZbXSlN0xiZVql73qlC3Wiwtdv6lNfs9uv6jXv9L_J8fy3_O_DPJ-u8P4NsvSm1Eb-S2k1CH4PdPsUNH01PQtQfaNxxcsh3SYa1DTOg90mH_4KV2uKPSp3b_PYDIn67wLpBfh-mlshwCnKJLKIR--Ejcrjc758dyed--O3rdyIbNi92LZrt-q1ar1Z8).
+            2. Here Kiko draws lines: “move 80 pixels” is a line forward, “turn right by 120 degrees” is a turn.
+            3. Follow the arrows in each chart and compare it box by box with the blocks.
+            4. Choose a chart and press “Run”.
+
+            **Challenge 2:**
+
+            1. Open the [challenge “Build from the flowchart”](https://lernapps.net/coding/en/app/?c=pZXNbtw2EMdfZTC-auU0R12CGnWANEBh1EULJPBhJM2uWFFDlaQsf2CBfZBN-hY55eY32ScJhlrJdt2iQLsXUdr54szvT97j2vmOIhbfZWhqLLA1rVv11K9eY4bRRMtY3GPNWOAZDSBUNVBzBxfebTx1HZWWhnVvSTBDFjUbjK1h7V0HsWFYWzdWDfmI2wwjhXaJ94Nh-NV5SxsGEyKwkb8Jm4Pm7UyEmgXO7MOXqmWBDQsNUBsOHBavHM6NMPxMQ1xCMrz1tOEcDrvPYqomwm8kNVw7T0N4c9jtoWHz8GfU_3-nw26fwcgiagDvTeugTUGSkwkxh3cype3gwpIW0kTgACWbJcTUpkEiC5hkDpdVY9msOYNBaqjZw8WajYX1w9fGR7gb_MPXqtXnXO_ZFFDYiIac85Ak7zme1lmyyefu_9IwRO56S6kFQI8DyGEaDd9QFe0txMYE6KfWwWhik-ZVWle1IYfvoTbUubRrIPhj4BCNE-3jXlyEkawFapjqN4fdp2QkYWTPtVrcctCvY8OiUX2qRdzkZUTxkAhunVqcepqqSXVmTwJYpjpA7UZtZHSpQutcn4HOQ9_Iezce7UqqWjhaPSv4J6fBNo4D9BTiEiZXKEfnba1UxtteubRU3nojscEMr9kH4yTpo3KyNhs17KjH4iOeTD_M8OQyz_NpdXJy8rj6sKzU7irDNVVGNlggU4i4VUk4Z0t3o_GunR-JfQyYoTXS6tNz1aQPwVmSDWOGiWLMcCSpVxPHmCF1qzvDVpOEqHIrZLBWA3UmBq06RO4DFq9fvdK0HPTrx6sMq4arVteoAVbsPc8ZDGsCVajGbYwkn1m_CrFKoKEIdyObSXiSw49czypU4aqAuiPvM-iLOmeQi6T_w-7zcaOH3X51piw-QzsBAg0FiKObCQ05nKdz6QhsYpnkiEaCIjGsEy-AFIixMZaViXJKsc2Om_owmlAptXralGz0MZcoEGJSoRF4TyGyFFpw7blhqE3VTLqfRnbY7XM496rbhy8-KvTtsw0v-zrjOPKkk7QrLTM8qsYJQ-luNNU-Dl7Am00TD7tPObyLULJ1sglKvbiZ6asMrw2PWGBpHVetUjPPsbhHkpAGXGBPPWZ4PAO6CW0jacQBC0xdwkR-Eog2SJySQfNrYAkJSur09S9M-k1iTDkvXX27BK66-tHnKfaLx5VO5IXpoobFLvuvlc56-Z9VJq9jQ3WaH1NPrzJU7DT14O1y450ame5b067Ibpw3selYTmvyIbK1LKf9iwvwdObkn7z_PcA200ONHwv58OS6uWQTWTl-efcedvsF0idHa6839mG3fzvfLIfdJ9xut98A).
+            2. Each diamond with an arrow back becomes a “while” block. The diamond's question goes into the block.
+            3. What is between the loops goes between the blocks.
+            4. Press “Run”. If Kiko reaches the goal, the challenge is done.
+
+            **Without a computer:** draw the way from your seat to the door as a flowchart, with a diamond “reached the door?”.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: single-choice
+        id: wo-nach-pap
+        text:
+          de: Kiko schaut im Bild nach rechts und folgt dem Programmablaufplan. Auf welchem Feld endet er?
+          en: Kiko faces right on the board and follows the flowchart. Which square does it end on?
+        material:
+          - type: figure
+            image:
+              de: images/kiko-pap-wo-de.svg
+              en: images/kiko-pap-wo-en.svg
+            alt:
+              de: "Ein Programmablaufplan: Start, Raute „nicht Wand voraus?“, bei „ja“ gehe vorwärts und Pfeil zurück vor die Raute. Bei „nein“ weiter zu drehe dich nach links, gehe vorwärts, gehe vorwärts, Ende."
+              en: "A flowchart: Start, diamond “not wall ahead?”, for “yes” move forward and an arrow back to just before the diamond. For “no” on to turn left, move forward, move forward, End."
+            caption:
+              de: Der Programmablaufplan
+              en: The flowchart
+            source:
+              de: eigene Zeichnung nach lernapps.net/coding
+              en: own drawing after lernapps.net/coding
+            licence: CC-BY-4.0
+          - type: figure
+            image: images/kiko-pap-wo.svg
+            alt:
+              de: "Ein Spielfeld mit Spalten 1 bis 7 und Zeilen 1 bis 7, außen herum Wände. Kiko steht in Spalte 2, Zeile 4 und schaut im Bild nach rechts. Markiert sind A in Spalte 6, Zeile 6; B in Spalte 3, Zeile 2; C in Spalte 6, Zeile 2; D in Spalte 6, Zeile 3."
+              en: "A board with columns 1 to 7 and rows 1 to 7, with walls all around. Kiko stands in column 2, row 4 and faces right on the board. Marked are A in column 6, row 6; B in column 3, row 2; C in column 6, row 2; D in column 6, row 3."
+            caption:
+              de: Das Spielfeld. Dunkle Felder sind Wände.
+              en: The board. Dark squares are walls.
+            source:
+              de: eigene Zeichnung, Kiko nach lernapps.net/coding
+              en: own drawing, Kiko after lernapps.net/coding
+            licence: CC-BY-4.0
+        options:
+          - text: { de: Feld A, en: Square A }
+            correct: false
+            info:
+              de: Du bist nach rechts abgebogen. Im Plan steht „drehe dich nach links“.
+              en: You turned right. The chart says “turn left”.
+          - text: { de: Feld B, en: Square B }
+            correct: false
+            info:
+              de: Du bist nur einmal vorwärts gegangen. Der Pfeil zurück lässt Kiko gehen, bis eine Wand voraus ist.
+              en: You moved forward only once. The arrow back makes Kiko move until there is a wall ahead.
+          - text: { de: Feld C, en: Square C }
+            correct: true
+            info:
+              de: "Richtig: bis zur Wand in Spalte 6, links drehen, dann 2 Felder nach oben."
+              en: "Right: up to the wall in column 6, turn left, then 2 squares up."
+          - text: { de: Feld D, en: Square D }
+            correct: false
+            info:
+              de: Nach der Drehung stehen zwei Rechtecke „gehe vorwärts“, nicht eins.
+              en: After the turn there are two rectangles “move forward”, not one.
+        explanation:
+          de: Die Raute fragt vor jedem Schritt. Erst bei „nein“ geht es weiter nach unten.
+          en: The diamond asks before every step. Only for “no” does it go on down.
+      - type: matching
+        id: pap-symbole
+        text:
+          de: Lea zeichnet diese Teile als Programmablaufplan. Welches Symbol gehört jeweils dazu?
+          en: Lea draws these parts as a flowchart. Which symbol belongs to each?
+        pairs:
+          - left: { de: Hier beginnt das Programm., en: This is where the program begins. }
+            right: { de: Oval, en: oval }
+          - left: { de: Kiko dreht sich nach links., en: Kiko turns left. }
+            right: { de: Rechteck, en: rectangle }
+          - left: { de: Ist eine Wand voraus?, en: Is there a wall ahead? }
+            right: { de: Raute, en: diamond }
+          - left: { de: Das Folgende 4-mal tun., en: Do the following 4 times. }
+            right: { de: Kasten mit Schrägen, en: box with cut corners }
+        distractors:
+          - { de: Dreieck, en: triangle }
+        explanation:
+          de: "Oval: Start und Ende. Rechteck: Anweisung. Raute: Frage. Kasten mit Schrägen: Schleifenbegrenzung."
+          en: "Oval: start and end. Rectangle: instruction. Diamond: question. Box with cut corners: loop limit."
+      - type: single-choice
+        id: welcher-pap
+        text:
+          de: Welcher Programmablaufplan sagt genau dasselbe wie die Blöcke?
+          en: Which flowchart says exactly the same as the blocks?
+        material:
+          - type: figure
+            image:
+              de: images/kiko-pap-passt-bloecke-de.svg
+              en: images/kiko-pap-passt-bloecke-en.svg
+            alt:
+              de: "Blöcke: wiederhole 2 mal, darin gehe vorwärts und drehe dich nach rechts. Danach, außerhalb der Schleife: gehe vorwärts."
+              en: "Blocks: repeat 2 times, inside it move forward and turn right. After that, outside the loop: move forward."
+            caption:
+              de: Die Blöcke
+              en: The blocks
+            source:
+              de: eigene Zeichnung nach lernapps.net/coding
+              en: own drawing after lernapps.net/coding
+            licence: CC-BY-4.0
+          - type: figure
+            image:
+              de: images/kiko-pap-passt-a-de.svg
+              en: images/kiko-pap-passt-a-en.svg
+            alt:
+              de: "Plan A: Start, wiederhole 2 mal, gehe vorwärts, Ende der Wiederholung, drehe dich nach rechts, gehe vorwärts, Ende."
+              en: "Chart A: Start, repeat 2 times, move forward, end of loop, turn right, move forward, End."
+            caption:
+              de: Plan A
+              en: Chart A
+            source:
+              de: eigene Zeichnung nach lernapps.net/coding
+              en: own drawing after lernapps.net/coding
+            licence: CC-BY-4.0
+          - type: figure
+            image:
+              de: images/kiko-pap-passt-b-de.svg
+              en: images/kiko-pap-passt-b-en.svg
+            alt:
+              de: "Plan B: Start, wiederhole 2 mal, gehe vorwärts, drehe dich nach rechts, Ende der Wiederholung, gehe vorwärts, Ende."
+              en: "Chart B: Start, repeat 2 times, move forward, turn right, end of loop, move forward, End."
+            caption:
+              de: Plan B
+              en: Chart B
+            source:
+              de: eigene Zeichnung nach lernapps.net/coding
+              en: own drawing after lernapps.net/coding
+            licence: CC-BY-4.0
+          - type: figure
+            image:
+              de: images/kiko-pap-passt-c-de.svg
+              en: images/kiko-pap-passt-c-en.svg
+            alt:
+              de: "Plan C: Start, wiederhole 2 mal, gehe vorwärts, drehe dich nach rechts, gehe vorwärts, Ende der Wiederholung, Ende."
+              en: "Chart C: Start, repeat 2 times, move forward, turn right, move forward, end of loop, End."
+            caption:
+              de: Plan C
+              en: Chart C
+            source:
+              de: eigene Zeichnung nach lernapps.net/coding
+              en: own drawing after lernapps.net/coding
+            licence: CC-BY-4.0
+        options:
+          - text: { de: Plan A, en: Chart A }
+            correct: false
+            info:
+              de: Hier steht „drehe dich nach rechts“ hinter „Ende der Wiederholung“, läuft also nur einmal.
+              en: Here “turn right” is after “end of loop”, so it runs only once.
+          - text: { de: Plan B, en: Chart B }
+            correct: true
+            info:
+              de: Zwischen den Schleifenbegrenzungen stehen genau die zwei Blöcke der Schleife.
+              en: Between the loop limits are exactly the two blocks of the loop.
+          - text: { de: Plan C, en: Chart C }
+            correct: false
+            info:
+              de: Hier steht das letzte „gehe vorwärts“ vor „Ende der Wiederholung“ und liefe 2-mal.
+              en: Here the last “move forward” is before “end of loop” and would run twice.
+        explanation:
+          de: Wiederholt wird nur, was zwischen den beiden Schleifenbegrenzungen steht.
+          en: Only what is between the two loop limits is repeated.
+      - type: generated
+        id: raute-zaehlen
+        given:
+          n: { int: [2, 6] }
+        task:
+          text:
+            de: "Vor Kiko sind {{n}} freie Felder, dann eine Wand. Kiko folgt einem Plan mit der Raute „nicht Wand voraus?“: bei „ja“ „gehe vorwärts“ und zurück vor die Raute, bei „nein“ „Ende“. Wie oft wird die Raute gefragt?"
+            en: "In front of Kiko are {{n}} free squares, then a wall. Kiko follows a chart with the diamond “not wall ahead?”: for “yes” “move forward” and back to just before the diamond, for “no” “End”. How many times is the diamond asked?"
+        answer: { value: "n + 1", compare: { number: { format: integer } } }
+        mistakes:
+          - value: "n"
+            message:
+              de: So oft geht Kiko vorwärts. Die Raute wird aber auch ganz am Ende noch einmal gefragt, dann mit „nein“.
+              en: That is how often Kiko moves forward. But the diamond is asked once more at the very end, then with “no”.
+          - value: "n - 1"
+            message:
+              de: Zu wenig. Vor jedem Schritt wird gefragt, und danach noch einmal.
+              en: Too few. It is asked before every step, and once more after that.
+        hint:
+          de: Spiel es durch und zähl jedes „ja“ und das letzte „nein“.
+          en: Play it through and count every “yes” and the last “no”.
+        steps:
+          - de: "{{n}}-mal „ja“: Kiko geht jedes Mal ein Feld."
+            en: "{{n}} times “yes”: Kiko moves one square each time."
+          - de: "Dann einmal „nein“, weil die Wand voraus ist: {{n}} + 1 = {{answer}}."
+            en: "Then once “no”, because the wall is ahead: {{n}} + 1 = {{answer}}."
+      - type: true-false
+        id: ohne-rueckpfeil
+        text:
+          de: "Ben sagt: „Ein Programmablaufplan ohne Pfeil zurück nach oben hat keine Schleife.“ Stimmt das?"
+          en: "Ben says: “A flowchart without an arrow back up has no loop.” Is that true?"
+        answer: false
+        explanation:
+          de: Eine Zählschleife kann auch zwischen zwei Schleifenbegrenzungen stehen, ganz ohne Pfeil zurück.
+          en: A count-controlled loop can also stand between two loop limits, with no arrow back at all.
+  - type: section
+    id: weiter
+    title:
+      de: Wie es weitergeht
+      en: What comes next
+    blocks:
+      - type: text
+        text:
+          de: >-
+            Du kannst jetzt Programmablaufpläne lesen. **Ben** schreibt: „Zeichnen dauert. Kann ich ein Programm nicht
+            einfach aufschreiben?“ Ja: als Pseudocode, auf der nächsten Seite.
+          en: >-
+            You can now read flowcharts. **Ben** writes: “Drawing takes ages. Can't I just write a program down?” Yes: as
+            pseudocode, on the next page.
