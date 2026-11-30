@@ -54,7 +54,7 @@ Kapitel 3 `darstellen` · Algorithmen aufschreiben (9-10, Klasse 9b)
 
 - `struktogramm` · „Ich kann einen Algorithmus als Struktogramm darstellen und ein Struktogramm lesen.“ ·
   `src/darstellen/struktogramm.yaml` · Übungen `balken-links`, `wo-nach-struktogramm`, `strukturbloecke`,
-  `welches-struktogramm`, `verschachtelt-zaehlen`, `pfeile` · Challenges `kiko-struktogramm-1`, `kiko-struktogramm-2`
+  `welches-struktogramm`, `verschachtelt-zaehlen`, `beide-seiten` · Challenges `kiko-struktogramm-1`, `kiko-struktogramm-2`
 - `programmablaufplan`, `pseudocode`, `darstellungen-ueberfuehren`: folgen (Plan 02).
 
 Kapitel 4 `text` und Kapitel 5 `variablen` (9-10): folgen (Plan 02); Kapitel 5 beginnt mit der Recap-Seite
@@ -136,8 +136,9 @@ Kapitel 1–4: keine Recap-Seite und kein `ahead`; jede Voraussetzung liegt im S
 - Pseudocode-Schlüsselwörter (für später): `wiederhole … mal`/`repeat … times`, `solange … tue`/`while … do`,
   `wenn … dann … sonst`/`if … then … else`.
 
-- **Begriffe ab Klasse 9** (fachliche Prüfung, Plan 02): Struktogramm „auch Nassi-Shneiderman-Diagramm, DIN 66261“,
-  Strukturblock (Anweisung, Wiederholung, Verzweigung); EN „structogram (Nassi-Shneiderman diagram)“ beim ersten
+- **Begriffe ab Klasse 9** (fachliche Prüfung, Plan 02): Struktogramm „nach seinen zwei Erfindern auch
+  Nassi-Shneiderman-Diagramm“ (DIN 66261 nicht im Lerntext, nur bei den Quellen), Strukturblock (Anweisung,
+  Wiederholung, Verzweigung), **Schachtelung** (EN nesting) = Kästen ineinander, eingeführt auf `struktogramm`; EN „structogram (Nassi-Shneiderman diagram)“ beim ersten
   Auftreten, einmal: in England kaum üblich. Programmablaufplan (PAP, auch Flussdiagramm, DIN 66001), EN flowchart.
   Pseudocode mit großen Schlüsselwörtern wie coding (WIEDERHOLE n MAL … ENDE WIEDERHOLE, SOLANGE … TUE … ENDE
   SOLANGE, WENN … DANN … SONST … ENDE WENN, BEFEHL name(…) … ENDE BEFEHL), einmal: klein schreiben ist erlaubt.
@@ -197,7 +198,8 @@ Kapitel 1–4: keine Recap-Seite und kein `ahead`; jede Voraussetzung liegt im S
   Kiko after lernapps.net/coding" }`, `licence: CC-BY-4.0`.
 - **Struktogramm und Programmablaufplan:** `programme.<name>` mit `als: struktogramm` oder `als: pap`; gezeichnet von
   `scripts/diagramme.ts`, dem Layout aus coding (`src/ui/views/struktogramm.ts`, `pap.ts`, MIT). Je Sprache eine
-  Datei, weil die Kästen Wörter enthalten. Optionen einer Auswahl haben ihren Buchstaben in der Bildunterschrift.
+  Datei, weil die Kästen Wörter enthalten. Der Balken einer Wiederholung ist hellblau getönt (Abweichung von coding,
+  damit Lernende „den blauen Balken“ finden); „ja“/„nein“ fett in 13 px. Optionen einer Auswahl haben ihren Buchstaben in der Bildunterschrift.
   Pseudocode und Python kommen als `code`-Block (`pseudocode()`, `python()` in `scripts/diagramme.ts` liefern den Text
   wie in der Werkstatt).
 - Kiko, Farben und Wörter: Programmierwerkstatt lernapps.net/coding, © 2026 Oliver Jägle, CC BY 4.0.
@@ -271,3 +273,10 @@ Kapitel 1–4: keine Recap-Seite und kein `ahead`; jede Voraussetzung liegt im S
 - Ein Bildtitel (`title` in `scripts/kiko-bilder.json`) verrät keine Antwort; er steht im SVG.
 - Die Startzahl eines Blocks „wiederhole … mal“ in der Werkstatt ist 3: Eine Challenge mit Zählschleife braucht eine
   andere Zahl.
+- Die Werkstatt hat keinen Knopf „Prüfen“: Eine Build-Challenge ist geschafft, sobald nach „Start“ „Geschafft!“
+  erscheint. Die Schritte auf der Seite sagen nur „Start“.
+- Eine Übung zeigt alles, was sie braucht, selbst; nie „im Bild oben“ (die Abschnitte stehen am Desktop auf eigenen
+  Schritten).
+- Eine Zuordnung, deren linke Seite die Liste darüber wörtlich wiederholt, ist nur Abhaken: links eine Situation,
+  rechts die Form oder der Begriff.
+- Eine Übung zu Verschachtelung braucht vorher auf der Seite ein Bild mit Kästen ineinander.

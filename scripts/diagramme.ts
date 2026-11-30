@@ -318,7 +318,7 @@ export function python(program: Program, lang: Lang): string {
 // Struktogramm ----------------------------------------------------------------------------------------------------
 
 type Shape =
-  | { k: "box"; x: number; y: number; w: number; h: number }
+  | { k: "box"; x: number; y: number; w: number; h: number; bar?: boolean }
   | { k: "line"; x1: number; y1: number; x2: number; y2: number }
   | { k: "text"; x: number; y: number; text: string; anchor: "start" | "middle" | "end"; small?: boolean };
 interface Diagram {
@@ -357,7 +357,11 @@ function sLay(stmts: readonly Stmt[], x: number, y: number, width: number, out: 
     if (s.s === "repeat" || s.s === "while") {
       const end = sLay(s.body, x + S_INDENT, y + S_LINE, width - S_INDENT, out, w);
       out.unshift({ k: "box", x, y, w: width, h: end - y });
-      out.push({ k: "text", x: x + S_PAD, y: y + 20, text: w.stmt(s), anchor: "start" });
+      // Der Balken links ist getönt, damit er als Balken erkennbar ist (Abweichung von coding).
+      out.push(
+        { k: "box", x, y: y + S_LINE, w: S_INDENT, h: end - y - S_LINE, bar: true },
+        { k: "text", x: x + S_PAD, y: y + 20, text: w.stmt(s), anchor: "start" },
+      );
       y = end;
     } else if (s.s === "if") {
       const head = 2 * S_LINE;
@@ -653,8 +657,8 @@ function papFlows(program: Program, w: Words): Flow[] {
 
 const esc = (s: string): string => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const STYLE =
-  ".box{fill:#ffffff;stroke:#1f2a44;stroke-width:1.5}.edge{stroke:#1f2a44;stroke-width:1.5;fill:none}.head{fill:#1f2a44}" +
-  "text{font:13px sans-serif;fill:#111827}text.small{font-size:11px;fill:#374151}.title{font-weight:bold}";
+  ".box{fill:#ffffff;stroke:#1f2a44;stroke-width:1.5}.bar{fill:#c9d4e8}.edge{stroke:#1f2a44;stroke-width:1.5;fill:none}.head{fill:#1f2a44}" +
+  "text{font:13px sans-serif;fill:#111827}text.small{font-size:13px;font-weight:bold;fill:#1f2a44}.title{font-weight:bold}";
 
 const pathOf = (points: [number, number][]): string =>
   points.map(([x, y], i) => `${i === 0 ? "M" : "L"}${x},${y}`).join(" ");
@@ -704,7 +708,7 @@ export function struktogrammSvg(
     body: d.shapes
       .map((s) =>
         s.k === "box"
-          ? `<rect x="${s.x}" y="${s.y}" width="${s.w}" height="${s.h}" class="box"/>`
+          ? `<rect x="${s.x}" y="${s.y}" width="${s.w}" height="${s.h}" class="${s.bar === true ? "box bar" : "box"}"/>`
           : s.k === "line"
             ? `<line x1="${s.x1}" y1="${s.y1}" x2="${s.x2}" y2="${s.y2}" class="edge"/>`
             : `<text x="${s.x}" y="${s.y}" text-anchor="${s.anchor}"${s.small === true ? ' class="small"' : ""}>${esc(s.text)}</text>`,
