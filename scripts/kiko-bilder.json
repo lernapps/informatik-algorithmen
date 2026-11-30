@@ -134,6 +134,26 @@
         "C": [5, 5],
         "D": [6, 4]
       }
+    },
+    "testen-a": {
+      "title": "Spielfeld A: Gang mit Ecke nach 4 Feldern",
+      "map": ["#######", "#S....#", "#####Z#", "#######"],
+      "facing": "east"
+    },
+    "testen-b": {
+      "title": "Spielfeld B: Gang mit Ecke nach 5 Feldern",
+      "map": ["########", "#S.....#", "######Z#", "########"],
+      "facing": "east"
+    },
+    "testen-c": {
+      "title": "Spielfeld C: Raum mit Ecke nach 4 Feldern",
+      "map": ["#######", "#.....#", "#S....#", "#####Z#", "#######"],
+      "facing": "east"
+    },
+    "testen-grenzfall": {
+      "title": "Grenzfall: ein Gang mit nur einem freien Feld",
+      "map": ["####", "#SZ#", "####"],
+      "facing": "east"
     }
   },
   "programme": {
@@ -1859,6 +1879,41 @@
       "texte": {
         "de": ["for i in range(3):", "    vorwaerts()", "    # vorwaerts()", "    links()", "vorwaerts()"],
         "en": ["for i in range(3):", "    forward()", "    # forward()", "    left()", "forward()"]
+      }
+    },
+    "testen-einstieg": {
+      "als": "python",
+      "title": {
+        "de": "Bens Programm",
+        "en": "Ben's program"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 4
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              }
+            ]
+          },
+          {
+            "s": "cmd",
+            "name": "rechts",
+            "args": []
+          },
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          }
+        ]
       }
     }
   }

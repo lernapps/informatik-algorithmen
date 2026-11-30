@@ -81,7 +81,11 @@ Kapitel 4 `text` · Von Blöcken zu Text (9-10, Klasse 9b)
   `src/text/quelltext-aendern.yaml` · drei Schritte Ausführen–Lesen–Ändern, auskommentieren · Übungen `wozu-raute`,
   `welche-zeile-aendern`, `guter-kommentar`, `auskommentiert-zaehlen`, `kommentar-aendert-nichts` · Challenges
   `kiko-aendern-1` (höchstens 1 Zeile ändern), `kiko-aendern-2` (Turtle, nur Zahlen ändern)
-- `programm-testen`: folgt (Plan 02).
+- `programm-testen` · „Ich kann ein Programm mit geeigneten Testfällen prüfen und Fehler finden.“ ·
+  `src/text/programm-testen.yaml` · Definitionen Testfall und Grenzfall · Übungen `welches-feld-zeigt-fehler`,
+  `testfaelle-waehlen` (multiple-choice), `wand-direkt-davor`, `wie-viele-testfaelle-scheitern`, `ein-test-reicht` ·
+  Challenges `kiko-testen-1`, `kiko-testen-2` (Test-Aufgaben: Programm gegeben, Lernende wählen das Rätsel mit
+  „Mit diesem Rätsel testen“; keine Musterlösung, `scripts/challenges.ts` behandelt sie wie Vorhersagen)
 
 Kapitel 5 `variablen` (9-10): folgt (Plan 02); Kapitel 5 beginnt mit der Recap-Seite
 `das-brauchst-du` für `informatik/datentypen`, `informatik/rechnen-und-vergleichen`, `informatik/logische-verknuepfungen`
