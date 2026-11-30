@@ -4,7 +4,7 @@
 # Archetype, as in the app's first plan. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: plan
+phase: code
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -56,7 +56,8 @@ Lernende der Klassen 9 und 10 schreiben Kikos Programme als Struktogramm, Progra
   - Quelltext („auch Programmcode genannt“), Einrückung (4 Leerzeichen, in Python Teil des Programms), Kommentar (`#`,
     sagt wozu; auskommentieren). Python-Fallen: `()` beim Aufruf, `if wand_voraus:` ohne `()` immer wahr, Doppelpunkt,
     `True` groß, keine Umlaute in Namen.
-  - Von Hand ausführen; „Schreibtischtest“ einmal; Tabelle „Trace-Tabelle“ (EN trace table); Spalte „Programmzeile“
+  - Von Hand ausführen; Tabelle „Ablaufverfolgung“ wie in coding, einmal „(auch Trace-Tabelle oder Schreibtischtest)“
+    (Orchestrator, Checkpoint Plan); EN trace table; Spalte „Programmzeile“
     statt „Zeile“ (Konflikt mit Spielfeld-Zeile); Schleifenkopf wird einmal öfter geprüft als der Rumpf läuft.
   - Testfall = Spielfeld + vorher aufgeschriebenes erwartetes Ergebnis; Grenzfall (auch Randfall) = gültig, aber am Rand
     (Länge 0). EN test case, boundary data/test; normal vs. boundary.
@@ -120,8 +121,9 @@ Lernende der Klassen 9 und 10 schreiben Kikos Programme als Struktogramm, Progra
 - [x] (skipped: Keine neue Komponente und keine interaktive Übung; die neuen Diagramme (Struktogramm, PAP) übernehmen das Aussehen der Werkstatt coding.) Draw a sketch of each new component or interactive exercise, in `.vibe/sketches/`.
 - [x] Show the creator, short: goal, new competencies by chapter, slices; in plain words what learners see and do and
       what is new. At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Ja, so bauen; Musterseite struktogramm. coding nennt die Tabelle „Ablaufverfolgung“: als Hauptwort, einmal „(auch Trace-Tabelle oder Schreibtischtest)“; en „trace table“. app-templates 0.33.1 gern gleich heben.
 
 ### Content method
 
@@ -199,7 +201,7 @@ links↔rechts, Schleife falsch geschachtelt, Parameter fest statt variabel), Vo
 
 ### Tasks
 
-- [ ] `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
+- [x] `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
 - [ ] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
       findings before any content. The update replaces the `lernapps-*` skills: read again those you use.
 - [ ] Load skill `lernapps-explainer` and the content guide.
