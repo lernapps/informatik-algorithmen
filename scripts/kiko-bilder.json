@@ -1915,6 +1915,172 @@
           }
         ]
       }
+    },
+    "variable-einstieg": {
+      "als": "python",
+      "title": {
+        "de": "Jonas Programm",
+        "en": "Jona's program"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "set",
+            "name": "schritte",
+            "value": {
+              "e": "num",
+              "value": 0
+            }
+          },
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 3
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              },
+              {
+                "s": "set",
+                "name": "schritte",
+                "value": {
+                  "e": "arith",
+                  "op": "+",
+                  "a": {
+                    "e": "var",
+                    "name": "schritte"
+                  },
+                  "b": {
+                    "e": "num",
+                    "value": 1
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "variable-pseudocode": {
+      "als": "pseudocode",
+      "title": {
+        "de": "Dasselbe Programm als Pseudocode",
+        "en": "The same program as pseudocode"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "set",
+            "name": "schritte",
+            "value": {
+              "e": "num",
+              "value": 0
+            }
+          },
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 3
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              },
+              {
+                "s": "set",
+                "name": "schritte",
+                "value": {
+                  "e": "arith",
+                  "op": "+",
+                  "a": {
+                    "e": "var",
+                    "name": "schritte"
+                  },
+                  "b": {
+                    "e": "num",
+                    "value": 1
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "variable-zwei": {
+      "als": "python",
+      "title": {
+        "de": "Ein Programm mit zwei Variablen",
+        "en": "A program with two variables"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "set",
+            "name": "seite",
+            "value": {
+              "e": "num",
+              "value": 10
+            }
+          },
+          {
+            "s": "set",
+            "name": "laenge",
+            "value": {
+              "e": "num",
+              "value": 0
+            }
+          },
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 3
+            },
+            "body": [
+              {
+                "s": "set",
+                "name": "laenge",
+                "value": {
+                  "e": "arith",
+                  "op": "+",
+                  "a": {
+                    "e": "var",
+                    "name": "laenge"
+                  },
+                  "b": {
+                    "e": "var",
+                    "name": "seite"
+                  }
+                }
+              },
+              {
+                "s": "set",
+                "name": "seite",
+                "value": {
+                  "e": "arith",
+                  "op": "+",
+                  "a": {
+                    "e": "var",
+                    "name": "seite"
+                  },
+                  "b": {
+                    "e": "num",
+                    "value": 10
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
     }
   }
 }

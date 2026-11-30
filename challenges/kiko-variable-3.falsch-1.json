@@ -1,0 +1,30 @@
+{
+  "main": [
+    {
+      "s": "set",
+      "name": "zahl",
+      "value": {
+        "e": "num",
+        "value": 4
+      }
+    },
+    {
+      "s": "while",
+      "cond": {
+        "e": "not",
+        "a": {
+          "e": "sense",
+          "name": "wand-voraus",
+          "args": []
+        }
+      },
+      "body": [
+        {
+          "s": "cmd",
+          "name": "vorwaerts",
+          "args": []
+        }
+      ]
+    }
+  ]
+}

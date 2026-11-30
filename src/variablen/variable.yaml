@@ -1,0 +1,324 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Variable
+  en: Variable
+description:
+  de: "Kiko merkt sich Werte: Variablen anlegen, mit einer Wertzuweisung ändern und ihre Werte in einer Ablaufverfolgung verfolgen."
+  en: "Kiko remembers values: creating variables, changing them with an assignment and following their values in a trace table."
+competencies: [variable]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Kiko zählt mit
+      en: Kiko keeps count
+    blocks:
+      - type: text
+        text:
+          de: |-
+            **Jona:** Am Stand soll Kiko seine Schritte zählen.
+
+            **Selin:** Dann muss er sich eine Zahl merken.
+
+            **Jona:** So? Zeile 4 sieht komisch aus.
+          en: |-
+            **Jona:** At the stand Kiko should count its steps.
+
+            **Selin:** Then it has to remember a number.
+
+            **Jona:** Like this? Line 4 looks strange.
+      - type: single-choice
+        id: zeile-vier
+        text:
+          de: Was bedeutet Zeile 4 in Jonas Programm?
+          en: What does line 4 in Jona's program mean?
+        material:
+          - type: figure
+            image:
+              de: images/kiko-variable-einstieg-de.svg
+              en: images/kiko-variable-einstieg-en.svg
+            alt:
+              de: "Python-Programm mit Zeilennummern: 1 schritte = 0; 2 for i in range(3):; 3 eingerückt vorwaerts(); 4 eingerückt schritte = schritte + 1"
+              en: "Python program with line numbers: 1 schritte = 0; 2 for i in range(3):; 3 indented forward(); 4 indented schritte = schritte + 1"
+            caption:
+              de: Jonas Programm
+              en: Jona's program
+            source:
+              de: eigene Darstellung nach lernapps.net/coding
+              en: own rendering after lernapps.net/coding
+            licence: CC-BY-4.0
+        options:
+          - text:
+              de: Nimm den Wert aus „schritte“, zähl 1 dazu und leg das Ergebnis wieder in „schritte“.
+              en: Take the value from “schritte”, add 1 and put the result back into “schritte”.
+            correct: true
+            info:
+              de: Erst wird rechts gerechnet, dann links gespeichert.
+              en: First the right is worked out, then stored on the left.
+          - text:
+              de: Das ist ein Fehler, weil eine Zahl nie gleich sich selbst plus 1 ist.
+              en: That is a mistake, because a number is never equal to itself plus 1.
+            correct: false
+            info:
+              de: Das = in Python ist kein Gleichheitszeichen wie in Mathe. Es heißt „bekommt den Wert“.
+              en: The = in Python is not an equals sign as in maths. It means “gets the value”.
+          - text:
+              de: Kiko geht noch einen Schritt.
+              en: Kiko takes one more step.
+            correct: false
+            info:
+              de: Den Schritt macht Zeile 3. Zeile 4 merkt sich nur die Zahl.
+              en: Line 3 makes the step. Line 4 only remembers the number.
+          - text:
+              de: Zeile 4 prüft, ob „schritte“ größer geworden ist.
+              en: Line 4 checks whether “schritte” has got bigger.
+            correct: false
+            info:
+              de: Zeile 4 prüft nichts, sie ändert einen Wert.
+              en: Line 4 checks nothing, it changes a value.
+        explanation:
+          de: „schritte“ ist eine Variable. Zeile 4 erhöht ihren Wert bei jedem Durchlauf um 1.
+          en: “schritte” is a variable. Line 4 raises its value by 1 in each pass.
+  - type: section
+    id: idee
+    title:
+      de: Eine Kiste mit Namen
+      en: A box with a name
+    blocks:
+      - type: definition
+        term:
+          de: Variable
+          en: variable
+        explanation:
+          de: "Eine Variable ist wie eine Kiste mit Namen, in der ein Wert liegt. Das Programm kann ihn lesen und ändern."
+          en: "A variable is like a box with a name that holds a value. The program can read and change it."
+      - type: definition
+        term:
+          de: Wertzuweisung
+          en: assignment
+        explanation:
+          de: "Eine Wertzuweisung legt einen Wert in eine Variable: in Python mit =, im Pseudocode mit ←. Erst wird rechts gerechnet."
+          en: "An assignment puts a value into a variable: in Python with =, in pseudocode with ←. The right side is worked out first."
+      - type: figure
+        image:
+          de: images/kiko-variable-pseudocode-de.svg
+          en: images/kiko-variable-pseudocode-en.svg
+        alt:
+          de: "Pseudocode mit Zeilennummern: 1 schritte ← 0; 2 WIEDERHOLE 3 MAL; 3 eingerückt gehe vorwärts; 4 eingerückt schritte ← schritte + 1; 5 ENDE WIEDERHOLE"
+          en: "Pseudocode with line numbers: 1 schritte ← 0; 2 REPEAT 3 TIMES; 3 indented move forward; 4 indented schritte ← schritte + 1; 5 END REPEAT"
+        caption:
+          de: "Als Pseudocode: Der Pfeil zeigt, wohin der Wert kommt."
+          en: "As pseudocode: the arrow shows where the value goes."
+        source:
+          de: eigene Darstellung nach lernapps.net/coding
+          en: own rendering after lernapps.net/coding
+        licence: CC-BY-4.0
+      - type: table
+        caption:
+          de: "Ablaufverfolgung für „schritte“ (Zeilen des Python-Programms)"
+          en: "Trace table for “schritte” (lines of the Python program)"
+        header:
+          - { de: Schritt, en: Step }
+          - { de: Programmzeile, en: Program line }
+          - { de: schritte, en: schritte }
+        rows:
+          - - { de: "1", en: "1" }
+            - { de: "1", en: "1" }
+            - { de: "0", en: "0" }
+          - - { de: "2", en: "2" }
+            - { de: "4", en: "4" }
+            - { de: "1", en: "1" }
+          - - { de: "3", en: "3" }
+            - { de: "4", en: "4" }
+            - { de: "2", en: "2" }
+          - - { de: "4", en: "4" }
+            - { de: "4", en: "4" }
+            - { de: "3", en: "3" }
+      - type: note
+        title:
+          de: Merke
+          en: Remember
+        blocks:
+          - type: text
+            text:
+              de: >-
+                Das = ist keine Gleichung. „schritte = schritte + 1“ heißt: um 1 erhöhen.
+              en: >-
+                The = is not an equation. “schritte = schritte + 1” means: raise by 1.
+  - type: section
+    id: ausprobieren
+    title:
+      de: Selbst ausprobieren
+      en: Try it yourself
+    blocks:
+      - type: text
+        text:
+          de: |-
+            **In der Werkstatt, Challenge 1:**
+
+            1. Öffne die [Challenge „Die Spirale“](https://lernapps.net/coding/app/?c=xVbNbttGEH6VwZ5alKLlNGltAj6kcAoEAYo2MRoghg9L7ojcan_U3aFoySDgB0nbS9FHyCk3vYmfpJglZTmtjPYQQCcuh7P7zX4czPfdiJkPVpIojjOhlSjEXM_9ZCmDlqXBybHIBGkyKIoboVAU4lwjvFnoIA2KTKAThbhoEGIKiT4TJOP8PvuFdgg_j6eBjgTIkVc6EoLVw6uFH6RFB61T4_tbDJTDSws_Bl8HaS00kkDpB2dF1ISg0KVkeDLN0v5Xeu6hxobgZGKl4SV-kXK_LOBFALP5s50RaGsxgJIxoikRfmqlCpJAljl8v_lYD1W-Q20QGu3WbQbRc_YI62TVwC-oMMB5wKZ1NbQWjqdQh82HzR8YoNNB5XAunYM16qpxSENtfIk6yPaexXxL43NY7ogCCaW_hk5TAxKctAjSKZCwlKbFHF46oAZhMfCT1stPqWlkHMOmxcSP3PKjPMaHzMAJkLYYC9AEnTTzYWdk1PhrKwOCrKV2Qwm8yuG5UuAdgmGmogfiPzQg18F3EcoVEyJnhAGQ-aI2uBwuGnRjFUF2A1AdcDV2UM4t1PlgFPcQrRbcRdQGSu22xBC1d6lbK-9muuastUbDTyu1E8XljYiiEJVVIhNMnCgE31VkQoY6pgSOudbyicyOKJ5M-6s-27NTBWxwErBqKE7SjscPOX3skP-E__qw8E8PC__ssPDfHBb-28PCnxwW_vSzwV_1mYgkA_EouBbF6bNMrERx_HSaiU67Oc-Iad-zQnlvSn8tisttff8G6zRP98ansROR1mn8jBNWZIJzHYqrB5ifjJ-ItLtLGou7cvfPny0LARcoKemuxbg3-6TPROnV6v8Pu6UM_yzn8_HOzBttNaVqI-Ei8kibMtUYOXp5lYmqwWrOa1Fqoya1YVkUmWg8Vk0kdHFSo0SnMFBxzMw22tGAvMdLlDj31g4GwoHDdusE2FWc5fA63QCW3sIZKBlmEDVLoykjQSRs0BWjXp2Nz6_g7vavPWpcI7EeO-xGMU2qfJbDhU_yFXTdEPgZnLF-WrmCSKyUmiKa2X4U5v7eT3H1o9uosdl8CATaJafwdtuGravZ4LCYcnx0HRkMNEKHg5eqMWw-VnPKH3ozLjzJdInGuzqCdlErTLUb7xdZ-tCldxbpDLRT6AjVvQ3IRX-ViaXGjuUYr7k_S1klo9cGc-_3jrQbDKWeT6SpfdDUWHRHWy53q6NthY9teWQX95oscQf5rk1XhnUb4E1i-O72922b3N2-3-J8J6s50PDHFrLmtPe7tN9E3_d_Aw).
+            2. Füg in der Schleife eine Zeile hinzu, die „seite“ nach jeder Drehung um 10 erhöht.
+            3. Drück „Start“ und vergleich mit der grauen Spirale.
+
+            **Challenge 2:**
+
+            1. Öffne die [Challenge „Schritte zählen“](https://lernapps.net/coding/app/?c=fVXNjts2EH6VAXNJEK2y7lHAHrbttigKFEW2aIFd7IESR-LU1NAlR1bshYE8SNpc9hly6s1vkicpRv5NgtQ-iCL5zXz65u_RtDH1Vkw1Kww5U5k5zePF0iaydcCLb0xhhCSgqR6NQ1OZ28YnEkFYb598QDaFQTaV-S4OLMQdZMFFNpvCiM3zI-xnmkfo0AvUlGE9JPjDsivhe0L4fe8N8sF2jiGA7eGGHUK2HXIBIyEsCQPCDxgcJsAEHXaWO2SgLCX81MOvKXbJ9r2y8KIGI5_MXsFlAbZWbN7xF-DYeGBqvEBPUsJN6rZPvEbAvGP34_aJOwT1WCM5ZHi9fZKMATKxgyWm3HhCPQiWuwpuiBFazIJwZ30AT6GVnYvyoNYkx2jDPMOwAIkgHvU9lHAt0wuym57LL8XxcQgOsl2BjyP0lleQ_xpswgwkMCJLCb95hMVODLAhoXUr8DZ_pkU9iEJcxAwcBRoNIqxQSrh2TnnR3lYTUyIXU4bYTrxkjLAY1uuAGbxdIjhqW0zIAgG5E58rsNDSG3TAQ6-iH914DItSU2SMKTjNEVktNEuCrVeJWLwpjApLkafMbCK31OnF3i5MdW-e7X-mMM9uy7Is76blYfehMK1tiDtTGbRZzEbzMcZQxzcKX8Y0WkySTWEC8VyfCRs_beSocURTmClmpjCjZXexjMkO0znKWk8PkdljGdVtFptkR5TYVPePJptKIWrO9vqRhxBMJsIwlZbu89Cfti43m2KHHT1NPprI7ng1qj17eM3IGU8OPqVrU5dNdf-gEtTRrY6kmt6dMOeKHBH6V4F6kqy-dqVdzS4vVU7Munv_-JXo7EJziot52GweCtN4bOaKM2uLPshFO1VzdVTloTCeeG966h2_2MbDn-iwhyPN5y-gH_JZPg89zKBL2w_b95hgxOSQS3g9BRWWsYcrcDa1Z2WEoc4yNQrkY2Fet6LtQT2e-zqi-iELdCmOUK9gVp4d2BVksewg8lQgiTovh2q5AtKW0WrW779KewvjgHCHFFB74_ZDEiAGRwi3jQ9ILRbgKOFcYGAldsapgC4gNR5GJAEk7jBt_23mpyajdcs4QtCGVGOI3GUgzuRwIhViXBR7nno8fmqe2CEL7tpQtj1-Rn7H2yNt30t13liOy5cwg-dRO-d8SOuzOy-vYPbiE54TR8r_Zydp50vypRlNqyXhaCoj-EYro7bNNHqGFI4T6BXxbtbR_MKGLiYS3yO_OpTxafXqQOxrkK-gtFZsjSeXd8MUkWnc3SIJwse3_xym3ce37w5-vrXN_DAEFrbTa-9O1_42m83mPw).
+            2. Erhöh „schritte“ bei jedem Schritt um 1, dann „Start“.
+
+            **Challenge 3:**
+
+            1. Öffne die [Challenge „Genau so weit, wie zahl sagt“](https://lernapps.net/coding/app/?c=fVTBjtw2DP0VgrmkgMY7i-ZkNJegSQ_tbYEW2MUeaJu2CcvSVJLHO7MwsIf-Qa9pe8k39JTb_Ml-SSPZngmKbg0Ykmnq8ZF81CPW1vUUML9WKBXm2ElnN3tyQoXmzbeoMEjQjPkjVow5_sCGBvAWRpagYBSGI7UaPDUBFbLBHN8_UBn0AchDTS4ui8vB46QwkO_OeD9KZ8FbraFZkffCmuED64odNNyymeOIgWj5eSFnFtTAbVAwmAoqMiZ9s4FCsxRf1uen38FI2QYoxMNxcPALmSqDn7iBiurTZweedeEDsBg-gwMZBZVwem_K1kkIDMfTp1YvwTR5D4n9QtFbTaZh8MLQ6YjmgPSSu_iQwek3U7FbCpZIZWvJEpB4CBZG0h3wpYQ9mQP4Xwdy7ON3aBnWBl0Kq4BMFf_FCtjdnLcNMOwiZjwzktYZfLAOQiteQemYAgNdwGwNBzs4sKOB0FKA0g4mzBF94N0SRHOYE09Mx1Y0g4TI3vekNccANHcng-9tolG2qTbJFjUwWqerKIJw2EUZaCoOTkxoUeGenRdrkiZLa2ppomNPO8zv8NX6oMJXN1mW3WZZ2p_t9wprKsU0mCOTDzhFzVmrC_sQEfbWjcQueFS49CzuOBzjuhYDFTouW8MzoUazlG3E9oFcmAmJwfzuET3m8TgqNNTHZGKWCUoPaXCizQz9xfRmmu4nhVp6CT56pOpifr3dRq7so_XuXmHZctnFPR6F9YadizRiqILNEI5hU2hbdvmFocKRXcgjhbdvIt9WTEJb5i3qfm9dmqSbstUsNb8g_YIFtkCmPn0yTVBwHHp4x-J3whr8OhNvYXtW8TuureOkF23t7j8klmSVSuiBAmwV1NZFtfc7zf8CndTCeZbY-ed3SUZ5knhFTgycW_r6mzSbKZ9bFs1zJuejQw_X0LjT36e_2EFPX4_g_0QR46VKIv86UpwFAh1jpbR66thfAAppGnZQHOA6w-le4V54xBwDP6QGUpluwcHp82V4JWa-j6XbkG6sk9D2bK7W8l12Vyvrl468cCqqjgq-hLwd3Olz2aWb8YblC-_npz9XKTw_fTy3lspuvUl21ES3jxe3P3Capn8A).
+            2. Zähl die Schritte in einer eigenen Variable; Kiko geht, solange sie kleiner als „zahl“ ist. Dann „Start“.
+
+            **Challenge 4 und 5:**
+
+            1. Öffne [„Zwei Kisten im Blick“](https://lernapps.net/coding/app/?c=jVbNbtw2EH6VAU8tIq9309ZBdXPiIihyaGADMWrDB4qaFVlR5IIcrbw2FtgHsd1LnqGn3Pwm-yTFUNof13aRk_gzM983v9StmPrQSBL5JBOmFLmoTe0PSBZoLR5MRCbIkEWR34oSRS4uOjTwyURCB6aB99aoWmQCncjFuSSljauAOg-Fv8YolpkgGeut-kkLUVaRYO6DbGMGHVqlEc4xEEJpcGM7oiGE1pVgJboKoUDTwHFhZTsFLQt0I5iM4OLxq7YZdAbBTwku0FiEd2Afv7ZTynp9rCB6mBu0CKdoNDqQDn5Yrx7SDkp5065Xdz-O4O0IzpQOaAowDv7CclBIxBLFLC2fkUuEMnBS6RKbLY0KmS5HKtIIfhrBSXj8pmpYrx7OSAZar-5y-GRqD9PHbzoQlDLC5-CrIJsGUnwG5DqSJII5hsqiUZpGcKw0ta7KB7QjCKi0Q4LGEDALJpxBuQ1mhUGWzJVGm4z96VuYBSyNIui0URrm0rYYgTT2GRx05b6vc2Rhi0lq1tOF0LqYUvLBt45A-44zgg6scRwLvk9mGlmzpiRopFtA8F3kZNwdlyVv1qv7PhPngYGNIw8olea7BDgwfJmXnBKGDaSWkWFT5D8HjBHWq7vT1q1X90PYlQzBYATf0r4zWdp0PtRR-xko38xkwDiCDzLgtLV5j3AESlrVWkkYoTOkd_wGesxA0uCtb9DRiFui88GW3BO0mHFXUBu4xzIxxxCNd6kblXdTU7HUjUHL30YaJ_LLq2UmIpcPn12L_GiciYXIJ7-MM9EZV7PweLnk1vPeFv5a5JeiQs0AZUCNB1wpFA_aRrAGlhi0T_gR6SbxkMHIIh31VSWu9jAHHrciipxVRCacbDBtDPX6tk0zgw9dwhmOJuPlMntBs0_i_6ruNAPOUFKaTQ3GF4V_Xmai8OViy1M15Q5tiIYMVUwCfDaX4b-OLK82iE-0nwfxiaEnPH4d74x8h8MyGNIiE34mcvGGLW9untAblNnHF-8H-i-H-sUkfSfwYHgP91l2l1fssbCmMZRyEwlnke_GXJIY-fTyKhNKo6p5LeY-aAxRVqnO9nbcIv1TlPqAB53I3-3qk8tw688QlCuufG0c9RlJz85H1GmSnilt0UwRTltXIk_dMCzLNig9gt_dsJ_wzB662HmlYTLON5OmM6GEMbyByXg7ST96IB18W_VDwHo_g-D5iSgW_SIZ748mg2ETIZKxdt94gco3GLf2OYXJh99C5AeC35iewfAKNTAZQxUe_3n8G8MITgwChkibp4vdkDb6fJB_O842UHv0_3B2MQzPNKxKvx2xFQ_eYsHScOaTd1PDXPjcxFfsLjmRBjuebnjN1VdIlf4D2mC3vwOHxvX_H6Y-kLbyXIQNusNtfrerww3T11Re0eJK5Ara_cC0_Rt80wY4S8zXq4cvg_x6dbfBeS9VDdT7O5MVi93txO65uf4F), dann [„Ist der Weg frei?“](https://lernapps.net/coding/app/?c=tVbNbtw2EH6VAX1JUFm2UyAHXQK3RgGjlyIOatSGD7PiSGKXIrfkaGWvIWAfZO1TniGn3Pwm-yTFUPtjN06BHronUuT8fDMfv9l7VfnQIqviJFNGq0JNzdQfMk7IWjp8pzLFhi2p4l5pUoU6jwyaAlxSDVUg80Flilw6AG4IeryD0hKGD2rIFGOc7k1dsvzVRKZkC5GpYfgUOsqgJ-dg7uV86mFKxhFcotNgImcQvYsMv6CNlMNZBxHryHIduyi2tmwILikwQSybYJgJOqfHMBMyLZxOLHYVNDghl8NJDldPnxubQW8IfMVwRcYSvAf79LmrOEvWlmqIHuaGLMFHMg05QAdv1svHtAONi269XL3N4V0OF2UTyEzAOPiT9MYAtNkklqXlt9mljDJwWDaa2l0eNUm-5AR_Dj_mcBaevpZTWC8fLxgDr5erHM4wQtpVZDUsBBGDM2XDgDamjAxzvu3Rp4Zg4m83cb3VMRUfegHGDQUCE8F56NFawVEF7xh8lZqSAdlI2yb84TuYBdKmZOgbUzYwR9tR3CPEPcK5xBBcQpFZ8HXAFkLnYurEz75zDI3vpRHkwErv36fz5KTFqVgiQ4vuDoLvo_Rgdaq1bNbLh7EBl8EwgXHsgbBs5CwF_PfEsGIK25gNRombCv5boBhhvVx97Nx6-ZCDlC9KtSH-1WEg0J6kXAxlQoARUDg9y4X7vQ9WC_n5bib0tzi5C8ZxozI1pxCNd-nVld5VppaLLc5Uca0Oxp_K1MFFnufj6uDg4Gq3ktObTFVYGlerQhFGVoO8N-_txN-Kl7kPPVLgqDIVvUVXk8pU4obKVI9OH47PR86JF3I6x2BwYmUZqGwcSZSEeEzPOFVc36uoCjERd9gKtG1lkwvbJbWQ765r95-OhyF7xVYa8Y2dlwu43UZykfYWL3PHUEdVXN8MO_eJaSoVVm9dzDH8I-SQqYnXdztAZav3N54Xbxcg-w_IMZjUaD9ThfrhOZgXmezMJZtXq3Yy_O9luxluhkxZ0xqOYisMjqo4OT4WRlHkdDFTZUPlNG641VCIWCeCPNsJ28fRIcuFSJkq3u-JJfx5XrOE4kaY2xiX4mxmhTwqHWQ6pEFw6rj3gaFrCzgfhX-cE_sx8UaU7G0GGl3SzPGFj2K11T_xyl1IsgLoYk8Bgu-cLsBUewHE1_VvFyJ5NnHrXPrzfMBZ4oXI2Kj_44xL9pJ1mp3otGi3SD7MwtPXijfyKJ4LcL5sBFmLNo2J5ulLYMCu2gE5T3INFiMnlUvuI6PT8UXa40S2NmmXexFk7CZ4VxK0PoyqGNnPYq4G6aqhXhWK6VZINcEyDfIu2N08PzJu_PNgpodoay-Ub8kd7Zq9Wx1t8_6eyXeshJZCp13Iq24cgosuwAWJ2q-Xj79v7q-Xq22cn7CcAvtx3GAt11b7aw9qGIa_AQ).
+            2. Füll die Ablaufverfolgung aus, wie die Aufgabe dort sagt. Dann drück „Start“.
+          en: |-
+            **In the workshop, challenge 1:**
+
+            1. Open the [challenge “The spiral”](https://lernapps.net/coding/en/app/?c=xVbNbttGEH6VwZ5alKLlNGltAj6kcAoEAYo2MRoghg9L7ojcan_U3aFoySDgB0nbS9FHyCk3vYmfpJglZTmtjPYQQCcuh7P7zX4czPfdiJkPVpIojjOhlSjEXM_9ZCmDlqXBybHIBGkyKIoboVAU4lwjvFnoIA2KTKAThbhoEGIKiT4TJOP8PvuFdgg_j6eBjgTIkVc6EoLVw6uFH6RFB61T4_tbDJTDSws_Bl8HaS00kkDpB2dF1ISg0KVkeDLN0v5Xeu6hxobgZGKl4SV-kXK_LOBFALP5s50RaGsxgJIxoikRfmqlCpJAljl8v_lYD1W-Q20QGu3WbQbRc_YI62TVwC-oMMB5wKZ1NbQWjqdQh82HzR8YoNNB5XAunYM16qpxSENtfIk6yPaexXxL43NY7ogCCaW_hk5TAxKctAjSKZCwlKbFHF46oAZhMfCT1stPqWlkHMOmxcSP3PKjPMaHzMAJkLYYC9AEnTTzYWdk1PhrKwOCrKV2Qwm8yuG5UuAdgmGmogfiPzQg18F3EcoVEyJnhAGQ-aI2uBwuGnRjFUF2A1AdcDV2UM4t1PlgFPcQrRbcRdQGSu22xBC1d6lbK-9muuastUbDTyu1E8XljYiiEJVVIhNMnCgE31VkQoY6pgSOudbyicyOKJ5M-6s-27NTBWxwErBqKE7SjscPOX3skP-E__qw8E8PC__ssPDfHBb-28PCnxwW_vSzwV_1mYgkA_EouBbF6bNMrERx_HSaiU67Oc-Iad-zQnlvSn8tisttff8G6zRP98ansROR1mn8jBNWZIJzHYqrB5ifjJ-ItLtLGou7cvfPny0LARcoKemuxbg3-6TPROnV6v8Pu6UM_yzn8_HOzBttNaVqI-Ei8kibMtUYOXp5lYmqwWrOa1Fqoya1YVkUmWg8Vk0kdHFSo0SnMFBxzMw22tGAvMdLlDj31g4GwoHDdusE2FWc5fA63QCW3sIZKBlmEDVLoykjQSRs0BWjXp2Nz6_g7vavPWpcI7EeO-xGMU2qfJbDhU_yFXTdEPgZnLF-WrmCSKyUmiKa2X4U5v7eT3H1o9uosdl8CATaJafwdtuGravZ4LCYcnx0HRkMNEKHg5eqMWw-VnPKH3ozLjzJdInGuzqCdlErTLUb7xdZ-tCldxbpDLRT6AjVvQ3IRX-ViaXGjuUYr7k_S1klo9cGc-_3jrQbDKWeT6SpfdDUWHRHWy53q6NthY9teWQX95oscQf5rk1XhnUb4E1i-O72922b3N2-3-J8J6s50PDHFrLmtPe7tN9E3_d_Aw).
+            2. Add a line in the loop that raises “seite” by 10 after each turn.
+            3. Press “Run” and compare with the grey spiral.
+
+            **Challenge 2:**
+
+            1. Open the [challenge “Counting steps”](https://lernapps.net/coding/en/app/?c=fVXNjts2EH6VAXNJEK2y7lHAHrbttigKFEW2aIFd7IESR-LU1NAlR1bshYE8SNpc9hly6s1vkicpRv5NgtQ-iCL5zXz65u_RtDH1Vkw1Kww5U5k5zePF0iaydcCLb0xhhCSgqR6NQ1OZ28YnEkFYb598QDaFQTaV-S4OLMQdZMFFNpvCiM3zI-xnmkfo0AvUlGE9JPjDsivhe0L4fe8N8sF2jiGA7eGGHUK2HXIBIyEsCQPCDxgcJsAEHXaWO2SgLCX81MOvKXbJ9r2y8KIGI5_MXsFlAbZWbN7xF-DYeGBqvEBPUsJN6rZPvEbAvGP34_aJOwT1WCM5ZHi9fZKMATKxgyWm3HhCPQiWuwpuiBFazIJwZ30AT6GVnYvyoNYkx2jDPMOwAIkgHvU9lHAt0wuym57LL8XxcQgOsl2BjyP0lleQ_xpswgwkMCJLCb95hMVODLAhoXUr8DZ_pkU9iEJcxAwcBRoNIqxQSrh2TnnR3lYTUyIXU4bYTrxkjLAY1uuAGbxdIjhqW0zIAgG5E58rsNDSG3TAQ6-iH914DItSU2SMKTjNEVktNEuCrVeJWLwpjApLkafMbCK31OnF3i5MdW-e7X-mMM9uy7Is76blYfehMK1tiDtTGbRZzEbzMcZQxzcKX8Y0WkySTWEC8VyfCRs_beSocURTmClmpjCjZXexjMkO0znKWk8PkdljGdVtFptkR5TYVPePJptKIWrO9vqRhxBMJsIwlZbu89Cfti43m2KHHT1NPprI7ng1qj17eM3IGU8OPqVrU5dNdf-gEtTRrY6kmt6dMOeKHBH6V4F6kqy-dqVdzS4vVU7Munv_-JXo7EJziot52GweCtN4bOaKM2uLPshFO1VzdVTloTCeeG966h2_2MbDn-iwhyPN5y-gH_JZPg89zKBL2w_b95hgxOSQS3g9BRWWsYcrcDa1Z2WEoc4yNQrkY2Fet6LtQT2e-zqi-iELdCmOUK9gVp4d2BVksewg8lQgiTovh2q5AtKW0WrW779KewvjgHCHFFB74_ZDEiAGRwi3jQ9ILRbgKOFcYGAldsapgC4gNR5GJAEk7jBt_23mpyajdcs4QtCGVGOI3GUgzuRwIhViXBR7nno8fmqe2CEL7tpQtj1-Rn7H2yNt30t13liOy5cwg-dRO-d8SOuzOy-vYPbiE54TR8r_Zydp50vypRlNqyXhaCoj-EYro7bNNHqGFI4T6BXxbtbR_MKGLiYS3yO_OpTxafXqQOxrkK-gtFZsjSeXd8MUkWnc3SIJwse3_xym3ce37w5-vrXN_DAEFrbTa-9O1_42m83mPw).
+            2. Raise “schritte” by 1 with every step, then “Run”.
+
+            **Challenge 3:**
+
+            1. Open the [challenge “Exactly as far as zahl says”](https://lernapps.net/coding/en/app/?c=fVTBjtw2DP0VgrmkgMY7i-ZkNJegSQ_tbYEW2MUeaJu2CcvSVJLHO7MwsIf-Qa9pe8k39JTb_Ml-SSPZngmKbg0Ykmnq8ZF81CPW1vUUML9WKBXm2ElnN3tyQoXmzbeoMEjQjPkjVow5_sCGBvAWRpagYBSGI7UaPDUBFbLBHN8_UBn0AchDTS4ui8vB46QwkO_OeD9KZ8FbraFZkffCmuED64odNNyymeOIgWj5eSFnFtTAbVAwmAoqMiZ9s4FCsxRf1uen38FI2QYoxMNxcPALmSqDn7iBiurTZweedeEDsBg-gwMZBZVwem_K1kkIDMfTp1YvwTR5D4n9QtFbTaZh8MLQ6YjmgPSSu_iQwek3U7FbCpZIZWvJEpB4CBZG0h3wpYQ9mQP4Xwdy7ON3aBnWBl0Kq4BMFf_FCtjdnLcNMOwiZjwzktYZfLAOQiteQemYAgNdwGwNBzs4sKOB0FKA0g4mzBF94N0SRHOYE09Mx1Y0g4TI3vekNccANHcng-9tolG2qTbJFjUwWqerKIJw2EUZaCoOTkxoUeGenRdrkiZLa2ppomNPO8zv8NX6oMJXN1mW3WZZ2p_t9wprKsU0mCOTDzhFzVmrC_sQEfbWjcQueFS49CzuOBzjuhYDFTouW8MzoUazlG3E9oFcmAmJwfzuET3m8TgqNNTHZGKWCUoPaXCizQz9xfRmmu4nhVp6CT56pOpifr3dRq7so_XuXmHZctnFPR6F9YadizRiqILNEI5hU2hbdvmFocKRXcgjhbdvIt9WTEJb5i3qfm9dmqSbstUsNb8g_YIFtkCmPn0yTVBwHHp4x-J3whr8OhNvYXtW8TuureOkF23t7j8klmSVSuiBAmwV1NZFtfc7zf8CndTCeZbY-ed3SUZ5knhFTgycW_r6mzSbKZ9bFs1zJuejQw_X0LjT36e_2EFPX4_g_0QR46VKIv86UpwFAh1jpbR66thfAAppGnZQHOA6w-le4V54xBwDP6QGUpluwcHp82V4JWa-j6XbkG6sk9D2bK7W8l12Vyvrl468cCqqjgq-hLwd3Olz2aWb8YblC-_npz9XKTw_fTy3lspuvUl21ES3jxe3P3Capn8A).
+            2. Count the steps in a variable of your own; Kiko walks while it is smaller than “zahl”. Then “Run”.
+
+            **Challenges 4 and 5:**
+
+            1. Open [“Watching two boxes”](https://lernapps.net/coding/en/app/?c=jVbNbtw2EH6VAU8tIq9309ZBdXPiIihyaGADMWrDB4qaFVlR5IIcrbw2FtgHsd1LnqGn3Pwm-yTFUNof13aRk_gzM983v9StmPrQSBL5JBOmFLmoTe0PSBZoLR5MRCbIkEWR34oSRS4uOjTwyURCB6aB99aoWmQCncjFuSSljauAOg-Fv8YolpkgGeut-kkLUVaRYO6DbGMGHVqlEc4xEEJpcGM7oiGE1pVgJboKoUDTwHFhZTsFLQt0I5iM4OLxq7YZdAbBTwku0FiEd2Afv7ZTynp9rCB6mBu0CKdoNDqQDn5Yrx7SDkp5065Xdz-O4O0IzpQOaAowDv7CclBIxBLFLC2fkUuEMnBS6RKbLY0KmS5HKtIIfhrBSXj8pmpYrx7OSAZar-5y-GRqD9PHbzoQlDLC5-CrIJsGUnwG5DqSJII5hsqiUZpGcKw0ta7KB7QjCKi0Q4LGEDALJpxBuQ1mhUGWzJVGm4z96VuYBSyNIui0URrm0rYYgTT2GRx05b6vc2Rhi0lq1tOF0LqYUvLBt45A-44zgg6scRwLvk9mGlmzpiRopFtA8F3kZNwdlyVv1qv7PhPngYGNIw8olea7BDgwfJmXnBKGDaSWkWFT5D8HjBHWq7vT1q1X90PYlQzBYATf0r4zWdp0PtRR-xko38xkwDiCDzLgtLV5j3AESlrVWkkYoTOkd_wGesxA0uCtb9DRiFui88GW3BO0mHFXUBu4xzIxxxCNd6kblXdTU7HUjUHL30YaJ_LLq2UmIpcPn12L_GiciYXIJ7-MM9EZV7PweLnk1vPeFv5a5JeiQs0AZUCNB1wpFA_aRrAGlhi0T_gR6SbxkMHIIh31VSWu9jAHHrciipxVRCacbDBtDPX6tk0zgw9dwhmOJuPlMntBs0_i_6ruNAPOUFKaTQ3GF4V_Xmai8OViy1M15Q5tiIYMVUwCfDaX4b-OLK82iE-0nwfxiaEnPH4d74x8h8MyGNIiE34mcvGGLW9untAblNnHF-8H-i-H-sUkfSfwYHgP91l2l1fssbCmMZRyEwlnke_GXJIY-fTyKhNKo6p5LeY-aAxRVqnO9nbcIv1TlPqAB53I3-3qk8tw688QlCuufG0c9RlJz85H1GmSnilt0UwRTltXIk_dMCzLNig9gt_dsJ_wzB662HmlYTLON5OmM6GEMbyByXg7ST96IB18W_VDwHo_g-D5iSgW_SIZ748mg2ETIZKxdt94gco3GLf2OYXJh99C5AeC35iewfAKNTAZQxUe_3n8G8MITgwChkibp4vdkDb6fJB_O842UHv0_3B2MQzPNKxKvx2xFQ_eYsHScOaTd1PDXPjcxFfsLjmRBjuebnjN1VdIlf4D2mC3vwOHxvX_H6Y-kLbyXIQNusNtfrerww3T11Re0eJK5Ara_cC0_Rt80wY4S8zXq4cvg_x6dbfBeS9VDdT7O5MVi93txO65uf4F), then [“Is the way clear?”](https://lernapps.net/coding/en/app/?c=tVbNbtw2EH6VAX1JUFm2UyAHXQK3RgGjlyIOatSGD7PiSGKXIrfkaGWvIWAfZO1TniGn3Pwm-yTFUPtjN06BHronUuT8fDMfv9l7VfnQIqviJFNGq0JNzdQfMk7IWjp8pzLFhi2p4l5pUoU6jwyaAlxSDVUg80Flilw6AG4IeryD0hKGD2rIFGOc7k1dsvzVRKZkC5GpYfgUOsqgJ-dg7uV86mFKxhFcotNgImcQvYsMv6CNlMNZBxHryHIduyi2tmwILikwQSybYJgJOqfHMBMyLZxOLHYVNDghl8NJDldPnxubQW8IfMVwRcYSvAf79LmrOEvWlmqIHuaGLMFHMg05QAdv1svHtAONi269XL3N4V0OF2UTyEzAOPiT9MYAtNkklqXlt9mljDJwWDaa2l0eNUm-5AR_Dj_mcBaevpZTWC8fLxgDr5erHM4wQtpVZDUsBBGDM2XDgDamjAxzvu3Rp4Zg4m83cb3VMRUfegHGDQUCE8F56NFawVEF7xh8lZqSAdlI2yb84TuYBdKmZOgbUzYwR9tR3CPEPcK5xBBcQpFZ8HXAFkLnYurEz75zDI3vpRHkwErv36fz5KTFqVgiQ4vuDoLvo_Rgdaq1bNbLh7EBl8EwgXHsgbBs5CwF_PfEsGIK25gNRombCv5boBhhvVx97Nx6-ZCDlC9KtSH-1WEg0J6kXAxlQoARUDg9y4X7vQ9WC_n5bib0tzi5C8ZxozI1pxCNd-nVld5VppaLLc5Uca0Oxp_K1MFFnufj6uDg4Gq3ktObTFVYGlerQhFGVoO8N-_txN-Kl7kPPVLgqDIVvUVXk8pU4obKVI9OH47PR86JF3I6x2BwYmUZqGwcSZSEeEzPOFVc36uoCjERd9gKtG1lkwvbJbWQ765r95-OhyF7xVYa8Y2dlwu43UZykfYWL3PHUEdVXN8MO_eJaSoVVm9dzDH8I-SQqYnXdztAZav3N54Xbxcg-w_IMZjUaD9ThfrhOZgXmezMJZtXq3Yy_O9luxluhkxZ0xqOYisMjqo4OT4WRlHkdDFTZUPlNG641VCIWCeCPNsJ28fRIcuFSJkq3u-JJfx5XrOE4kaY2xiX4mxmhTwqHWQ6pEFw6rj3gaFrCzgfhX-cE_sx8UaU7G0GGl3SzPGFj2K11T_xyl1IsgLoYk8Bgu-cLsBUewHE1_VvFyJ5NnHrXPrzfMBZ4oXI2Kj_44xL9pJ1mp3otGi3SD7MwtPXijfyKJ4LcL5sBFmLNo2J5ulLYMCu2gE5T3INFiMnlUvuI6PT8UXa40S2NmmXexFk7CZ4VxK0PoyqGNnPYq4G6aqhXhWK6VZINcEyDfIu2N08PzJu_PNgpodoay-Ub8kd7Zq9Wx1t8_6eyXeshJZCp13Iq24cgosuwAWJ2q-Xj79v7q-Xq22cn7CcAvtx3GAt11b7aw9qGIa_AQ).
+            2. Fill in the trace table as the task there says. Then press “Run”.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: generated
+        id: wert-am-ende
+        given:
+          a: { int: [0, 10] }
+          b: { int: [2, 5] }
+          n: { int: [3, 6] }
+        where: ["a + n * b != n * b", "a + n * b != a + b", "a + n * b != a + (n - 1) * b", "n * b != a + b"]
+        task:
+          text:
+            de: "Am Anfang steht „x = {{a}}“. Danach kommt „for i in range({{n}}):“ und eingerückt darunter „x = x + {{b}}“. Welchen Wert hat x am Ende?"
+            en: "At the start there is “x = {{a}}”. Then comes “for i in range({{n}}):” and indented below it “x = x + {{b}}”. What value does x have at the end?"
+        answer: { value: "a + n * b", compare: { number: { format: integer } } }
+        mistakes:
+          - value: "n * b"
+            message:
+              de: Du hast den Startwert {{a}} vergessen. x beginnt nicht bei 0.
+              en: You forgot the starting value {{a}}. x does not start at 0.
+          - value: "a + b"
+            message:
+              de: Das ist nur ein Durchlauf. Die Zeile läuft {{n}}-mal.
+              en: That is only one pass. The line runs {{n}} times.
+          - value: "a + (n - 1) * b"
+            message:
+              de: Ein Durchlauf zu wenig. Zähl die Durchläufe noch einmal.
+              en: One pass too few. Count the passes again.
+        hint:
+          de: Schreib eine kleine Ablaufverfolgung mit dem Wert von x nach jedem Durchlauf.
+          en: Write a small trace table with the value of x after each pass.
+        steps:
+          - de: "x beginnt bei {{a}} und wird {{n}}-mal um {{b}} größer."
+            en: "x starts at {{a}} and grows by {{b}} {{n}} times."
+          - de: "{{a}} + {{n}} · {{b}} = {{answer}}."
+            en: "{{a}} + {{n}} · {{b}} = {{answer}}."
+      - type: number
+        id: zwei-variablen
+        text:
+          de: Welchen Wert hat „laenge“ am Ende?
+          en: What value does “laenge” have at the end?
+        material:
+          - type: figure
+            image:
+              de: images/kiko-variable-zwei-de.svg
+              en: images/kiko-variable-zwei-en.svg
+            alt:
+              de: "Python-Programm mit Zeilennummern: 1 seite = 10; 2 laenge = 0; 3 for i in range(3):; 4 eingerückt laenge = laenge + seite; 5 eingerückt seite = seite + 10"
+              en: "Python program with line numbers: 1 seite = 10; 2 laenge = 0; 3 for i in range(3):; 4 indented laenge = laenge + seite; 5 indented seite = seite + 10"
+            caption:
+              de: Das Programm
+              en: The program
+            source:
+              de: eigene Darstellung nach lernapps.net/coding
+              en: own rendering after lernapps.net/coding
+            licence: CC-BY-4.0
+        answer: 60
+        tolerance: 0
+        mistakes:
+          - answer: 90
+            message:
+              de: Zeile 4 läuft vor Zeile 5. Im ersten Durchlauf ist „seite“ noch 10.
+              en: Line 4 runs before line 5. In the first pass “seite” is still 10.
+          - answer: 40
+            message:
+              de: Das ist der Wert von „seite“ am Ende. Gefragt ist „laenge“.
+              en: That is the value of “seite” at the end. The question is about “laenge”.
+          - answer: 30
+            message:
+              de: „seite“ wächst in jedem Durchlauf. „laenge“ bekommt erst 10, dann 20, dann 30 dazu.
+              en: “seite” grows in each pass. “laenge” gets 10, then 20, then 30 added.
+        explanation:
+          de: "„laenge“: 0 + 10 = 10, 10 + 20 = 30, 30 + 30 = 60."
+          en: "“laenge”: 0 + 10 = 10, 10 + 20 = 30, 30 + 30 = 60."
+      - type: single-choice
+        id: zuweisung-schreiben
+        text:
+          de: Mit welcher Python-Zeile bekommt die Variable „zahl“ den Wert 5?
+          en: Which Python line gives the variable “zahl” the value 5?
+        options:
+          - text: { de: "zahl = 5", en: "zahl = 5" }
+            correct: true
+            info:
+              de: Links die Kiste, rechts der Wert.
+              en: The box on the left, the value on the right.
+          - text: { de: "5 = zahl", en: "5 = zahl" }
+            correct: false
+            info:
+              de: Links vom = muss der Name der Variable stehen. Python meldet hier einen Fehler.
+              en: The name of the variable must be on the left of =. Python reports an error here.
+          - text: { de: "zahl == 5", en: "zahl == 5" }
+            correct: false
+            info:
+              de: Das doppelte == vergleicht nur. Es ändert den Wert nicht.
+              en: The double == only compares. It doesn't change the value.
+          - text: { de: "zahl ← 5", en: "zahl ← 5" }
+            correct: false
+            info:
+              de: Den Pfeil gibt es im Pseudocode, nicht in Python.
+              en: The arrow exists in pseudocode, not in Python.
+        explanation:
+          de: In Python ist = die Wertzuweisung, == der Vergleich.
+          en: In Python = is the assignment, == the comparison.
+      - type: true-false
+        id: startwert-noetig
+        text:
+          de: "Ben lässt in Jonas Programm die erste Zeile „schritte = 0“ weg. Er sagt: „Macht nichts, dann fängt schritte von selbst bei 0 an.“ Stimmt das?"
+          en: "Ben leaves out the first line “schritte = 0” in Jona's program. He says: “Doesn't matter, then schritte starts at 0 by itself.” Is that true?"
+        answer: false
+        explanation:
+          de: Ohne Startwert gibt es die Kiste noch nicht. Python meldet beim Rechnen einen Fehler.
+          en: Without a starting value the box doesn't exist yet. Python reports an error when calculating.
+  - type: section
+    id: weiter
+    title:
+      de: Wie es weitergeht
+      en: What comes next
+    blocks:
+      - type: text
+        text:
+          de: >-
+            Du kannst jetzt mit Variablen zählen und rechnen. **Lea** schreibt: „Ich tippe für jede Treppe dieselben vier Zeilen. Kann Kiko keinen neuen Befehl lernen?“ Doch: mit einem Unterprogramm.
+          en: >-
+            You can now count and calculate with variables. **Lea** writes: “I type the same four lines for every staircase. Can't Kiko learn a new command?” It can: with a subroutine.

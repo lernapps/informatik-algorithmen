@@ -92,7 +92,12 @@ Kapitel 5 `variablen` · Variablen und Unterprogramme (9-10, Klasse 9b)
 - Recap-Seite `src/variablen/das-brauchst-du.yaml` („Das brauchst du hier“, `recap: [informatik/datentypen,
   informatik/rechnen-und-vergleichen, informatik/logische-verknuepfungen]`, geübt in `informatik-tabellen`, Kapitel
   `werte`): je Kompetenz der Ich-kann-Satz der Karte und ein Kiko-Beispiel; eine Übung `datentyp-sensor`.
-- `variable`, `unterprogramme`, `parameter`: folgen (Plan 02).
+- `variable` · „Ich kann in einem Programm Variablen anlegen, ihnen mit einer Wertzuweisung Werte geben und diese Werte
+  ändern.“ · `src/variablen/variable.yaml` · Kiste mit Namen, Wertzuweisung (= in Python, ← im Pseudocode),
+  Ablaufverfolgung mit Spalte je Variable · Übungen `zeile-vier`, `wert-am-ende`, `zwei-variablen`,
+  `zuweisung-schreiben`, `startwert-noetig` · Challenges `kiko-variable-1` (Turtle), `-2`, `-3`, `kiko-tabelle-1`,
+  `kiko-tabelle-2` (Vorhersage mit Ablaufverfolgung). Variablennamen bleiben auch auf Englisch deutsch (wie in coding).
+- `unterprogramme`, `parameter`: folgen (Plan 02).
 
 Kapitel 1–4: keine Recap-Seite und kein `ahead`; jede Voraussetzung liegt im Strang und kommt auf einer früheren Seite.
 
