@@ -4,7 +4,7 @@
 # Archetype, as in the app's first plan. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: explore
+phase: plan
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -68,8 +68,9 @@ Lernende der Klassen 9 und 10 schreiben Kikos Programme als Struktogramm, Progra
 - [x] Write under "Notes" the didactic approach per competency and the scope (in, out, data range).
 - [x] The increment needs a kind of content the guide does not cover (a new page structure, screen, component or kind
       of exercise): load skills `lernapps-explainer-design` and `lernapps-exercise-patterns`. Else skip this task.
-- [ ] **Checkpoint:** research. Show in plain words: the new competencies by chapter, the didactic approach, the
+- [x] **Checkpoint:** research. Show in plain words: the new competencies by chapter, the didactic approach, the
       scope, every "(guess)", the sources and what is unchecked. Stop and wait. Changes: change them, then ask again.
+      Creator: Gut, weiter zum Plan. 1. Ja: algorithmus-ausfuehren mit vorhersage-1/2/3, tabelle-1/2 auf der Seite variable. 2. Ja, folge coding (Schlüsselwörter groß); einmal sagen, dass man Pseudocode auch klein schreiben darf. 3. Ja: „structogram (Nassi-Shneiderman diagram)“ beim ersten Auftreten, „flowchart“ für PAP. 4. Ja, eigene Kopien mit back.url und Herkunft, geprüft mit dem neuen Prüfskript (Musterlösung und abgeleitete falsche Lösungen). lernapps check mit 0.33.0 früh laufen lassen.
 
 ### Answers
 
@@ -89,12 +90,12 @@ Lernende der Klassen 9 und 10 schreiben Kikos Programme als Struktogramm, Progra
 
 ### Tasks
 
-- [ ] Load skill `lernapps-content-growth`. Add the tasks of Code as slices, one per competency, in the guide's
+- [x] Load skill `lernapps-content-growth`. Add the tasks of Code as slices, one per competency, in the guide's
       order, one call each: `npx --no -- lernapps plan add --at slices "<task>"`. Say in each which sub-agent may
       write it in parallel, if any.
-- [ ] Write "Content method": the guide's patterns, figures and components per slice. Anything new: map it as skill
+- [x] Write "Content method": the guide's patterns, figures and components per slice. Anything new: map it as skill
       `lernapps-explainer-design` says, and say why the guide's patterns do not fit.
-- [ ] Draw a sketch of each new component or interactive exercise, in `.vibe/sketches/`.
+- [x] (skipped: Keine neue Komponente und keine interaktive Übung; die neuen Diagramme (Struktogramm, PAP) übernehmen das Aussehen der Werkstatt coding.) Draw a sketch of each new component or interactive exercise, in `.vibe/sketches/`.
 - [ ] Show the creator, short: goal, new competencies by chapter, slices; in plain words what learners see and do and
       what is new. At most 2 questions.
 - [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
@@ -102,11 +103,68 @@ Lernende der Klassen 9 und 10 schreiben Kikos Programme als Struktogramm, Progra
 
 ### Content method
 
-<!-- One line each: the guide's patterns, figures and components used, and where; anything new, what it does and
-cannot. Something new goes into the guide in the slice that adds it. -->
-<!-- An explainer: per figure, model and component its learning action in two to four sentences
-(`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
-page, which a link. -->
+**Aufbau** wie im Content-Guide: je Baustein eine Seite mit `einstieg` (Chat der 9b, erste Aufgabe), `idee`
+(Erklärung, Definitionen, Merke), `ausprobieren` (Werkstatt-Aufträge in nummerierten Schritten, Unplugged wo sinnvoll),
+`uebung` (mindestens 4 Übungen, höchstens die Hälfte zum Ankreuzen), `weiter`. Keine eigenen Komponenten.
+
+**Neu für die Bildquelle** (`scripts/kiko-bilder.ts`): `als: struktogramm` und `als: pap` für Programme, Layout
+portiert aus `coding` (`src/ui/views/struktogramm.ts`, `pap.ts`, MIT, Herkunft im Dateikopf), je Sprache eine Datei,
+weil die Kästen Wörter enthalten. Variablen (`set`, `var`, `cmp`, `arith`) und Unterprogramme (`procs`, `call`) im
+Programm-IR wie in `coding`. Pseudocode und Python als `code`-Block (`language: plaintext` bzw. `python`) mit `{ de, en }`
+— Text wie in der Werkstatt (`pseudocode.ts`, `text.ts`). Lernaktion der Diagramme: Lernende lesen ein Diagramm und
+sagen voraus, was Kiko tut (Feld A–D), oder ordnen es dem passenden Programm zu; die Seite erklärt vor der ersten
+Aufgabe jedes Symbol (Kasten, Balken, Dreieck; Oval, Rechteck, Raute, Schleifenbegrenzung; Pfeil).
+
+**Neue Muster** (in den Content-Guide, mit Beispiel):
+- *Welche Darstellung passt?* · darstellen/überführen · `single-choice`, `material`: ein Programm in einer Ansicht,
+  Optionen A–C als Bilder in `material` (Struktogramm/PAP) bzw. als Codezeilen; falsche Optionen: Schleife um eine
+  Anweisung zu weit, ja/nein vertauscht, Bedingung umgedreht.
+- *Zeilen ordnen* · Pseudocode/Python · `ordering` mit Codezeilen (einschließlich ENDE-Zeilen).
+- *Spur zählen* · von Hand ausführen · `generated` (z. B. Zahl der Schleifendurchläufe, Wert einer Variablen nach n
+  Durchläufen, wie oft ein Unterprogramm aufgerufen wird); Fehler ±1, Rumpf einmal, Startwert vergessen.
+- *Testfall wählen* · testen · `multiple-choice`: Welche Spielfelder finden den Fehler?
+- Weiter wie bisher: Wo endet Kiko? (A–D), Zuordnen (`matching`, rechts ≤ 24 Zeichen), Beurteilen (`true-false`).
+
+**Je Seite** (Einstieg · Übungen · Werkstatt; Geschichte: 9b baut für den Tag der offenen Tür eine Kiko-Station):
+- `darstellen/struktogramm`: Plakat soll zeigen, was Kikos Programm tut, ohne Blöcke · Wo endet Kiko? nach
+  Struktogramm (A–D), Strukturblock ↔ Bedeutung, Welches Struktogramm passt?, generated Durchläufe zählen ·
+  struktogramm-1 (Vorhersage: welches passt), struktogramm-2 (nach Struktogramm bauen).
+- `darstellen/programmablaufplan`: Lea mag Pfeile lieber · PAP-Symbol ↔ Bedeutung, Welcher PAP passt?, Wo endet
+  Kiko? nach PAP, true-false Schleife als Rückpfeil · pap-1, pap-2.
+- `darstellen/pseudocode`: Ben will tippen statt zeichnen · Zeilen ordnen, Welcher Pseudocode passt?, number
+  (welche Zeile läuft wie oft), true-false klein schreiben erlaubt · pseudocode-1, pseudocode-2.
+- `darstellen/darstellungen-ueberfuehren`: ein Programm, vier Plakate · Ansicht ↔ Ansicht (matching),
+  Welches Struktogramm passt zum PAP?, Welcher Pseudocode passt zum Struktogramm?, true-false · ueberfuehren-1, -2.
+- `text/textbasierte-programmierung`: Ali tippt schneller, als er zieht · Welcher Text passt zu den Blöcken?, Zeilen
+  ordnen (Einrückung), number (Zeilen im Schleifenrumpf), true-false Einrückung zählt · text-1, text-2,
+  ueberfuehren-3.
+- `text/algorithmus-ausfuehren`: Mia spielt Kiko mit dem Ausdruck · Spurtabelle (Zeile, Feld, Blick) als `table`,
+  generated (Feld nach n Schritten / Durchläufe), Wo endet Kiko? nach Python-Text, ordering der Felder ·
+  vorhersage-1, -2, -3.
+- `text/quelltext-aendern`: Toms Programm vom letzten Jahr · Welche Zeile ändern?, Kommentar ↔ Zeile, number (wie
+  viele Zeilen ändern), true-false Kommentar wird nicht ausgeführt · aendern-1, aendern-2.
+- `text/programm-testen`: Programm klappt nur auf einem Spielfeld · Welche Testfälle finden den Fehler?
+  (multiple-choice mit Spielfeldern), Testfall ↔ Zweck, true-false ein Test genügt, single-choice Grenzfall ·
+  testen-1, testen-2.
+- `variablen/das-brauchst-du` (Recap): datentypen, rechnen-und-vergleichen, logische-verknuepfungen mit Links auf
+  `informatik-tabellen` (`/informatik-tabellen/werte/…`), zwei kurze Selbstfragen.
+- `variablen/variable`: Kiko soll Schritte zählen · Wert nach der Schleife (generated), Wertetabelle (table +
+  number), Wertzuweisung lesen (single-choice „=“ ist keine Gleichung), Datentyp ↔ Wert · variable-1/2/3,
+  tabelle-1/2.
+- `variablen/unterprogramme`: dreimal dasselbe Quadrat · Wie oft wird aufgerufen? (generated), Was zeichnet das
+  Programm? (single-choice mit Bild), Definition ↔ Aufruf, true-false Definition allein tut nichts · unterprogramm-1.
+- `variablen/parameter`: Gänge verschieden lang · Was tut `gang(3)`? (generated), Parameter ↔ Wert beim Aufruf,
+  single-choice falscher Aufruf, true-false · parameter-1, parameter-2. Rückblick auf die ganze App.
+
+**Challenges**: Kopien der `coding`-Aufgaben (`src/data/challenges/<id>.json`, Lösungen `src/data/solutions/<id>.json`,
+Stand 28d1673) unter neuer id `kiko-<id>` mit `back.url` auf die Seite und `back.label` „Zurück zur Seite „…““;
+Herkunft im Content-Guide. Je Bau-Aufgabe 2–3 abgeleitete falsche Lösungen (ein Schritt zu viel, Vergleich ±1,
+links↔rechts, Schleife falsch geschachtelt, Parameter fest statt variabel), Vorhersagen ohne. Prüfskript-Kopie auf
+5fe1448f. Werkstatt-Aufträge auf der Seite in nummerierten Schritten (öffnen, lesen, bauen, „Start“, „Prüfen“).
+
+**Wiederholung**: nur `variablen/das-brauchst-du`; sonst setzen alle Seiten Kapitel 1–2 der App voraus (verlinkt).
+**Selbsteinschätzung** je neuem Kapitel, 2–3 nicht ratbare Übungen je Seite.
+**Einleitung** in `app.yaml` auf Klasse 7 bis 10 und die 9b erweitern (Nachtrag 6).
 
 ## Code
 
@@ -129,7 +187,19 @@ page, which a link. -->
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: slices: one per competency, as written in Plan -->
+- [ ] Musterseite darstellen/struktogramm (struktogramm) de/en: Struktogramm-Bilder (Layout nach coding), Challenges struktogramm-1/2 als Kopien mit back.url, Prüfskript-Kopie 5fe1448f; Übungen; Kapitel 3 und Einleitung in app.yaml (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)
+- [ ] Seite darstellen/programmablaufplan (programmablaufplan): PAP-Bilder nach DIN 66001, Challenges pap-1/2 (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)
+- [ ] Seite darstellen/pseudocode (pseudocode): Pseudocode als code-Block de/en, Hinweis klein schreiben erlaubt, Challenges pseudocode-1/2 (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)
+- [ ] Seite darstellen/darstellungen-ueberfuehren (darstellungen-ueberfuehren): dieselbe Aufgabe in vier Ansichten, Challenges ueberfuehren-1/2 (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)
+- [ ] Seite text/textbasierte-programmierung (textbasierte-programmierung): Python-Teilmenge, Challenges text-1/2, ueberfuehren-3 (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)
+- [ ] Seite text/algorithmus-ausfuehren (algorithmus-ausfuehren): Spur von Kikos Zustand, Challenges vorhersage-1/2/3 (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)
+- [ ] Seite text/quelltext-aendern (quelltext-aendern): lesen, kommentieren, ändern, Challenges aendern-1/2 (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)
+- [ ] Seite text/programm-testen (programm-testen): Testfälle und Grenzfälle, Challenges testen-1/2 (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)
+- [ ] Recap-Seite variablen/das-brauchst-du (datentypen, rechnen-und-vergleichen, logische-verknuepfungen aus informatik-tabellen, verlinkt) (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)
+- [ ] Seite variablen/variable (variable): Kiste, Wertzuweisung, Wertetabelle, Challenges variable-1/2/3, tabelle-1/2 (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)
+- [ ] Seite variablen/unterprogramme (unterprogramme): BEFEHL/def, aufrufen, Challenge unterprogramm-1 (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)
+- [ ] Seite variablen/parameter (parameter): Parameter übergeben, Challenges parameter-1/2; Rückblick auf die App (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)
+<!-- tasks: slices (12 added): one per competency, as written in Plan -->
 - [ ] **Checkpoint:** the pattern page, after the first slice. A slice in a pattern the app already has: show it to
       the creator and go on. A new pattern: load skill `lernapps-learner-check`, do its learner check, fix what it
       finds, then ask the creator whether the others may follow it, and wait.
