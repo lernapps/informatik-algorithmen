@@ -55,7 +55,7 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ### Chapter “Writing down algorithms”
 
-- no self-assessment
+- self-assessment of the chapter
 - “Structogram”
 - “Flowchart”
 - “Pseudocode”
@@ -63,7 +63,7 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ### Chapter “From blocks to text”
 
-- no self-assessment
+- self-assessment of the chapter
 - “Text-based programming”
 - “Running an algorithm”
 - “Changing source code”
@@ -71,7 +71,7 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ### Chapter “Variables and subroutines”
 
-- no self-assessment
+- self-assessment of the chapter
 - “What you need here”
 - “Variable”
 - “Subroutines”

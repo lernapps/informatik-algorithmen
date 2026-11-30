@@ -55,7 +55,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ### Kapitel „Algorithmen aufschreiben“
 
-- keine Selbsteinschätzung
+- Selbsteinschätzung des Kapitels
 - „Struktogramm“
 - „Programmablaufplan“
 - „Pseudocode“
@@ -63,7 +63,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ### Kapitel „Von Blöcken zu Text“
 
-- keine Selbsteinschätzung
+- Selbsteinschätzung des Kapitels
 - „Textbasierte Programmierung“
 - „Algorithmus ausführen“
 - „Quelltext ändern“
@@ -71,7 +71,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ### Kapitel „Variablen und Unterprogramme“
 
-- keine Selbsteinschätzung
+- Selbsteinschätzung des Kapitels
 - „Das brauchst du hier“
 - „Variable“
 - „Unterprogramme“
