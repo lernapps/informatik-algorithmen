@@ -91,6 +91,17 @@
       "title": "Spielfeld 1 der Challenge „Um jede Ecke“",
       "map": ["########", "#S.....#", "######.#", "#Z.....#", "########"],
       "facing": "east"
+    },
+    "struktogramm-wo": {
+      "title": "Spielfeld mit Kiko und vier markierten Feldern A bis D",
+      "map": ["#######", "#.....#", "#.....#", "#.....#", "#.....#", "#S....#", "#######"],
+      "facing": "east",
+      "marks": {
+        "A": [4, 5],
+        "B": [3, 3],
+        "C": [3, 4],
+        "D": [2, 5]
+      }
     }
   },
   "programme": {
@@ -467,6 +478,302 @@
             "s": "cmd",
             "name": "rechts",
             "args": []
+          }
+        ]
+      }
+    },
+    "struktogramm-einstieg-bloecke": {
+      "title": {
+        "de": "Ein Programm aus Blöcken",
+        "en": "A program made of blocks"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 4
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              }
+            ]
+          },
+          {
+            "s": "cmd",
+            "name": "rechts",
+            "args": []
+          },
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          }
+        ]
+      }
+    },
+    "struktogramm-einstieg": {
+      "als": "struktogramm",
+      "title": {
+        "de": "Dasselbe Programm als Struktogramm",
+        "en": "The same program as a structogram"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 4
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              }
+            ]
+          },
+          {
+            "s": "cmd",
+            "name": "rechts",
+            "args": []
+          },
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          }
+        ]
+      }
+    },
+    "struktogramm-bausteine": {
+      "als": "struktogramm",
+      "title": {
+        "de": "Ein Struktogramm mit allen drei Strukturblöcken",
+        "en": "A structogram with all three kinds of block"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "while",
+            "cond": {
+              "e": "sense",
+              "name": "weg-frei",
+              "args": []
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              }
+            ]
+          },
+          {
+            "s": "if",
+            "cond": {
+              "e": "sense",
+              "name": "wand-links",
+              "args": []
+            },
+            "then": [
+              {
+                "s": "cmd",
+                "name": "rechts",
+                "args": []
+              }
+            ],
+            "else": [
+              {
+                "s": "cmd",
+                "name": "links",
+                "args": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "struktogramm-wo": {
+      "als": "struktogramm",
+      "title": {
+        "de": "Ein Struktogramm mit Wiederholung",
+        "en": "A structogram with a loop"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 2
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              },
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              },
+              {
+                "s": "cmd",
+                "name": "links",
+                "args": []
+              }
+            ]
+          },
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          }
+        ]
+      }
+    },
+    "struktogramm-passt-bloecke": {
+      "title": {
+        "de": "Die Blöcke",
+        "en": "The blocks"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 3
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              },
+              {
+                "s": "cmd",
+                "name": "links",
+                "args": []
+              }
+            ]
+          },
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          }
+        ]
+      }
+    },
+    "struktogramm-passt-a": {
+      "als": "struktogramm",
+      "title": {
+        "de": "Struktogramm A",
+        "en": "Structogram A"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 3
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              }
+            ]
+          },
+          {
+            "s": "cmd",
+            "name": "links",
+            "args": []
+          },
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          }
+        ]
+      }
+    },
+    "struktogramm-passt-b": {
+      "als": "struktogramm",
+      "title": {
+        "de": "Struktogramm B",
+        "en": "Structogram B"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 3
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              },
+              {
+                "s": "cmd",
+                "name": "links",
+                "args": []
+              }
+            ]
+          },
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          }
+        ]
+      }
+    },
+    "struktogramm-passt-c": {
+      "als": "struktogramm",
+      "title": {
+        "de": "Struktogramm C",
+        "en": "Structogram C"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 3
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              },
+              {
+                "s": "cmd",
+                "name": "links",
+                "args": []
+              },
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              }
+            ]
           }
         ]
       }

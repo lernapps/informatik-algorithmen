@@ -15,6 +15,7 @@
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { papSvg, struktogrammSvg, type Program as DiagramProgram } from "./diagramme.ts";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const OUT = join(ROOT, "src/images");
@@ -38,7 +39,7 @@ type Programm = {
   title: Record<Lang, string>;
   program?: Program;
   texte?: Record<Lang, string[]>;
-  als?: "karten" | "bloecke";
+  als?: "karten" | "bloecke" | "struktogramm" | "pap";
   numbers?: boolean;
 };
 type Source = { felder?: Record<string, Feld>; programme?: Record<string, Programm> };
@@ -281,6 +282,18 @@ export function karten(cards: string[], title: string): string {
 
 // Alles aus der Quelle --------------------------------------------------------------------------------------------
 
+/** Struktogramm oder Programmablaufplan, gezeichnet wie in der Werkstatt (scripts/diagramme.ts). */
+function diagram(kind: "struktogramm" | "pap", program: DiagramProgram, lang: Lang, title: string): string {
+  const d = kind === "struktogramm" ? struktogrammSvg(program, lang, FOOT) : papSvg(program, lang, FOOT);
+  return svg(
+    d.width,
+    d.height,
+    title,
+    `<rect width="${d.width}" height="${d.height}" fill="#ffffff"/>` + d.body,
+    d.style,
+  );
+}
+
 function need(program: Program | undefined, name: string): Program {
   if (program === undefined) throw new Error(`${name}: Es fehlt "program".`);
   return program;
@@ -296,7 +309,9 @@ export function render(source: Source): Map<string, string> {
         `${PREFIX}${name}-${lang}.svg`,
         p.als === "karten"
           ? karten(p.texte?.[lang] ?? cardWords(need(p.program, name), lang), p.title[lang])
-          : bloecke(need(p.program, name), lang, p.title[lang], p.numbers ?? false),
+          : p.als === "struktogramm" || p.als === "pap"
+            ? diagram(p.als, need(p.program, name) as unknown as DiagramProgram, lang, p.title[lang])
+            : bloecke(need(p.program, name), lang, p.title[lang], p.numbers ?? false),
       );
   return files;
 }

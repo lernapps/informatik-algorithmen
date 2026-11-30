@@ -50,7 +50,18 @@ Kapitel 2 `bloecke` · Programmieren mit Blöcken
   `wie-oft-vorwaerts`, `wie-oft-pruefen`, `endlosschleife`, `zahl-oder-bedingung` · Challenges
   `kiko-gang-unbekannt`, `kiko-immer-dem-gang-nach`
 
-Keine Recap-Seite und kein `ahead`: Jede Voraussetzung liegt im Strang und kommt auf einer früheren Seite.
+Kapitel 3 `darstellen` · Algorithmen aufschreiben (9-10, Klasse 9b)
+
+- `struktogramm` · „Ich kann einen Algorithmus als Struktogramm darstellen und ein Struktogramm lesen.“ ·
+  `src/darstellen/struktogramm.yaml` · Übungen `balken-links`, `wo-nach-struktogramm`, `strukturbloecke`,
+  `welches-struktogramm`, `verschachtelt-zaehlen`, `pfeile` · Challenges `kiko-struktogramm-1`, `kiko-struktogramm-2`
+- `programmablaufplan`, `pseudocode`, `darstellungen-ueberfuehren`: folgen (Plan 02).
+
+Kapitel 4 `text` und Kapitel 5 `variablen` (9-10): folgen (Plan 02); Kapitel 5 beginnt mit der Recap-Seite
+`das-brauchst-du` für `informatik/datentypen`, `informatik/rechnen-und-vergleichen`, `informatik/logische-verknuepfungen`
+(veröffentlicht in `informatik-tabellen`, Kapitel `werte`).
+
+Kapitel 1–4: keine Recap-Seite und kein `ahead`; jede Voraussetzung liegt im Strang und kommt auf einer früheren Seite.
 
 ## Content structure
 
@@ -125,6 +136,19 @@ Keine Recap-Seite und kein `ahead`: Jede Voraussetzung liegt im Strang und kommt
 - Pseudocode-Schlüsselwörter (für später): `wiederhole … mal`/`repeat … times`, `solange … tue`/`while … do`,
   `wenn … dann … sonst`/`if … then … else`.
 
+- **Begriffe ab Klasse 9** (fachliche Prüfung, Plan 02): Struktogramm „auch Nassi-Shneiderman-Diagramm, DIN 66261“,
+  Strukturblock (Anweisung, Wiederholung, Verzweigung); EN „structogram (Nassi-Shneiderman diagram)“ beim ersten
+  Auftreten, einmal: in England kaum üblich. Programmablaufplan (PAP, auch Flussdiagramm, DIN 66001), EN flowchart.
+  Pseudocode mit großen Schlüsselwörtern wie coding (WIEDERHOLE n MAL … ENDE WIEDERHOLE, SOLANGE … TUE … ENDE
+  SOLANGE, WENN … DANN … SONST … ENDE WENN, BEFEHL name(…) … ENDE BEFEHL), einmal: klein schreiben ist erlaubt.
+  Quelltext („auch Programmcode“), Einrückung, Kommentar. Ablaufverfolgung (wie coding), einmal „(auch Trace-Tabelle
+  oder Schreibtischtest)“, EN trace table; Spalte „Programmzeile“. Testfall, Grenzfall (auch Randfall). Variable,
+  Wertzuweisung (← und = bedeuten dasselbe), Unterprogramm („neuer Befehl, den du Kiko beibringst“; Python: Funktion),
+  Aufruf, Parameter („Wert beim Aufruf“, EN argument). Die vollständige Liste: `.vibe/plans/02-informatik-algorithmen-9-10.md`,
+  Notes, „Kernbegriffe“.
+- **Klasse 9b** (Kapitel 3–5): dieselben Kinder, alle 14, Frau Berg Klassenlehrerin und Informatik; Geschichte: Kiko-Station
+  für den Tag der offenen Tür mit Plakaten.
+
 ## Exercise patterns
 
 - Jede Übung ist allein verständlich: Sie erscheint auch in der Selbsteinschätzung und beim Tutor. Kein „oben“, kein
@@ -146,6 +170,13 @@ Keine Recap-Seite und kein `ahead`: Jede Voraussetzung liegt im Strang und kommt
 - **Beurteilen** · entscheiden · `true-false` mit Grund in `explanation`; `multiple-choice` mit `info` je Option.
   Beispiel `drehen-ist-schritt`.
 - **Challenge** · implementieren · Link in die Werkstatt in `ausprobieren`. Nie die Pflichtübung einer Seite.
+- **Welche Darstellung passt?** · darstellen/überführen · `single-choice`, `material`: Programm (Blöcke oder eine
+  Ansicht) und Optionen A–C als Bilder mit Bildunterschrift „Struktogramm A“ …; falsch: eine Anweisung in der Schleife
+  statt darunter (oder umgekehrt), ja/nein vertauscht, Bedingung umgedreht. Beispiel `welches-struktogramm`.
+- **Spur zählen** · von Hand ausführen · `generated` mit verschachtelten oder bedingten Wiederholungen, Variablen,
+  Aufrufen; Fehler addiert statt multipliziert, nur ein Teil gezählt, ±1. Beispiel `verschachtelt-zaehlen`.
+- **Werkstatt-Auftrag** · bauen/übersetzen · in `ausprobieren` als nummerierte Schritte: öffnen, lesen/bauen, „Start“,
+  „Prüfen“ (Regel des Epics); jede Bauaufgabe hat eine Deutungsfrage auf der Seite.
 - Keine eigenen Vue-Komponenten.
 
 ## Figures
@@ -164,6 +195,11 @@ Keine Recap-Seite und kein `ahead`: Jede Voraussetzung liegt im Strang und kommt
 - `alt` nennt Kikos Feld und Blickrichtung, den Weg und jeden Marker mit Spalte und Zeile; `caption` sagt, worauf
   man schaut; nie die Lösung. `source: { de: "eigene Zeichnung, Kiko nach lernapps.net/coding", en: "own drawing,
   Kiko after lernapps.net/coding" }`, `licence: CC-BY-4.0`.
+- **Struktogramm und Programmablaufplan:** `programme.<name>` mit `als: struktogramm` oder `als: pap`; gezeichnet von
+  `scripts/diagramme.ts`, dem Layout aus coding (`src/ui/views/struktogramm.ts`, `pap.ts`, MIT). Je Sprache eine
+  Datei, weil die Kästen Wörter enthalten. Optionen einer Auswahl haben ihren Buchstaben in der Bildunterschrift.
+  Pseudocode und Python kommen als `code`-Block (`pseudocode()`, `python()` in `scripts/diagramme.ts` liefern den Text
+  wie in der Werkstatt).
 - Kiko, Farben und Wörter: Programmierwerkstatt lernapps.net/coding, © 2026 Oliver Jägle, CC BY 4.0.
 
 ## Sources
@@ -196,6 +232,10 @@ Keine Recap-Seite und kein `ahead`: Jede Voraussetzung liegt im Strang und kommt
   Lernende sagen den Weg Feld für Feld voraus. Keine Musterlösung, keine falschen Lösungen; das Startprogramm endet
   am besten auf dem Ziel. Gebaut: `kiko-vorhersage-sequenz` (sequenz), `kiko-vorhersage-schleife` (zaehlschleife),
   `kiko-vorhersage-solange` (bedingte-wiederholung). Auf der Seite als „Erst lesen, dann voraussagen“.
+- **Kopien aus coding** (ab Kapitel 3): `challenges/kiko-<id>.json` aus `lernapps/coding`
+  `src/data/challenges/<id>.json` (Stand 28d1673), nur `id` und `back` geändert; Musterlösung aus
+  `src/data/solutions/<id>.json`; dazu 2–3 abgeleitete falsche Lösungen. Vorhersagen (auch mit Auswahl
+  `vorhersage.programme`) ohne Lösung.
 - Höchstens 8 Blöcke in der Musterlösung, solange die Arbeitsfläche der Werkstatt klein ist (Orchestrator,
   Checkpoint Musterseite). `back.label` „Zurück zur Seite „<Titel>““ / “Back to the page “<title>””.
 - Die Challenge-Seite zeigt das Spielfeld der Challenge als Bild (`kiko-challenge-<name>.svg`) und erklärt einmal

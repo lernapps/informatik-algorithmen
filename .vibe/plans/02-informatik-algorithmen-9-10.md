@@ -33,6 +33,7 @@ Lernende der Klassen 9 und 10 schreiben Kikos Programme als Struktogramm, Progra
 
 - Branch `increment/9-10` statt `increment/02-…` (Vorgabe des Orchestrators und der Epic-Regeln).
 - app-templates ^0.33.0 direkt installiert (Orchestrator, Nachtrag 6); tooling 0.20.7 bringt intern noch 0.32.3 mit.
+- Kein `scope`, wie in Version 1: kein `open-task`, keine Vorlage der Lehrkraft.
 - Diagramme (Struktogramm DIN 66261, PAP DIN 66001) als statische SVGs aus `scripts/kiko-bilder.json`, Layout nach `coding` (`src/ui/views/struktogramm.ts`, `pap.ts`); Pseudocode und Python als `code`-Block je Sprache.
 
 ## Notes
@@ -202,16 +203,16 @@ links↔rechts, Schleife falsch geschachtelt, Parameter fest statt variabel), Vo
 ### Tasks
 
 - [x] `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
-- [ ] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
+- [x] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
       findings before any content. The update replaces the `lernapps-*` skills: read again those you use.
-- [ ] Load skill `lernapps-explainer` and the content guide.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool:
+- [x] Load skill `lernapps-explainer` and the content guide.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool:
       `.agents/skills/lernapps-explainer/references/blocks.md` and
       `.agents/skills/lernapps-explainer/references/exercises.md`. A foreign language: also
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Musterseite darstellen/struktogramm (struktogramm) de/en: Struktogramm-Bilder (Layout nach coding), Challenges struktogramm-1/2 als Kopien mit back.url, Prüfskript-Kopie 5fe1448f; Übungen; Kapitel 3 und Einleitung in app.yaml (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)
+- [x] Musterseite darstellen/struktogramm (struktogramm) de/en: Struktogramm-Bilder (Layout nach coding), Challenges struktogramm-1/2 als Kopien mit back.url, Prüfskript-Kopie 5fe1448f; Übungen; Kapitel 3 und Einleitung in app.yaml (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)
 - [ ] Seite darstellen/programmablaufplan (programmablaufplan): PAP-Bilder nach DIN 66001, Challenges pap-1/2 (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)
 - [ ] Seite darstellen/pseudocode (pseudocode): Pseudocode als code-Block de/en, Hinweis klein schreiben erlaubt, Challenges pseudocode-1/2 (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)
 - [ ] Seite darstellen/darstellungen-ueberfuehren (darstellungen-ueberfuehren): dieselbe Aufgabe in vier Ansichten, Challenges ueberfuehren-1/2 (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)
