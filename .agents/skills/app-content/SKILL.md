@@ -328,6 +328,8 @@ Kapitel 1–4: keine Recap-Seite und kein `ahead`; jede Voraussetzung liegt im S
    eintragen.
 3. Je Baustein eine Seite nach „Content structure“, mit Übungen nach „Exercise patterns“; 1 bis 3 ihrer Übungen in
    `selfAssessment` des Kapitels aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt.
+   Gebaut: jedes Kapitel hat eine; je Seite 2 Übungen, zuerst `generated`, `number`, `ordering` (Kapitel 3: 8,
+   Kapitel 4: 8, Kapitel 5: 6, ohne die Recap-Seite). Eine umbenannte Übung im selben Commit auch dort ändern.
 4. Bilder in `scripts/kiko-bilder.json` eintragen, `node scripts/kiko-bilder.ts`.
 5. Challenges in `challenges/`, Links mit `node scripts/challenges.ts --links` holen.
 6. `npx vp check --fix`, `npx vp test`, `npx --no -- lernapps check`, Commit.

@@ -6,3 +6,13 @@ summary:
   de: "Du lässt Kiko mit Variablen zählen und rechnen, bringst ihm mit Unterprogrammen neue Befehle bei und gibst ihnen mit Parametern Werte mit."
   en: "You let Kiko count and calculate with variables, teach it new commands with subroutines and give them values with parameters."
 pages: [das-brauchst-du, variable, unterprogramme, parameter]
+selfAssessment:
+  pages:
+    - exercises:
+        - /variablen/variable/#wert-am-ende
+        - /variablen/variable/#zwei-variablen
+        - /variablen/unterprogramme/#definition-ohne-aufruf
+    - exercises:
+        - /variablen/unterprogramme/#befehle-durch-aufrufe
+        - /variablen/parameter/#felder-insgesamt
+        - /variablen/parameter/#pixel-insgesamt

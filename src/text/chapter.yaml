@@ -6,3 +6,15 @@ summary:
   de: "Du schreibst Kikos Programme als Text in Python, führst Programme von Hand aus, änderst fremden Quelltext und testest Programme mit guten Testfällen."
   en: "You write Kiko's programs as text in Python, run programs by hand, change other people's source code and test programs with good test cases."
 pages: [textbasierte-programmierung, algorithmus-ausfuehren, quelltext-aendern, programm-testen]
+selfAssessment:
+  pages:
+    - exercises:
+        - /text/textbasierte-programmierung/#fehler-zeile
+        - /text/textbasierte-programmierung/#einrueckung-zaehlen
+        - /text/algorithmus-ausfuehren/#fehler-in-der-tabelle
+        - /text/algorithmus-ausfuehren/#tabellenzeilen-zaehlen
+    - exercises:
+        - /text/quelltext-aendern/#welche-zeile-aendern
+        - /text/quelltext-aendern/#auskommentiert-zaehlen
+        - /text/programm-testen/#testfaelle-waehlen
+        - /text/programm-testen/#wie-viele-testfaelle-scheitern
