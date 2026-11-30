@@ -311,12 +311,12 @@ export function codeSvg(lines: readonly string[], title: string): string {
     ...lines.map(
       (line, i) =>
         `<text x="${GUTTER - 8}" y="${12 + (i + 1) * LINE - 7}" class="nr">${i + 1}</text>` +
-        `<text x="${GUTTER + 14}" y="${12 + (i + 1) * LINE - 7}" class="line" xml:space="preserve">${esc(line)}</text>`,
+        `<text x="${GUTTER + 14}" y="${12 + (i + 1) * LINE - 7}" class="${line.trimStart().startsWith("#") ? "line cm" : "line"}" xml:space="preserve">${esc(line)}</text>`,
     ),
   ].join("");
   const style =
     ".code{fill:#f6f8fb;stroke:#c9d4e8}.gutter{fill:#e6ebf4}" +
-    "text{font:14px ui-monospace,Menlo,Consolas,monospace;fill:#111827}.nr{text-anchor:end;fill:#4b5563}";
+    "text{font:14px ui-monospace,Menlo,Consolas,monospace;fill:#111827}.nr{text-anchor:end;fill:#4b5563}.cm{fill:#4b5563;font-style:italic}";
   return svg(w, h, title, body, style);
 }
 

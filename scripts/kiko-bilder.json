@@ -1794,6 +1794,72 @@
           }
         ]
       }
+    },
+    "aendern-einstieg": {
+      "als": "python",
+      "title": {
+        "de": "Das Programm vom letzten Jahr",
+        "en": "Last year's program"
+      },
+      "texte": {
+        "de": [
+          "# Kiko folgt dem Gang bis zum Ziel",
+          "while not am_ziel():",
+          "    # an der Wand abbiegen",
+          "    if wand_voraus():",
+          "        rechts()",
+          "    else:",
+          "        vorwaerts()"
+        ],
+        "en": [
+          "# Kiko follows the corridor to the goal",
+          "while not at_goal():",
+          "    # turn at the wall",
+          "    if wall_ahead():",
+          "        right()",
+          "    else:",
+          "        forward()"
+        ]
+      }
+    },
+    "aendern-quadrat": {
+      "als": "python",
+      "title": {
+        "de": "Ein Programm mit Kommentar",
+        "en": "A program with a comment"
+      },
+      "texte": {
+        "de": [
+          "# Kiko läuft ein Quadrat ab",
+          "for i in range(4):",
+          "    vorwaerts()",
+          "    vorwaerts()",
+          "    rechts()"
+        ],
+        "en": ["# Kiko walks round a square", "for i in range(4):", "    forward()", "    forward()", "    right()"]
+      }
+    },
+    "aendern-kommentar": {
+      "als": "python",
+      "title": {
+        "de": "Ein Programm mit fehlendem Kommentar",
+        "en": "A program with a missing comment"
+      },
+      "texte": {
+        "de": ["# ???", "while not wand_voraus():", "    vorwaerts()", "rechts()"],
+        "en": ["# ???", "while not wall_ahead():", "    forward()", "right()"]
+      }
+    },
+    "aendern-auskommentiert": {
+      "als": "python",
+      "title": {
+        "de": "Ein Programm mit auskommentierter Zeile",
+        "en": "A program with a commented-out line"
+      },
+      "texte": {
+        "de": ["for i in range(3):", "    vorwaerts()", "    # vorwaerts()", "    links()", "vorwaerts()"],
+        "en": ["for i in range(3):", "    forward()", "    # forward()", "    left()", "forward()"]
+      }
     }
   }
 }

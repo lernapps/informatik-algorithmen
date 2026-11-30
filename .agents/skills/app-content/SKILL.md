@@ -77,7 +77,11 @@ Kapitel 4 `text` · Von Blöcken zu Text (9-10, Klasse 9b)
   Zeile), Blick im Bild; Startzeile „0 / Start“) · Übungen `naechste-tabellenzeile`, `fehler-in-der-tabelle`,
   `wo-nach-trace`, `tabellenzeilen-zaehlen`, `drehen-aendert-feld` · Challenges `kiko-vorhersage-1`, `-2`, `-3`
   (Vorhersage; nicht verwechseln mit `kiko-vorhersage-sequenz/-schleife/-solange` aus Kapitel 1–2)
-- `quelltext-aendern`, `programm-testen`: folgen (Plan 02).
+- `quelltext-aendern` · „Ich kann fremden Quelltext lesen, kommentieren und gezielt ändern.“ ·
+  `src/text/quelltext-aendern.yaml` · drei Schritte Ausführen–Lesen–Ändern, auskommentieren · Übungen `wozu-raute`,
+  `welche-zeile-aendern`, `guter-kommentar`, `auskommentiert-zaehlen`, `kommentar-aendert-nichts` · Challenges
+  `kiko-aendern-1` (höchstens 1 Zeile ändern), `kiko-aendern-2` (Turtle, nur Zahlen ändern)
+- `programm-testen`: folgt (Plan 02).
 
 Kapitel 5 `variablen` (9-10): folgt (Plan 02); Kapitel 5 beginnt mit der Recap-Seite
 `das-brauchst-du` für `informatik/datentypen`, `informatik/rechnen-und-vergleichen`, `informatik/logische-verknuepfungen`
@@ -310,3 +314,5 @@ Kapitel 1–4: keine Recap-Seite und kein `ahead`; jede Voraussetzung liegt im S
 - Die Werkstatt meldet fehlende Klammern als Fehler („Hinter wand_voraus fehlen die Klammern“), echtes Python nicht:
   Eine Aufgabe zu Python-Fallen sagt, ob sie die Werkstatt oder echtes Python meint.
 - Jede Zelle einer Tabelle braucht beide Sprachen, auch Zahlen: `{ de: "3", en: "3" }`.
+- Ein Wert mit „ #“ (Leerzeichen und Raute) steht in Anführungszeichen, sonst schneidet YAML den Rest als Kommentar ab.
+  Kommentarzeilen im Code-Bild sind grau und kursiv.

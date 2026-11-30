@@ -5,4 +5,4 @@ title:
 summary:
   de: "Du schreibst Kikos Programme als Text in Python, führst Programme von Hand aus, änderst fremden Quelltext und testest Programme mit guten Testfällen."
   en: "You write Kiko's programs as text in Python, run programs by hand, change other people's source code and test programs with good test cases."
-pages: [textbasierte-programmierung, algorithmus-ausfuehren]
+pages: [textbasierte-programmierung, algorithmus-ausfuehren, quelltext-aendern]

@@ -1,0 +1,306 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Quelltext ändern
+  en: Changing source code
+description:
+  de: "Fremden Quelltext lesen, mit Kommentaren verstehen und gezielt ändern."
+  en: "Reading other people's source code, understanding it with comments and changing it on purpose."
+competencies: [quelltext-aendern]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Ein Programm vom letzten Jahr
+      en: A program from last year
+    blocks:
+      - type: text
+        text:
+          de: |-
+            **Selin:** Ich hab ein Programm von der 9a vom letzten Jahr. Es tut fast, was wir brauchen.
+
+            **Jona:** Was sollen die Zeilen mit dem Zeichen #?
+
+            **Selin:** Die haben die für uns reingeschrieben.
+          en: |-
+            **Selin:** I've got a program from last year's 9a. It does almost what we need.
+
+            **Jona:** What are the lines with the # sign for?
+
+            **Selin:** They wrote those in for us.
+      - type: single-choice
+        id: wozu-raute
+        text:
+          de: "Wozu stehen die Zeilen mit # im Programm?"
+          en: "What are the lines with # in the program for?"
+        material:
+          - type: figure
+            image:
+              de: images/kiko-aendern-einstieg-de.svg
+              en: images/kiko-aendern-einstieg-en.svg
+            alt:
+              de: "Python-Programm mit Zeilennummern: 1 # Kiko folgt dem Gang bis zum Ziel; 2 while not am_ziel():; 3 eingerückt # an der Wand abbiegen; 4 eingerückt if wand_voraus():; 5 doppelt eingerückt rechts(); 6 eingerückt else:; 7 doppelt eingerückt vorwaerts()"
+              en: "Python program with line numbers: 1 # Kiko follows the corridor to the goal; 2 while not at_goal():; 3 indented # turn at the wall; 4 indented if wall_ahead():; 5 indented twice right(); 6 indented else:; 7 indented twice forward()"
+            caption:
+              de: Das Programm der 9a
+              en: The 9a's program
+            source:
+              de: eigene Darstellung nach lernapps.net/coding
+              en: own rendering after lernapps.net/coding
+            licence: CC-BY-4.0
+        options:
+          - text:
+              de: Sie erklären Menschen, wozu der Code da ist. Kiko überspringt sie.
+              en: They explain to people what the code is for. Kiko skips them.
+            correct: true
+            info:
+              de: "Alles ab # bis zum Zeilenende ist für Menschen, nicht für Kiko."
+              en: "Everything from # to the end of the line is for people, not for Kiko."
+          - text:
+              de: Kiko führt sie als Befehle aus.
+              en: Kiko carries them out as commands.
+            correct: false
+            info:
+              de: „an der Wand abbiegen“ ist kein Befehl, den Kiko kennt. Die Zeile wird übersprungen.
+              en: “turn at the wall” is not a command Kiko knows. The line is skipped.
+          - text:
+              de: Sie markieren Fehler im Programm.
+              en: They mark mistakes in the program.
+            correct: false
+            info:
+              de: Das Programm läuft ohne Fehler. Die Zeilen beschreiben, was die Teile tun sollen.
+              en: The program runs without errors. The lines describe what the parts are meant to do.
+          - text:
+              de: Python braucht sie als Überschriften.
+              en: Python needs them as headings.
+            correct: false
+            info:
+              de: "Ohne die Zeilen mit # liefe das Programm genauso."
+              en: "Without the lines with # the program would run just the same."
+        explanation:
+          de: "Zeilen mit # sind Kommentare. Sie helfen, fremden Quelltext zu verstehen."
+          en: "Lines with # are comments. They help you understand other people's source code."
+  - type: section
+    id: idee
+    title:
+      de: Lesen, verstehen, ändern
+      en: Read, understand, change
+    blocks:
+      - type: definition
+        term:
+          de: Kommentar
+          en: comment
+        explanation:
+          de: "Ein Kommentar ist Text im Quelltext, der für Menschen gedacht ist. In Python beginnt er mit #. Der Computer überspringt ihn."
+          en: "A comment is text in source code that is meant for people. In Python it starts with #. The computer skips it."
+      - type: text
+        text:
+          de: |-
+            So änderst du fremden Quelltext:
+
+            1. **Ausführen:** Drück „Start“ und schau, was Kiko tut.
+            2. **Lesen:** Lies die Kommentare und geh die Zeilen durch, bis du die Stelle findest, die nicht passt.
+            3. **Ändern:** Ändere so wenig wie nötig. Dann drück wieder „Start“.
+
+            Willst du eine Zeile ausprobieren, ohne sie zu löschen, setz ein # davor. Das heißt **auskommentieren**.
+          en: |-
+            How to change other people's source code:
+
+            1. **Run:** press “Run” and watch what Kiko does.
+            2. **Read:** read the comments and go through the lines until you find the place that doesn't fit.
+            3. **Change:** change as little as needed. Then press “Run” again.
+
+            If you want to try something without deleting a line, put a # in front of it. That is called **commenting out**.
+      - type: note
+        title:
+          de: Merke
+          en: Remember
+        blocks:
+          - type: text
+            text:
+              de: >-
+                Ein guter Kommentar sagt, wozu ein Teil da ist, nicht was in der Zeile steht. „# an der Wand abbiegen“
+                hilft, „# if wand_voraus“ nicht.
+              en: >-
+                A good comment says what a part is for, not what the line says. “# turn at the wall” helps, “# if
+                wall_ahead” doesn't.
+  - type: section
+    id: ausprobieren
+    title:
+      de: Selbst ausprobieren
+      en: Try it yourself
+    blocks:
+      - type: text
+        text:
+          de: |-
+            **In der Werkstatt, Challenge 1:**
+
+            1. Öffne die [Challenge „Ändere das Programm: andersherum“](https://lernapps.net/coding/app/?c=fVRLbuNGEL1Kobyl6HiTBTcGJpMPkE0SBzBiw4sSWWJ3SFYrXU1zZMOAFjmGJ6scY3a-iU6SVNOUMkYSaqFm89Xvdb_3iJsQB0pYXRToG6yw811YEUvDUVYXWGDyqWesHrFhrPDld_vC0JDCDzG0kYahArJNdRzHAQtk-Rv4lSNpGZJj2M64Kr-E5DjCRDuIYZQGnwpMpN2xwHvPyqfc0LGIJmjGCr73XYCWXYKWIzVMoxYwSgMk8Cs3HOGapIEmGoQjqK9dCd95jrD23CYwyLckLdCaI_hh4AhCtYPeS6dA6xLex5dPdQcPI0dNcNj_cZUopsP-ORfS2tFYwEQKW1L1HFMJ70kEXv6ceWEvDDfsey5AQ0Oqc9skCjeee-jCMKRyYemXMEInYYLkvJ6ImicNrKApkm9dgiDGMqQxigIl4HuOO5io70t4NyZwVt0IrkOMvgkRqJ9op7BmaRRSyB973qQSvvE23DayKhz2zz-Ncth_zOknSrWDyVECR9sti5bws2OBej7OIGxkMajlozR3Gplqx5ortIH60k51CrFv7FjTbmsH29N6F70khwXec1QfJN-6OsjGtwYcaIvVLZ7NDxZ4dlOWZZlX9syrq8_2zs7wrsAN1V5arJBJEz7ZnQqhX4cPlu8-xIk4JsUC80FjgZFrlzc09DYYFjixyEqDaMICxdfO_ieSZnUfIo0GpmH14Lm3imrXYm7aC1a3j6hY4eR8b7nqIHl0m1uCJaLlVVnUIEKDvS4pC6TYKla3d9b9OjS7Y1K_eZPxTYo3PS5pCkyOT63VQ3MKOY5_RN8VyL3yv8P_yeApIv-M0sEntd408Vax-vILq82aMq7A2nHd2Rpt0hXHyK_susC108Siq5Znz0nVhdHrvOTwV1O4Ds7Lq7BN1YumYBH9JcyQ4eWTauJF_TmE5XKR27WzTTOfxsSVs5iiTFB2eU1Ol3BCqQtj34BPGXWJT8VrQ18rzFMUpni4DjHBw_jqAlKBn1vLRgCjJLObTfmZN3pps5ymEBvwCixhbF0OzUo1la25D1OOtAO69zxhhYk_GHlrqrNrjrE_mue5l9nPfbeivg3RJzewnFvI-W8j972tFns_X_r5r7D_ibSDpzWfSt-Mi3NGuGKf2MzzxyVwYeawf16KvqO6W2xpS63hn4_EaBhjbV7W8GH_EZ-env4C).
+            2. Drück zuerst „Start“ und schau, wohin Kiko an der Wand abbiegt.
+            3. Ändere ein einziges Wort, sodass Kiko in die andere Richtung abbiegt.
+            4. Drück „Start“. Kommt Kiko ins Ziel, ist die Challenge geschafft.
+
+            **Challenge 2:**
+
+            1. Öffne die [Challenge „Ändere das Programm: vom Quadrat zum Fünfeck“](https://lernapps.net/coding/app/?c=rVXNbhs3EH6VAc8rWXFst-ElcFqkhwJF0iYoEEOH0XJ2l10uqZBcyZKxgA99DLenvkMvOVVv4idph_sjAW4KFC10ECHOzPfx08w3d6JwvsEo5LNMaCWkqHXtZkhWkbezc5GJqKMhIe-EIiHF4We-IVAY4I13pcemkbBxDbxtUXmMsG8beH34ZAvKa5EJsn9lfVWhLQliRbDukyQU3jUQPrboCaKDNdmIpbOiy0TEUE-IX58gwZ50XlmKQNqOiHOYSGmCD1gZshkEpzAE-FbXLpEtPbY0EZsKSSj4J_iBdOS0n0gRXC3gjb4lAwZtOYfDw4q8oVLC-wa2mmCjycA3HhU07YgRdF6BxbxKJXxfEJSnissqbHQE8n3EKSQX5Hhs4NoWaEvQIb6cnmRbf_Ks-Sjou6OSoDxuA-Cg5RxOxLZtsyIfIDiIFcZBjRTP16Wn3SS8hEJvCIJWFDIg5nm1gDXrEMA4FuJdpW0tYbWDym2hQbsDRaUnCizEUD623gIWkXxfhAvyH7wiWGFeA8aEHSL6OMQdgV-O7J01u9MnzLkvts4bxY0Rd2tujdh67s1MbMgH7Wzq4tzZQpcctddk-LtBbYW8uRNBSOFpTRhTXzcU-Jor2bbhMmhaEvKyy8TKqd2UkzdKZMJiw6ElVQyJvgwp4En61aJbdtnfZKZmmHnKqxhmKePzRb4475bpk4mkFBO9FfLyMhM7IZ9dLDKx1bbmBy66jmfGObNyt0LejAx7OKNtPaA9xe97r3KGxPIE6N8KdvHfBPvy_xDsxWISzOhGx8Q0RFoHIc8XC1aIAv96s8xEXlFe81mstFGz0rAbiExUjvIqRLJhVlJvglE-Z20qbWOP3JuSJz3MJBx-S2aZHEAmf3BFzNJhS3o4TZZxMsKejhOap7aXabBckayIjwX67Mmw8SwMPL7jCUPDNAY7mcY8GRJp26CBEu0eSmI9o4TnV4ueCrwifTTuoK0CCnABf_wOL8aQ74l9MuVIuLZ7rAxM_nY0pOs0yGhMP8c9hQpDsgNS4GxO6Zpneos78K61qucyPgteO997w7AV-C36SGiK-9H5GlwbB1a9huCKHnsuumUmNpq2bBF0y73LzsMN0XozLZYzbfvlp-sZmtJ5HauG7BmnnH1syRg-jbvwbHzp59L-IZN7Eld0hP7Q-sMn3kLtuCge7399OyaOHfV4_zCCvmLnjK7foFhy_ENySm1LCK71OUHuFD3e_yK6rvsT).
+            2. Das Programm zeichnet ein Quadrat. Such die drei Zahlen: wie oft, wie weit, wie viel Grad.
+            3. Ändere nur diese Zahlen. Nach fünf Seiten muss Kiko sich einmal ganz gedreht haben, also 360 Grad.
+            4. Drück „Start“. Stimmt Kikos Bild mit dem grauen Fünfeck überein, ist die Challenge geschafft.
+
+            **Ohne Computer:** Schreib zu einem Programm aus Kapitel 2 Kommentare, die sagen, wozu jeder Teil da ist.
+          en: |-
+            **In the workshop, challenge 1:**
+
+            1. Open the [challenge “Change the program: the other way round”](https://lernapps.net/coding/en/app/?c=fVRLbuNGEL1Kobyl6HiTBTcGJpMPkE0SBzBiw4sSWWJ3SFYrXU1zZMOAFjmGJ6scY3a-iU6SVNOUMkYSaqFm89Xvdb_3iJsQB0pYXRToG6yw811YEUvDUVYXWGDyqWesHrFhrPDld_vC0JDCDzG0kYahArJNdRzHAQtk-Rv4lSNpGZJj2M64Kr-E5DjCRDuIYZQGnwpMpN2xwHvPyqfc0LGIJmjGCr73XYCWXYKWIzVMoxYwSgMk8Cs3HOGapIEmGoQjqK9dCd95jrD23CYwyLckLdCaI_hh4AhCtYPeS6dA6xLex5dPdQcPI0dNcNj_cZUopsP-ORfS2tFYwEQKW1L1HFMJ70kEXv6ceWEvDDfsey5AQ0Oqc9skCjeee-jCMKRyYemXMEInYYLkvJ6ImicNrKApkm9dgiDGMqQxigIl4HuOO5io70t4NyZwVt0IrkOMvgkRqJ9op7BmaRRSyB973qQSvvE23DayKhz2zz-Ncth_zOknSrWDyVECR9sti5bws2OBej7OIGxkMajlozR3Gplqx5ortIH60k51CrFv7FjTbmsH29N6F70khwXec1QfJN-6OsjGtwYcaIvVLZ7NDxZ4dlOWZZlX9syrq8_2zs7wrsAN1V5arJBJEz7ZnQqhX4cPlu8-xIk4JsUC80FjgZFrlzc09DYYFjixyEqDaMICxdfO_ieSZnUfIo0GpmH14Lm3imrXYm7aC1a3j6hY4eR8b7nqIHl0m1uCJaLlVVnUIEKDvS4pC6TYKla3d9b9OjS7Y1K_eZPxTYo3PS5pCkyOT63VQ3MKOY5_RN8VyL3yv8P_yeApIv-M0sEntd408Vax-vILq82aMq7A2nHd2Rpt0hXHyK_susC108Siq5Znz0nVhdHrvOTwV1O4Ds7Lq7BN1YumYBH9JcyQ4eWTauJF_TmE5XKR27WzTTOfxsSVs5iiTFB2eU1Ol3BCqQtj34BPGXWJT8VrQ18rzFMUpni4DjHBw_jqAlKBn1vLRgCjJLObTfmZN3pps5ymEBvwCixhbF0OzUo1la25D1OOtAO69zxhhYk_GHlrqrNrjrE_mue5l9nPfbeivg3RJzewnFvI-W8j972tFns_X_r5r7D_ibSDpzWfSt-Mi3NGuGKf2MzzxyVwYeawf16KvqO6W2xpS63hn4_EaBhjbV7W8GH_EZ-env4C).
+            2. First press “Run” and watch which way Kiko turns at the wall.
+            3. Change a single word so that Kiko turns the other way.
+            4. Press “Run”. If Kiko reaches the goal, the challenge is done.
+
+            **Challenge 2:**
+
+            1. Open the [challenge “Change the program: from square to pentagon”](https://lernapps.net/coding/en/app/?c=rVXNbhs3EH6VAc8rWXFst-ElcFqkhwJF0iYoEEOH0XJ2l10uqZBcyZKxgA99DLenvkMvOVVv4idph_sjAW4KFC10ECHOzPfx08w3d6JwvsEo5LNMaCWkqHXtZkhWkbezc5GJqKMhIe-EIiHF4We-IVAY4I13pcemkbBxDbxtUXmMsG8beH34ZAvKa5EJsn9lfVWhLQliRbDukyQU3jUQPrboCaKDNdmIpbOiy0TEUE-IX58gwZ50XlmKQNqOiHOYSGmCD1gZshkEpzAE-FbXLpEtPbY0EZsKSSj4J_iBdOS0n0gRXC3gjb4lAwZtOYfDw4q8oVLC-wa2mmCjycA3HhU07YgRdF6BxbxKJXxfEJSnissqbHQE8n3EKSQX5Hhs4NoWaEvQIb6cnmRbf_Ks-Sjou6OSoDxuA-Cg5RxOxLZtsyIfIDiIFcZBjRTP16Wn3SS8hEJvCIJWFDIg5nm1gDXrEMA4FuJdpW0tYbWDym2hQbsDRaUnCizEUD623gIWkXxfhAvyH7wiWGFeA8aEHSL6OMQdgV-O7J01u9MnzLkvts4bxY0Rd2tujdh67s1MbMgH7Wzq4tzZQpcctddk-LtBbYW8uRNBSOFpTRhTXzcU-Jor2bbhMmhaEvKyy8TKqd2UkzdKZMJiw6ElVQyJvgwp4En61aJbdtnfZKZmmHnKqxhmKePzRb4475bpk4mkFBO9FfLyMhM7IZ9dLDKx1bbmBy66jmfGObNyt0LejAx7OKNtPaA9xe97r3KGxPIE6N8KdvHfBPvy_xDsxWISzOhGx8Q0RFoHIc8XC1aIAv96s8xEXlFe81mstFGz0rAbiExUjvIqRLJhVlJvglE-Z20qbWOP3JuSJz3MJBx-S2aZHEAmf3BFzNJhS3o4TZZxMsKejhOap7aXabBckayIjwX67Mmw8SwMPL7jCUPDNAY7mcY8GRJp26CBEu0eSmI9o4TnV4ueCrwifTTuoK0CCnABf_wOL8aQ74l9MuVIuLZ7rAxM_nY0pOs0yGhMP8c9hQpDsgNS4GxO6Zpneos78K61qucyPgteO997w7AV-C36SGiK-9H5GlwbB1a9huCKHnsuumUmNpq2bBF0y73LzsMN0XozLZYzbfvlp-sZmtJ5HauG7BmnnH1syRg-jbvwbHzp59L-IZN7Eld0hP7Q-sMn3kLtuCge7399OyaOHfV4_zCCvmLnjK7foFhy_ENySm1LCK71OUHuFD3e_yK6rvsT).
+            2. The program draws a square. Find the three numbers: how often, how far, how many degrees.
+            3. Change only these numbers. After five sides Kiko must have turned once all the way round, so 360 degrees.
+            4. Press “Run”. If Kiko's drawing matches the grey pentagon, the challenge is done.
+
+            **Without a computer:** write comments for a program from chapter 2 that say what each part is for.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: number
+        id: welche-zeile-aendern
+        text:
+          de: Kiko soll das Quadrat andersherum ablaufen, also immer nach links abbiegen. Welche Zeile änderst du?
+          en: Kiko should walk round the square the other way, so always turn left. Which line do you change?
+        material:
+          - type: figure
+            image:
+              de: images/kiko-aendern-quadrat-de.svg
+              en: images/kiko-aendern-quadrat-en.svg
+            alt:
+              de: "Python-Programm mit Zeilennummern: 1 # Kiko läuft ein Quadrat ab; 2 for i in range(4):; 3 eingerückt vorwaerts(); 4 eingerückt vorwaerts(); 5 eingerückt rechts()"
+              en: "Python program with line numbers: 1 # Kiko walks round a square; 2 for i in range(4):; 3 indented forward(); 4 indented forward(); 5 indented right()"
+            caption:
+              de: Das Programm
+              en: The program
+            source:
+              de: eigene Darstellung nach lernapps.net/coding
+              en: own rendering after lernapps.net/coding
+            licence: CC-BY-4.0
+        answer: 5
+        tolerance: 0
+        mistakes:
+          - answer: 1
+            message:
+              de: Zeile 1 ist ein Kommentar. Ändert man ihn, läuft Kiko genauso wie vorher.
+              en: Line 1 is a comment. Changing it, Kiko walks exactly as before.
+          - answer: 2
+            message:
+              de: „range(4)“ sagt, wie oft. Die Richtung steht in einer anderen Zeile.
+              en: “range(4)” says how often. The direction is in another line.
+        explanation:
+          de: In Zeile 5 wird aus „rechts()“ „links()“. Sonst bleibt alles gleich.
+          en: In line 5 “right()” becomes “left()”. Everything else stays the same.
+      - type: single-choice
+        id: guter-kommentar
+        text:
+          de: Welcher Kommentar passt am besten in Zeile 1?
+          en: Which comment fits line 1 best?
+        material:
+          - type: figure
+            image:
+              de: images/kiko-aendern-kommentar-de.svg
+              en: images/kiko-aendern-kommentar-en.svg
+            alt:
+              de: "Python-Programm mit Zeilennummern: 1 # ???; 2 while not wand_voraus():; 3 eingerückt vorwaerts(); 4 rechts()"
+              en: "Python program with line numbers: 1 # ???; 2 while not wall_ahead():; 3 indented forward(); 4 right()"
+            caption:
+              de: Das Programm mit fehlendem Kommentar
+              en: The program with a missing comment
+            source:
+              de: eigene Darstellung nach lernapps.net/coding
+              en: own rendering after lernapps.net/coding
+            licence: CC-BY-4.0
+        options:
+          - text: { de: "# bis zur Wand gehen und dann abbiegen", en: "# go up to the wall and then turn" }
+            correct: true
+            info:
+              de: Der Kommentar sagt, wozu die Zeilen da sind.
+              en: The comment says what the lines are for.
+          - text: { de: "# while not wand_voraus", en: "# while not wall_ahead" }
+            correct: false
+            info:
+              de: Das steht schon in Zeile 2. Der Kommentar wiederholt nur den Code.
+              en: That is already in line 2. The comment only repeats the code.
+          - text: { de: "# Schleife", en: "# loop" }
+            correct: false
+            info:
+              de: Dass es eine Schleife ist, sieht man. Wozu sie da ist, sagt der Kommentar nicht.
+              en: You can see it is a loop. The comment doesn't say what it is for.
+          - text: { de: "# hier ist ein Fehler", en: "# there is a mistake here" }
+            correct: false
+            info:
+              de: Das Programm hat keinen Fehler. Ein falscher Kommentar führt andere in die Irre.
+              en: The program has no mistake. A wrong comment misleads others.
+        explanation:
+          de: Ein guter Kommentar sagt, wozu ein Teil da ist.
+          en: A good comment says what a part is for.
+      - type: number
+        id: auskommentiert-zaehlen
+        text:
+          de: Wie oft geht Kiko bei diesem Programm vorwärts?
+          en: How many times does Kiko move forward with this program?
+        material:
+          - type: figure
+            image:
+              de: images/kiko-aendern-auskommentiert-de.svg
+              en: images/kiko-aendern-auskommentiert-en.svg
+            alt:
+              de: "Python-Programm mit Zeilennummern: 1 for i in range(3):; 2 eingerückt vorwaerts(); 3 eingerückt # vorwaerts(); 4 eingerückt links(); 5 vorwaerts()"
+              en: "Python program with line numbers: 1 for i in range(3):; 2 indented forward(); 3 indented # forward(); 4 indented left(); 5 forward()"
+            caption:
+              de: Das Programm
+              en: The program
+            source:
+              de: eigene Darstellung nach lernapps.net/coding
+              en: own rendering after lernapps.net/coding
+            licence: CC-BY-4.0
+        answer: 4
+        tolerance: 0
+        mistakes:
+          - answer: 7
+            message:
+              de: Zeile 3 ist auskommentiert. Kiko überspringt sie.
+              en: Line 3 is commented out. Kiko skips it.
+          - answer: 3
+            message:
+              de: Das ist die Schleife. Zeile 5 läuft danach noch einmal.
+              en: That is the loop. Line 5 runs once more after it.
+        explanation:
+          de: "Zeile 2 läuft 3-mal, Zeile 3 gar nicht, Zeile 5 einmal: 4."
+          en: "Line 2 runs 3 times, line 3 not at all, line 5 once: 4."
+      - type: true-false
+        id: kommentar-aendert-nichts
+        text:
+          de: "Ben ändert in Selins Programm den Kommentar „# an der Wand abbiegen“ in „# an der Wand links abbiegen“. Er sagt: „Jetzt biegt Kiko links ab.“ Stimmt das?"
+          en: "In Selin's program Ben changes the comment “# turn at the wall” to “# turn left at the wall”. He says: “Now Kiko turns left.” Is that true?"
+        answer: false
+        explanation:
+          de: Kiko überspringt Kommentare. Damit er links abbiegt, muss aus „rechts()“ „links()“ werden.
+          en: Kiko skips comments. To make it turn left, “right()” has to become “left()”.
+  - type: section
+    id: weiter
+    title:
+      de: Wie es weitergeht
+      en: What comes next
+    blocks:
+      - type: text
+        text:
+          de: >-
+            Du kannst jetzt fremden Quelltext lesen und ändern. **Frau Berg** schreibt: „Bevor ein Programm an den Stand
+            kommt, testen wir es.“ Wie man gut testet, lernst du als Nächstes.
+          en: >-
+            You can now read and change other people's source code. **Frau Berg** writes: “Before a program goes to the
+            stand, we test it.” How to test well comes next.
