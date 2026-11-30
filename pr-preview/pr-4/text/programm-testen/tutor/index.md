@@ -53,7 +53,7 @@ Programme mit guten Testfällen prüfen: verschiedene Fälle und Grenzfälle, di
 
 ### Gute Testfälle
 
-- **Testfall**: Ein Testfall ist eine Ausgangslage, mit der du ein Programm ausprobierst, zusammen mit dem, was herauskommen soll. Bei Kiko: ein Spielfeld und „Kiko kommt ins Ziel“.
+- **Testfall**: Ein Testfall ist eine Ausgangslage, mit der du ein Programm ausprobierst, zusammen mit dem, was herauskommen soll, vorher aufgeschrieben. Bei Kiko: ein Spielfeld und „Kiko kommt ins Ziel“.
 
 - **Grenzfall**: Ein Grenzfall ist ein Testfall am Rand: der kürzeste Gang, gar kein Platz, das Ziel direkt vor Kiko.
 
@@ -67,7 +67,7 @@ So wählst du Testfälle:
 
 **Merke: Merke**
 
-Ein Test, der klappt, beweist nicht, dass das Programm immer klappt. Ein Test, der scheitert, zeigt dir genau, wo du suchen musst.
+Ein Test, der klappt, beweist nicht, dass das Programm immer klappt. Ein Test, der scheitert, zeigt dir, dass es einen Fehler gibt, und in welchem Fall.
 
 ### Selbst ausprobieren
 
@@ -76,7 +76,7 @@ Ein Test, der klappt, beweist nicht, dass das Programm immer klappt. Ein Test, d
 1. Öffne die [Challenge „Finde den Fehler: Welches Labyrinth?“](https://lernapps.net/coding/app/?c=lVXNbuNGDH4VYnKVlS5608VAu1hs0RyKZIsACXKgJUoz0GjGGI6stQMDfpBsT3mMvflN_CQLjmw5CbItah_0R37kR3I-Pqrahw6jKj5kylSqUK1p_SwSR3KzDypT0URLqnhUFalCfTKuIqjIwSfSlkIBt2RLTQxXuFgH46Keq0yRO9pC1ASd4YgtFTBoU2rocENztc1URG4n5I_I8FfwTcCuA40RyLgpTAYVBXB9AOOgQ1dqcueI5AD7ut4_WxtzuDLEQAy9q4BLjT1UJkBlCFaGAlzvnyOTBXQ5_OFgSOl30GGpo7hRHJChRsulnsPt_llbcWb5ZBxN_gJfhf33soXD7p-biCEedk_5ifwXTbAc6YBGBjxVAaKQY-0HBu_sWhix7yiVhXO4JqzAREBXgfW-BYypiLXvAyz7zcaKlWSeiukdQeWJxaXyCSlq4xoYgnfNHH7X3rMENZxsR4SEvgzEDIfd03XvDrtvubRk8MFW0pO4XkpX7KnGKlMrCmy8S6NSelebRgw7XKriXl2MP5Wpi5s8z8e7i4uL893ddCd2D5mqsTSuUYUi5Ki2MhDe24X_KngrHwakEFllyhrXyjVQqdML9hZdQypTAzk3Y-84qkw5U2q5Duiq2coH7MUYu9nGkJWILF0akzZOFfePilWhBm2sYJXeJerC23kBwtMjk2MxcdjJ4wkyUxgaVsX9g2S_8NV6AjX1G8Q3EG9yPMFkSsZ5Qim76uwy0Z-sHzJFlul985cVPHukv5S0M5ElN460ZFX8-ovEJpaX94__2d-7V73cbrN_d7nLZSZOLvkEk_8_mJt3YO7egXnIVKmpbIWLkk7NKAQ6ToeQrNHaWS1aFmd1UhgZj1H1JDT2PKC2adSP3yedMgR_B8ZSUwGvRKsKpCOwnEp0SSwC3MpBM10n6oWlhrGHOXwWKdL75xgJ_jSthzTjgIuFoYYcdPvvzOReyUmJPVMheoAwoLVJFk4ag3bANUPsg2MIptExh88UjuiD720FGlcEGiuIPhmCpTrm6eRp446dTyRvUaDi6PyKzBw-JpoURqYjt8ZKdSflvxWJS6qUACp_TnoOH49q9SLjxISxIxhwLavhmMZNX2qJfZb6TOSyou6dzMYCv1fHSFMdr0RRax9Ej3FDgjbq6NsyvSzROftcyWytDA2qUAvrqWzlTC-wTIusD3aak0vjxtVq2hnaxgcTdUfuMtLXeHnsWndctJen9H7m9FM_Ocq4oHPYu37cSZs-wA2ZSLKdphEd3Q67p1PA37BsE1cZJWzE-ukLcZQNgqfhOuy-qe12-wM).
 2. Lies das Programm. Was tut Kiko an einer Wand?
 3. Schau dir jedes Rätsel an. Such das, in dem Kiko anders abbiegen müsste.
-4. Wähl es mit „Mit diesem Rätsel testen“ und drück „Start“.
+4. Wähl es unter „Mit welchem Rätsel testest du?“ und drück „Start“.
 
 **Challenge 2:**
 
@@ -85,7 +85,7 @@ Ein Test, der klappt, beweist nicht, dass das Programm immer klappt. Ein Test, d
 3. Zähl in jedem Rätsel die Felder und wähl das, in dem die Zahlen nicht passen.
 4. Drück „Start“. Scheitert Kiko in deinem Rätsel, hast du den Fehler gefunden.
 
-**Ohne Computer:** Zeichne auf Karopapier drei Spielfelder, die das Programm aus der ersten Aufgabe testen. Eins davon soll ein Grenzfall sein.
+**Ohne Computer:** Zeichne auf Kästchenpapier drei Spielfelder, die das Programm aus der ersten Aufgabe testen. Eins davon soll ein Grenzfall sein.
 
 ### Übung
 
@@ -99,7 +99,7 @@ Ein Test, der klappt, beweist nicht, dass das Programm immer klappt. Ein Test, d
 
 ### Wie es weitergeht
 
-Du kannst jetzt Programme mit guten Testfällen prüfen. **Jona** schreibt: „Ich will am Stand zählen, wie viele Schritte Kiko macht. Kann sich ein Programm eine Zahl merken?“ Ja: mit einer Variable, im nächsten Kapitel.
+Du kannst jetzt Programme mit guten Testfällen prüfen. Im nächsten Kapitel merkt sich Kiko Zahlen: mit Variablen.
 
 ### Aufgabe welches-feld-zeigt-fehler
 

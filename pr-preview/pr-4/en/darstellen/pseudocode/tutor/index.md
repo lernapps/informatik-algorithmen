@@ -43,7 +43,7 @@ A program as lines with fixed words: reading pseudocode, with REPEAT, WHILE and 
 
 ### Typing instead of drawing
 
-**Ben:** Drawing takes ages. I'll just type up Selin's structogram.
+**Ben:** Drawing takes ages. I'll just type up Selin's second poster.
 
 **Jona:** How are you going to type boxes?
 
@@ -93,17 +93,17 @@ There is no standard for pseudocode. What matters is that you keep to the same w
 
 ### What comes next
 
-You can now read pseudocode. **Frau Berg** writes: “For the posters we need every program in every form.” How to get from one form to another you learn on the next page.
+You can now read pseudocode. For the posters the 9b needs every program in all three forms: on the next page you bring a program from one form into another.
 
 ### Exercise ende-wiederhole
 
 - Task: Ben has typed the structogram as pseudocode. What is “END REPEAT” at the bottom for?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ It shows where the loop stops. – It is the bottom end of the blue bar in the structogram.
   - ✗ Kiko stops here. – The line is not a command for Kiko. It only shows an end.
   - ✗ From here everything is done once more. – How often it repeats is at the top, in “REPEAT 3 TIMES”.
   - ✗ The question “wall ahead” ends here. – The selection already ends one line before, at “END IF”.
+  - ✓ It shows where the loop stops. – It is the bottom end of the blue bar in the structogram.
 - Solution: It shows where the loop stops.
 - Explanation: Every loop and every selection has a line with END. What stands between and is indented belongs to it.
 - Link: [../?via=tutor#ende-wiederhole](../?via=tutor#ende-wiederhole)

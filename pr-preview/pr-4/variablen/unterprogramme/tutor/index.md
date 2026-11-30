@@ -53,7 +53,7 @@ Kiko einen neuen Befehl beibringen: Unterprogramme definieren und aufrufen.
 
 ### Definieren und aufrufen
 
-- **Unterprogramm**: Ein Unterprogramm ist ein neuer Befehl, den du Kiko beibringst: ein Name und darunter die Zeilen, die er ausführen soll. In Python schreibt man „def“, im Pseudocode „BEFEHL … ENDE BEFEHL“.
+- **Unterprogramm**: Ein Unterprogramm ist ein neuer Befehl, den du Kiko beibringst: ein Name und darunter die Zeilen, die er ausführen soll. In Python heißt es Funktion und beginnt mit „def“, im Pseudocode mit „BEFEHL … ENDE BEFEHL“.
 
 Bild: Zwei Struktogramme. Oben „BEFEHL stufe()“ mit gehe vorwärts, drehe dich nach links, gehe vorwärts, drehe dich nach rechts. Darunter das Hauptprogramm: zweimal ein Kasten „stufe()“ mit doppelten Seitenlinien. Bildunterschrift: Im Struktogramm hat ein Aufruf doppelte Seitenlinien. Oben das Unterprogramm, unten das Hauptprogramm.
 
@@ -70,7 +70,7 @@ Die Definition steht vor dem ersten Aufruf. Beim Aufruf gehören die Klammern da
 
 1. Öffne die [Challenge „Drei Quadrate“](https://lernapps.net/coding/app/?c=7VbNbuM2EH6VAU8JIDtOEyywurVYtIf20MLbyy5yGIkjkTBFaknKih0YyDv0uu2T7G3fJE9SDGXLcuJssfeeZJjz8_Gb0ffpQVTONxhFfp0JLUUuVnrlZp2N5Fvvao9NM7sWmYg6GhL5g5AkcvHOk4Y_OpQeI4lMkBW5eK88EYRPHXoKYpeJiGF1TMEAv-8rwpZ0qSxFIG0PdaCzEmpSESRam06W8euXcgU96Uh-Dr_qlYPgjAE57Q-WCrKkLVpJ_lDbzmFZKk-6AIlhbCKx-vrFA5oAf04vmYOkCj4NUReXOTQ6giQLH0gbsiBprBFAok8MzeEdQ_XdJBOCA-yqjLsGkJoGsLXHjuwRM9kYIimy8yN9BHs0ID32AXBPJqCVEBVZaNyaAjgLCIWOB0aU64xMORCnM4CgJUGxSc85_Ow8RIUxg97rSFxxbJCadcW-_wsyeh1VijfaMoBqmlyQcT0wnPeMsURjTungpilhQFd72owQsW0J_ZzXpXfeSN6XuGl5Y2LneecysSYftLNpR0tnK11z1FaT4WeD2or844MIIheeWsKY9rWhwMdcyXYNl0HTkchvdpkonNx8T87t85yykSITFhsOrUkxTPR1SAEv0xe7u112JlN6UjQz2q7CLCW8XuMt1zhfJURdxZlypTpWOB_5n0jfLL7ZY1j7aZeESYSIPjJz9yL_YZGJjciv-dlru-IpvV3sdiwIzpnC3Yv84wHJCwKGPzyVKu7_ObndMxi9JkleubQmJ6Il7iaovndF_h_36-POhNGNjom4EKkNPPEFD5dCTEGZKBWVK_4tCm3krDYsyc8nlO81Il_wrJS2cQCZ3OIXtFtwBVlglYzP9ejp8a9RhDO4hd-IfNJ9SsZRk2fjiNlRf8_J-AWfVs7P0mHyH608wbY_JlhXqr0BTStfjrL94yBta_IbiK6F2lE4B_egkhloK8lGkqzMtxBaLClkE308p7EX_LtyPh0mP9AxQOzdPnqsWXU-KvKXrKh7LpPPgaTm1PEyGN4eqJnrtJQ5X5HYNw3pigb6bmYNTgUdu8p31WDXEi2WKnkl72NNW1eTpQaWvD_wZrGnjm19ZOynxES63Og4GeCER0NVBKxR2xwQjHPt4CFsLWEC5QbSO3zGH7nzwbNastC1c7G7y8RaU8_WQvesAAWW6QOl82b8TrnSdvgk0qsZmtp5HVVD9mqNXmNhyF6dbDFdHa71WuI3c_l1woKO7T90acFg23lYMnfw9PjPydzo6fHzSCWWK4huuCbWHPx52RXedZHX4unxb7Hb7f4F). Kiko zeichnet Linien.
 2. Schreib „def quadrat():“ und rück die Zeilen, die das Quadrat zeichnen, darunter ein.
-3. Ruf „quadrat()“ in einer Schleife dreimal auf, jedes Mal gefolgt von den Zeilen, die Kiko weiterschieben.
+3. Ruf „quadrat()“ in einer Schleife dreimal auf, jedes Mal gefolgt von den Zeilen, die Kiko weiterschieben: „stift_hoch()“ hebt den Stift, „stift_runter()“ setzt ihn ab.
 4. Drück „Start“ und vergleich mit den drei grauen Quadraten.
 
 **Ohne Computer:** Denk dir einen neuen Befehl für deinen Schulweg aus, zum Beispiel „ampel()“, und schreib auf, welche Schritte dazugehören.
@@ -87,17 +87,17 @@ Die Definition steht vor dem ersten Aufruf. Beim Aufruf gehören die Klammern da
 
 ### Wie es weitergeht
 
-Du kannst jetzt Unterprogramme definieren und aufrufen. **Jona** schreibt: „Meine Gänge sind verschieden lang. Kann ich Kiko beim Aufruf sagen, wie weit?“ Ja: mit einem Parameter, auf der nächsten Seite.
+Du kannst jetzt Unterprogramme definieren und aufrufen. Als Nächstes gibst du einem Unterprogramm beim Aufruf einen Wert mit, zum Beispiel wie weit Kiko gehen soll.
 
 ### Aufgabe was-macht-aufruf
 
 - Aufgabe: Was passiert in Zeile 7, „stufe()“?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Kiko führt die Zeilen 2 bis 5 aus, also eine ganze Stufe. – Der Aufruf „stufe()“ springt in den neuen Befehl und danach zurück zu Zeile 8.
   - ✗ Kiko lernt hier den Befehl „stufe“. – Gelernt hat Kiko den Befehl schon in Zeile 1 bis 5. Zeile 7 benutzt ihn.
   - ✗ Nichts, weil „stufe“ kein Befehl von Kiko ist. – Seit Zeile 1 ist es einer. „def“ bringt Kiko den Befehl bei.
   - ✗ Kiko macht nur Zeile 2. – Alle eingerückten Zeilen unter „def stufe():“ gehören zum Befehl.
+  - ✓ Kiko führt die Zeilen 2 bis 5 aus, also eine ganze Stufe. – Der Aufruf „stufe()“ springt in den neuen Befehl und danach zurück zu Zeile 8.
 - Lösung: Kiko führt die Zeilen 2 bis 5 aus, also eine ganze Stufe.
 - Erklärung: Jeder Aufruf von „stufe()“ führt alle Zeilen des neuen Befehls aus. Zwei Aufrufe: zwei Stufen.
 - Link: [../?via=tutor#was-macht-aufruf](../?via=tutor#was-macht-aufruf)
@@ -153,8 +153,8 @@ Nr. | b | a | Lösung | F1 | F2 | F3
 - Aufgabe: Selin will das Programm kürzer schreiben. Welche Zeilen lohnen sich als Unterprogramm?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Zeile 1 bis 4 – Zeile 5 bis 8 sind genau dieselben vier Befehle. Mit einem Unterprogramm reichen zwei Aufrufe.
   - ✗ Zeile 1 und 2 – Danach folgt nicht noch einmal „vorwaerts(), links()“, sondern „vorwaerts(), rechts()“. Das Muster ist länger.
+  - ✓ Zeile 1 bis 4 – Zeile 5 bis 8 sind genau dieselben vier Befehle. Mit einem Unterprogramm reichen zwei Aufrufe.
   - ✗ nur Zeile 8 – Für einen einzigen Befehl lohnt sich kein neuer Befehl.
   - ✗ alle 8 Zeilen – Dann hättest du ein Unterprogramm, das nur einmal aufgerufen wird. Kürzer wird es nicht.
 - Lösung: Zeile 1 bis 4

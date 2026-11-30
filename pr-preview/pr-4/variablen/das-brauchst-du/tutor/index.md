@@ -48,8 +48,8 @@ Kurz wiederholt: Datentypen, Rechnen und Vergleichen, logische Verknüpfungen.
 In diesem Kapitel merkt sich Kiko Zahlen, rechnet und vergleicht. Prüf im Kopf, ob du das kannst:
 
 - **Datentypen:** Ich kann die Datentypen ganze Zahl, Kommazahl, Text und Wahrheitswert unterscheiden und für eine Angabe den passenden Datentyp wählen. Bei Kiko: Die Zahl der Schritte ist eine ganze Zahl, die Antwort von „wand_voraus()“ ist ein Wahrheitswert.
-- **Rechen- und Vergleichsoperatoren:** Ich kann mit Daten in einem Programm rechnen und Werte vergleichen, zum Beispiel mit +, -, *, /, &lt; und =. Bei Kiko: „schritte + 1“ oder „schritte &lt; 5“.
-- **Logische Verknüpfungen:** Ich kann Bedingungen mit und, oder und nicht verknüpfen und den Wahrheitswert des Ergebnisses bestimmen. Bei Kiko: „not wand_voraus()“ oder „wand_links() and wand_rechts()“.
+- **Rechen- und Vergleichsoperatoren:** Ich kann mit Daten in einem Programm rechnen und Werte vergleichen, zum Beispiel mit +, -, *, /, &lt; und =. Bei Kiko: „schritte + 1“ oder „schritte &lt; 5“; in Python vergleicht man mit ==, zum Beispiel „schritte == 5“.
+- **Logische Verknüpfungen:** Ich kann Bedingungen mit und, oder und nicht verknüpfen und den Wahrheitswert des Ergebnisses bestimmen. Bei Kiko: „not wand_voraus()“, also „keine Wand voraus“.
 
 Bist du unsicher, schau dir die verlinkten Seiten an.
 
@@ -60,10 +60,10 @@ Bist du unsicher, schau dir die verlinkten Seiten an.
 - Aufgabe: Welchen Datentyp hat die Antwort von „wand_voraus()“?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Wahrheitswert – Die Antwort ist wahr oder falsch, in Python „True“ oder „False“.
   - ✗ ganze Zahl – Kiko zählt nichts, er antwortet nur ja oder nein.
   - ✗ Text – Die Antwort ist kein Wort, sondern wahr oder falsch.
   - ✗ Kommazahl – Es gibt nur zwei mögliche Antworten, keine Zahlen.
+  - ✓ Wahrheitswert – Die Antwort ist wahr oder falsch, in Python „True“ oder „False“.
 - Lösung: Wahrheitswert
-- Erklärung: Ein Sensor wie „wand_voraus()“ liefert einen Wahrheitswert. Deshalb steht er hinter „if“ oder „while“.
+- Erklärung: Die Abfrage „wand_voraus()“ liefert einen Wahrheitswert. Deshalb steht sie hinter „if“ oder „while“.
 - Link: [../?via=tutor#datentyp-sensor](../?via=tutor#datentyp-sensor)

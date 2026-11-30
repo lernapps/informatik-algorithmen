@@ -45,7 +45,7 @@ Kiko's programs as Python text: commands with brackets, loops with a colon and i
 
 **Ben:** Can I type Kiko's programs instead of dragging blocks?
 
-**Frau Berg:** Yes, in the workshop's “Text” view, in real Python.
+**Frau Berg:** Yes, in the workshop under “Your program (Python)”, in real Python.
 
 **Lea:** Looks like pseudocode, just without END.
 
@@ -58,23 +58,24 @@ Kiko's programs as Python text: commands with brackets, loops with a colon and i
 Kiko's blocks as Python text:
 - Block | Python
 - move forward | forward()
-- turn left | left()
+- turn left / right | left() / right()
 - repeat 3 times | for i in range(3):
 - while not wall ahead | while not wall_ahead():
 - if wall ahead … else | if wall_ahead(): … else:
+- at the goal? | at_goal()
 
 **Remember: Remember**
 
 - Every command needs brackets: “forward()”.
 - After “for”, “while”, “if” and “else” there is a colon.
-- The loop body is indented by 4 spaces, every line the same.
+- The loop body is indented, every line the same (4 spaces is usual).
 - Names are written exactly as in the table, with an underscore: “wall_ahead()”.
 
 ### Try it yourself
 
 **In the workshop, challenge 1:**
 
-1. Open the [challenge “The stairs as text”](https://lernapps.net/coding/en/app/?c=jVXBbhs3EP2VB-aSACsZQePLXoSkLhAgAWrABgw4yGF2d7ScLpdUyVnLdiAgH5L2lG_oKTf_Sb6kIFeSHbQFqoNEkJzHNzPvjT6ZdYgjqalfVkY6U5tBhrBQvtXFS1MZFXVs6k-mY1ObM2FcRt5sGOQSLvlWTWXYm9pcWkZSkphACTne7CqjlIan0Wkkh9TayNIkRTeho4TzGPpI43gErSAe53dqg1_inQwBSVl6BYs_MhhF0UUW9I6ltexxodOaPax4mtZLXLSWJnQS57ByCvI1rjLDSQtyhUYSOGIr3HGEp9Yicms1ZaI06SoDZcKFa341w0VclQAb3OT7GusQIZl2JN_z859e1Jh8h47i5JVjhVd4zxzv91RZfM_x4Vs7aIVOGG94zdbxHrtwXeLtw1-tTco-4RTXLI798rHgkqAyMu7ChG0UZahlbOZiHrrwz1K2TsYmgeZ2tZQYW1ELtZEZ_PuUW6S8SUu8D2EAKYLnslVja0nRBU4zVhcweRUHUayp5YQovVVQT-JXuCqsROcHCC6Ezb-WinyHhl3YQgrjjr1yh-YOr5A2GbgqybVhHMl3CWF9JLXEa8UYkuIUTjynZVbeNkTXZenp3SaLz1FzF8WrNZW54Zgk-KL5Nvi19PniSBtTfzDPysdUZXG9XyyX82K5nI8ulo93nj0zHyuzplZ8b2rDlNTssvZDcE24zZg3IW6JoyZTGSd-yL-zxkxltgcdccZJSlFN7Sfn8t1RNGVyjQvtkEx9moE55c0PHyvTWi7bH8y9sFtwjFlf2ZQ28F46i8YFboeCbsWX0L0jf3n0Re7rjXA8CLHOSsxuzdwfvkZNFTryfvbSWWQ7-b46uObJpf3O02tHzf66bxksJazDFI8NLarYUuwQfMul2R4EnaKvjkdFVRXIB7Ucy2Hu9T6Z8_jwbV3jQtlqngHK8aiwTAdnYbNht5n8oCu8JcVvhemcMFJh_M7ROHL0eP5iVaAyDef4h9rsJw62PA-Dg5NXhzx_zm2pkQ1qOTIIbXDBg9ZPSa1wlo3EeeLs6wBLN9kwCU2kdmBNhcjrjOHcjyV7tEl2RqKRV2b3sTI3wltTG52Hc0NtmcBTdMdBfCJ-nvoyLMj1IYrakf1JDilfDSXhqLzYD5NROE6-Pznk918A_wtjV2Uz8iOd66mUD_dTxAXnifH985-XTyCOfxAzxPfPXw5E3lA7QMM8-KjPkV9y5KKhxB2OT-egP8xut_sb). It opens straight in the “Text” view.
+1. Open the [challenge “The stairs as text”](https://lernapps.net/coding/en/app/?c=jVXBbhs3EP2VB-aSACsZQePLXoSkLhAgAWrABgw4yGF2d7ScLpdUyVnLdiAgH5L2lG_oKTf_Sb6kIFeSHbQFqoNEkJzHNzPvjT6ZdYgjqalfVkY6U5tBhrBQvtXFS1MZFXVs6k-mY1ObM2FcRt5sGOQSLvlWTWXYm9pcWkZSkphACTne7CqjlIan0Wkkh9TayNIkRTeho4TzGPpI43gErSAe53dqg1_inQwBSVl6BYs_MhhF0UUW9I6ltexxodOaPax4mtZLXLSWJnQS57ByCvI1rjLDSQtyhUYSOGIr3HGEp9Yicms1ZaI06SoDZcKFa341w0VclQAb3OT7GusQIZl2JN_z859e1Jh8h47i5JVjhVd4zxzv91RZfM_x4Vs7aIVOGG94zdbxHrtwXeLtw1-tTco-4RTXLI798rHgkqAyMu7ChG0UZahlbOZiHrrwz1K2TsYmgeZ2tZQYW1ELtZEZ_PuUW6S8SUu8D2EAKYLnslVja0nRBU4zVhcweRUHUayp5YQovVVQT-JXuCqsROcHCC6Ezb-WinyHhl3YQgrjjr1yh-YOr5A2GbgqybVhHMl3CWF9JLXEa8UYkuIUTjynZVbeNkTXZenp3SaLz1FzF8WrNZW54Zgk-KL5Nvi19PniSBtTfzDPysdUZXG9XyyX82K5nI8ulo93nj0zHyuzplZ8b2rDlNTssvZDcE24zZg3IW6JoyZTGSd-yL-zxkxltgcdccZJSlFN7Sfn8t1RNGVyjQvtkEx9moE55c0PHyvTWi7bH8y9sFtwjFlf2ZQ28F46i8YFboeCbsWX0L0jf3n0Re7rjXA8CLHOSsxuzdwfvkZNFTryfvbSWWQ7-b46uObJpf3O02tHzf66bxksJazDFI8NLarYUuwQfMul2R4EnaKvjkdFVRXIB7Ucy2Hu9T6Z8_jwbV3jQtlqngHK8aiwTAdnYbNht5n8oCu8JcVvhemcMFJh_M7ROHL0eP5iVaAyDef4h9rsJw62PA-Dg5NXhzx_zm2pkQ1qOTIIbXDBg9ZPSa1wlo3EeeLs6wBLN9kwCU2kdmBNhcjrjOHcjyV7tEl2RqKRV2b3sTI3wltTG52Hc0NtmcBTdMdBfCJ-nvoyLMj1IYrakf1JDilfDSXhqLzYD5NROE6-Pznk918A_wtjV2Uz8iOd66mUD_dTxAXnifH985-XTyCOfxAzxPfPXw5E3lA7QMM8-KjPkV9y5KKhxB2OT-egP8xut_sb). You write under “Your program (Python)”.
 2. Look at one step and write its four commands one below the other.
 3. Write “for i in range(3):” above them and indent the four commands by 4 spaces.
 4. Press “Run”. If Kiko reaches the goal, the challenge is done.
@@ -104,15 +105,15 @@ Kiko's blocks as Python text:
 
 ### What comes next
 
-You can now read and write Kiko's programs as Python text. **Jona** writes: “At the stand people will ask: where does Kiko end up? I want to be able to say before I press Run.” That comes next.
+You can now read and write Kiko's programs as Python text. Next you predict where Kiko ends up before you press “Run”.
 
 ### Exercise woran-erkennt-python
 
 - Task: Without an END line – how does Python know which lines are repeated?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ By the indentation. The lines below stand 4 spaces further right. – What is indented under “for …:” is the loop body.
   - ✗ By the brackets (). – Every command has brackets, even one outside the loop.
+  - ✓ By the indentation. The lines below stand 4 spaces further right. – What is indented under “for …:” is the loop body.
   - ✗ Python always repeats all lines to the end. – A line all the way left below the loop would run only once.
   - ✗ By the word “range”. – “range(3)” says how often. Which lines belong to it is shown by the indentation.
 - Solution: By the indentation. The lines below stand 4 spaces further right.
@@ -121,10 +122,10 @@ You can now read and write Kiko's programs as Python text. **Jona** writes: “A
 
 ### Exercise fehler-zeile
 
-- Task: Python reports an error in Ben's program. Which line is it in?
+- Task: The workshop reports an error in Ben's program. Which line is it in?
 - Answer format: type a number
 - Solution: 3
-- Explanation: In line 3 the brackets are missing. It should be “left()”.
+- Explanation: In line 3 the brackets are missing. It should be “left()”. In real Python nothing happens in line 3: Kiko doesn't turn.
 - Typical mistakes and what the app says:
   - 1: Line 1 is fine, the colon is there.
   - 4: Line 4 is deliberately all the way left, it runs after the loop. That is not an error.

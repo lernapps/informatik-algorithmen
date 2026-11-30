@@ -56,12 +56,12 @@
 </ul>
 <h3>Writing down line by line</h3>
 <ul>
-<li><strong>trace table</strong>: In a trace table you run a program by hand. After each program line that runs, you write in one row of the table how Kiko is now.</li>
+<li><strong>trace table</strong>: In a trace table (also called a dry run) you run a program by hand. After each command that runs, you write in one row of the table how Kiko is now. Loop heads like “for …” get no row of their own here.</li>
 </ul>
 <p>Picture: Python program with line numbers: 1 for i in range(2):; 2 indented forward(); 3 indented right(). Caption: A program with a loop. Kiko starts at (2|2) and faces right on the board.</p>
 <p>Its trace table: lines 2 and 3 appear twice.:</p>
 <ul>
-<li>No. | Line | Square | Facing</li>
+<li>No. | Program line | Square | Facing</li>
 <li>0 | start | (2|2) | right</li>
 <li>1 | 2 | (3|2) | right</li>
 <li>2 | 3 | (3|2) | down</li>
@@ -69,7 +69,7 @@
 <li>4 | 3 | (3|3) | left</li>
 </ul>
 <p><strong>Remember: Remember</strong></p>
-<p>In a loop the same program line appears in the table several times. A turn only changes the facing, never the square. A condition like “wall_ahead()” is checked exactly in the step where it comes up.</p>
+<p>In a loop the same program line appears in the table several times. A turn only changes the facing, never the square. The condition of a while loop is checked once more than the body runs.</p>
 <h3>Try it yourself</h3>
 <p><strong>In the workshop, challenge 1:</strong></p>
 <ol>
@@ -104,20 +104,20 @@
 </li>
 </ul>
 <h3>What comes next</h3>
-<p>You can now run a program by hand. <strong>Selin</strong> writes: “I found a program from last year. It does almost what we need.” How to read and change other people&#39;s source code comes next.</p>
+<p>You can now run a program by hand. Next you read and change source code that someone else wrote.</p>
 <h3>Exercise naechste-tabellenzeile</h3>
 <ul>
 <li>Task: Jona has filled in his table up to step 2. What belongs in step 3, for program line 3?</li>
 <li>Answer format: choose one answer</li>
 <li>Choices (✓ right, ✗ wrong, with the app&#39;s message):<ul>
-<li>✓ (4|5), facing up – Kiko turns on the spot. Facing right and turning left, it faces up.</li>
 <li>✗ (4|4), facing up – When turning, Kiko stays on its square. Only line 4 takes it to (4|4).</li>
 <li>✗ (4|5), facing down – That would be a right turn. “left()” turns left from Kiko&#39;s point of view.</li>
 <li>✗ (5|5), facing right – Line 3 is not “forward()” but a turn.</li>
+<li>✓ (4|5), facing up – Kiko turns on the spot. Facing right and turning left, it faces up.</li>
 </ul>
 </li>
 <li>Solution: (4|5), facing up</li>
-<li>Explanation: After each program line Jona writes down where Kiko is and which way it faces.</li>
+<li>Explanation: After each command Jona writes down where Kiko is and which way it faces.</li>
 <li>Link: <a href="../?via=tutor#naechste-tabellenzeile">../?via=tutor#naechste-tabellenzeile</a></li>
 </ul>
 <h3>Exercise fehler-in-der-tabelle</h3>

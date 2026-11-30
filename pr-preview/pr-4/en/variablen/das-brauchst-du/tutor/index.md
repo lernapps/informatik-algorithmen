@@ -47,9 +47,9 @@ A short recap: data types, calculating and comparing, logical operators.
 
 In this chapter Kiko remembers numbers, calculates and compares. Check in your head whether you can do this:
 
-- **Data types:** I can tell apart the data types whole number, decimal number, text and truth value and choose the right data type for a piece of information. For Kiko: the number of steps is a whole number, the answer of “wall_ahead()” is a truth value.
-- **Arithmetic and comparison operators:** I can calculate with data in a program and compare values, for example with +, -, *, /, &lt; and =. For Kiko: “steps + 1” or “steps &lt; 5”.
-- **Logical operators:** I can combine conditions with and, or and not and work out the truth value of the result. For Kiko: “not wall_ahead()” or “wall_left() and wall_right()”.
+- **Data types:** I can tell apart the data types integer (whole number), real number (decimal), string (text) and Boolean (truth value) and choose the right data type for a piece of information. For Kiko: the number of steps is an integer, the answer of “wall_ahead()” is a Boolean.
+- **Arithmetic and comparison operators:** I can calculate with data in a program and compare values, for example with +, -, *, /, &lt; and =. For Kiko: “schritte + 1” or “schritte &lt; 5”; in Python you compare with ==, for example “schritte == 5”.
+- **Logical operators:** I can combine conditions with and, or and not and work out the truth value of the result. For Kiko: “not wall_ahead()”, meaning “no wall ahead”.
 
 If you are unsure, look at the linked pages.
 
@@ -60,10 +60,10 @@ If you are unsure, look at the linked pages.
 - Task: What data type does the answer of “wall_ahead()” have?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ truth value – The answer is true or false, in Python “True” or “False”.
-  - ✗ whole number – Kiko doesn't count anything, it only answers yes or no.
-  - ✗ text – The answer is not a word but true or false.
-  - ✗ decimal number – There are only two possible answers, no numbers.
-- Solution: truth value
-- Explanation: A sensor like “wall_ahead()” gives a truth value. That is why it stands after “if” or “while”.
+  - ✗ integer (whole number) – Kiko doesn't count anything, it only answers yes or no.
+  - ✗ string (text) – The answer is not a word but true or false.
+  - ✗ real number (decimal) – There are only two possible answers, no numbers.
+  - ✓ Boolean (truth value) – The answer is true or false, in Python “True” or “False”.
+- Solution: Boolean (truth value)
+- Explanation: The question “wall_ahead()” gives a truth value (a Boolean). That is why it stands after “if” or “while”.
 - Link: [../?via=tutor#datentyp-sensor](../?via=tutor#datentyp-sensor)

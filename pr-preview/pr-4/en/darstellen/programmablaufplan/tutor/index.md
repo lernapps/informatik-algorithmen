@@ -55,7 +55,7 @@ A program as a path with arrows: reading flowcharts, with oval, rectangle, diamo
 
 - **flowchart**: A flowchart shows an algorithm as a path: symbols connected by arrows. You follow the arrows from “Start” to “End”.
 
-Picture: A flowchart: oval “Start”, rectangle “move forward”, box with cut top corners “repeat 3 times”. Inside it the diamond “wall ahead?”: on the left “yes” to the rectangle “turn left”, on the right “no” to the rectangle “move forward”. Both paths meet at the box with cut bottom corners “end of loop”. Then oval “End”. Caption: The same program as in the structogram on the page before
+Picture: A flowchart: oval “Start”, rectangle “move forward”, box with cut top corners “repeat 3 times”. Inside it the diamond “wall ahead?”: on the left “yes” to the rectangle “turn left”, on the right “no” to the rectangle “move forward”. Both paths meet at the box with cut bottom corners “End of repeat”. Then oval “End”. Caption: The same program as in the structogram on the page before
 
 - **Oval:** start or end.
 - **Rectangle:** one instruction.
@@ -89,7 +89,7 @@ A while loop is a diamond with an arrow back to just before the diamond. A count
 
 - Exercise `wo-nach-pap` (below)
 
-- Exercise `pap-symbole` (below)
+- Exercise `pap-zeichnen` (below)
 
 - Exercise `welcher-pap` (below)
 
@@ -99,15 +99,15 @@ A while loop is a diamond with an arrow back to just before the diamond. A count
 
 ### What comes next
 
-You can now read flowcharts. **Ben** writes: “Drawing takes ages. Can't I just write a program down?” Yes: as pseudocode, on the next page.
+You can now read and draw flowcharts. Ben finds drawing tedious: on the next page he writes programs as pseudocode.
 
 ### Exercise pfeil-zurueck
 
 - Task: Lea has drawn the blocks as a flowchart. What is the arrow for that leads back up on the left?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ So that “move forward” is repeated as long as there is no wall ahead. – The arrow leads back to the question. That is the while loop of the blocks.
   - ✗ Kiko moves one square back. – An arrow is not a command. It only shows where to go next.
+  - ✓ So that “move forward” is repeated as long as there is no wall ahead. – The arrow leads back to the question. That is the while loop of the blocks.
   - ✗ The whole program starts again from the beginning. – The arrow does not lead to “Start” but to just before the diamond.
   - ✗ Kiko turns right there. – “turn right” only comes for “no”, after the loop.
 - Solution: So that “move forward” is repeated as long as there is no wall ahead.
@@ -127,23 +127,23 @@ You can now read flowcharts. **Ben** writes: “Drawing takes ages. Can't I just
 - Explanation: The diamond asks before every step. Only for “no” does it go on down.
 - Link: [../?via=tutor#wo-nach-pap](../?via=tutor#wo-nach-pap)
 
-### Exercise pap-symbole
+### Exercise pap-zeichnen
 
-- Task: Lea draws these parts as a flowchart. Which symbol belongs to each?
-- Answer format: match each item on the left with one on the right
-- Solution: This is where the program begins. – oval; Kiko turns left. – rectangle; Is there a wall ahead? – diamond; Do the following 4 times. – box with cut corners
-- Explanation: Oval: start and end. Rectangle: instruction. Diamond: question. Box with cut corners: loop limit.
-- Link: [../?via=tutor#pap-symbole](../?via=tutor#pap-symbole)
+- Task: Lea draws the flowchart for these blocks, from “Start” to “End”. In which order does she draw the symbols?
+- Answer format: put the items in the right order (the app shows them shuffled)
+- Solution: 1. oval “Start”, 2. diamond “not wall ahead?”, 3. for “yes”: rectangle “move forward”, arrow back to before the diamond, 4. for “no”: rectangle “turn left”, 5. oval “End”
+- Explanation: The while loop becomes a diamond with an arrow back. Only for “no” does it go on to the turn and the end.
+- Link: [../?via=tutor#pap-zeichnen](../?via=tutor#pap-zeichnen)
 
 ### Exercise welcher-pap
 
 - Task: Which flowchart says exactly the same as the blocks?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ Chart A – Here “turn right” is after “end of loop”, so it runs only once.
-  - ✓ Chart B – Between the loop limits are exactly the two blocks of the loop.
-  - ✗ Chart C – Here the last “move forward” is before “end of loop” and would run twice.
-- Solution: Chart B
+  - ✗ Flowchart A – Here “turn right” is after “End of repeat”, so it runs only once.
+  - ✓ Flowchart B – Between the loop limits are exactly the two blocks of the loop.
+  - ✗ Flowchart C – Here the last “move forward” is before “End of repeat” and would run twice.
+- Solution: Flowchart B
 - Explanation: Only what is between the two loop limits is repeated.
 - Link: [../?via=tutor#welcher-pap](../?via=tutor#welcher-pap)
 

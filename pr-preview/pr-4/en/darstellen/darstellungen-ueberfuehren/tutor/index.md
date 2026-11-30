@@ -110,9 +110,9 @@ You can now bring a program from one representation into another. **Ben** writes
 - Task: Selin, Lea and Ben have shown the same program. How do you see in each form what is repeated 3 times?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Right of the bar, between the loop limits, between REPEAT and END REPEAT. – In all three forms it is the selection “wall ahead?”.
   - ✗ In all three forms it is at the very bottom. – At the very bottom is the end of the loop, not what is repeated.
   - ✗ Only the structogram shows it, the others don't. – The chart shows it with loop limits, the pseudocode with REPEAT and END REPEAT.
+  - ✓ Right of the bar, between the loop limits, between REPEAT and END REPEAT. – In all three forms it is the selection “wall ahead?”.
   - ✗ What comes after the word “End”. – After the end of the loop the program goes on, but only once.
 - Solution: Right of the bar, between the loop limits, between REPEAT and END REPEAT.
 - Explanation: Each form has its own sign for the start and the end of a loop.

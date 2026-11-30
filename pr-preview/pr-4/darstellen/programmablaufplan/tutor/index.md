@@ -89,7 +89,7 @@ Eine solange-Schleife ist eine Raute mit einem Pfeil zurück vor die Raute. Eine
 
 - Aufgabe `wo-nach-pap` (unten)
 
-- Aufgabe `pap-symbole` (unten)
+- Aufgabe `pap-zeichnen` (unten)
 
 - Aufgabe `welcher-pap` (unten)
 
@@ -99,15 +99,15 @@ Eine solange-Schleife ist eine Raute mit einem Pfeil zurück vor die Raute. Eine
 
 ### Wie es weitergeht
 
-Du kannst jetzt Programmablaufpläne lesen. **Ben** schreibt: „Zeichnen dauert. Kann ich ein Programm nicht einfach aufschreiben?“ Ja: als Pseudocode, auf der nächsten Seite.
+Du kannst jetzt Programmablaufpläne lesen und zeichnen. Ben findet Zeichnen mühsam: Auf der nächsten Seite schreibt er Programme als Pseudocode.
 
 ### Aufgabe pfeil-zurueck
 
 - Aufgabe: Lea hat die Blöcke als Programmablaufplan gezeichnet. Wozu ist der Pfeil, der links wieder nach oben führt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Damit „gehe vorwärts“ wiederholt wird, solange keine Wand voraus ist. – Der Pfeil führt zurück zur Frage. Das ist die solange-Schleife der Blöcke.
   - ✗ Kiko geht ein Feld zurück. – Ein Pfeil ist kein Befehl. Er zeigt nur, wo es weitergeht.
+  - ✓ Damit „gehe vorwärts“ wiederholt wird, solange keine Wand voraus ist. – Der Pfeil führt zurück zur Frage. Das ist die solange-Schleife der Blöcke.
   - ✗ Das ganze Programm fängt von vorne an. – Der Pfeil führt nicht zu „Start“, sondern vor die Raute.
   - ✗ Kiko dreht sich dort nach rechts. – „drehe dich nach rechts“ kommt erst bei „nein“, nach der Schleife.
 - Lösung: Damit „gehe vorwärts“ wiederholt wird, solange keine Wand voraus ist.
@@ -127,13 +127,13 @@ Du kannst jetzt Programmablaufpläne lesen. **Ben** schreibt: „Zeichnen dauert
 - Erklärung: Die Raute fragt vor jedem Schritt. Erst bei „nein“ geht es weiter nach unten.
 - Link: [../?via=tutor#wo-nach-pap](../?via=tutor#wo-nach-pap)
 
-### Aufgabe pap-symbole
+### Aufgabe pap-zeichnen
 
-- Aufgabe: Lea zeichnet diese Teile als Programmablaufplan. Welches Symbol gehört jeweils dazu?
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Hier beginnt das Programm. – Oval; Kiko dreht sich nach links. – Rechteck; Ist eine Wand voraus? – Raute; Das Folgende 4-mal tun. – Kasten mit Schrägen
-- Erklärung: Oval: Start und Ende. Rechteck: Anweisung. Raute: Frage. Kasten mit Schrägen: Schleifenbegrenzung.
-- Link: [../?via=tutor#pap-symbole](../?via=tutor#pap-symbole)
+- Aufgabe: Lea zeichnet den Programmablaufplan zu diesen Blöcken, von „Start“ bis „Ende“. In welcher Reihenfolge zeichnet sie die Symbole?
+- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
+- Lösung: 1. Oval „Start“, 2. Raute „nicht Wand voraus?“, 3. bei „ja“: Rechteck „gehe vorwärts“, Pfeil zurück vor die Raute, 4. bei „nein“: Rechteck „drehe dich nach links“, 5. Oval „Ende“
+- Erklärung: Die solange-Schleife wird eine Raute mit Pfeil zurück. Erst bei „nein“ geht es weiter zur Drehung und zum Ende.
+- Link: [../?via=tutor#pap-zeichnen](../?via=tutor#pap-zeichnen)
 
 ### Aufgabe welcher-pap
 

@@ -53,7 +53,7 @@ Checking programs with good test cases: different cases and edge cases that show
 
 ### Good test cases
 
-- **test case**: A test case is a starting situation you try a program with, together with what should come out. For Kiko: a board and “Kiko reaches the goal”.
+- **test case**: A test case is a starting situation you try a program with, together with what should come out, written down beforehand. For Kiko: a board and “Kiko reaches the goal”.
 
 - **edge case**: An edge case is a test case at the edge: the shortest corridor, no room at all, the goal right in front of Kiko.
 
@@ -67,7 +67,7 @@ How to choose test cases:
 
 **Remember: Remember**
 
-A test that works doesn't prove the program always works. A test that fails shows you exactly where to look.
+A test that works doesn't prove the program always works. A test that fails shows you that there is a mistake, and in which case.
 
 ### Try it yourself
 
@@ -76,7 +76,7 @@ A test that works doesn't prove the program always works. A test that fails show
 1. Open the [challenge “Find the mistake: which maze?”](https://lernapps.net/coding/en/app/?c=lVXNbuNGDH4VYnKVlS5608VAu1hs0RyKZIsACXKgJUoz0GjGGI6stQMDfpBsT3mMvflN_CQLjmw5CbItah_0R37kR3I-Pqrahw6jKj5kylSqUK1p_SwSR3KzDypT0URLqnhUFalCfTKuIqjIwSfSlkIBt2RLTQxXuFgH46Keq0yRO9pC1ASd4YgtFTBoU2rocENztc1URG4n5I_I8FfwTcCuA40RyLgpTAYVBXB9AOOgQ1dqcueI5AD7ut4_WxtzuDLEQAy9q4BLjT1UJkBlCFaGAlzvnyOTBXQ5_OFgSOl30GGpo7hRHJChRsulnsPt_llbcWb5ZBxN_gJfhf33soXD7p-biCEedk_5ifwXTbAc6YBGBjxVAaKQY-0HBu_sWhix7yiVhXO4JqzAREBXgfW-BYypiLXvAyz7zcaKlWSeiukdQeWJxaXyCSlq4xoYgnfNHH7X3rMENZxsR4SEvgzEDIfd03XvDrtvubRk8MFW0pO4XkpX7KnGKlMrCmy8S6NSelebRgw7XKriXl2MP5Wpi5s8z8e7i4uL893ddCd2D5mqsTSuUYUi5Ki2MhDe24X_KngrHwakEFllyhrXyjVQqdML9hZdQypTAzk3Y-84qkw5U2q5Duiq2coH7MUYu9nGkJWILF0akzZOFfePilWhBm2sYJXeJerC23kBwtMjk2MxcdjJ4wkyUxgaVsX9g2S_8NV6AjX1G8Q3EG9yPMFkSsZ5Qim76uwy0Z-sHzJFlul985cVPHukv5S0M5ElN460ZFX8-ovEJpaX94__2d-7V73cbrN_d7nLZSZOLvkEk_8_mJt3YO7egXnIVKmpbIWLkk7NKAQ6ToeQrNHaWS1aFmd1UhgZj1H1JDT2PKC2adSP3yedMgR_B8ZSUwGvRKsKpCOwnEp0SSwC3MpBM10n6oWlhrGHOXwWKdL75xgJ_jSthzTjgIuFoYYcdPvvzOReyUmJPVMheoAwoLVJFk4ag3bANUPsg2MIptExh88UjuiD720FGlcEGiuIPhmCpTrm6eRp446dTyRvUaDi6PyKzBw-JpoURqYjt8ZKdSflvxWJS6qUACp_TnoOH49q9SLjxISxIxhwLavhmMZNX2qJfZb6TOSyou6dzMYCv1fHSFMdr0RRax9Ej3FDgjbq6NsyvSzROftcyWytDA2qUAvrqWzlTC-wTIusD3aak0vjxtVq2hnaxgcTdUfuMtLXeHnsWndctJen9H7m9FM_Ocq4oHPYu37cSZs-wA2ZSLKdphEd3Q67p1PA37BsE1cZJWzE-ukLcZQNgqfhOuy-qe12-wM).
 2. Read the program. What does Kiko do at a wall?
 3. Look at each puzzle. Find the one where Kiko would have to turn the other way.
-4. Choose it with “Test with this puzzle” and press “Run”.
+4. Choose it under “Which puzzle do you test with?” and press “Run”.
 
 **Challenge 2:**
 
@@ -99,7 +99,7 @@ A test that works doesn't prove the program always works. A test that fails show
 
 ### What comes next
 
-You can now check programs with good test cases. **Jona** writes: “At the stand I want to count how many steps Kiko takes. Can a program remember a number?” Yes: with a variable, in the next chapter.
+You can now check programs with good test cases. In the next chapter Kiko remembers numbers: with variables.
 
 ### Exercise welches-feld-zeigt-fehler
 

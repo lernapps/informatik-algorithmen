@@ -97,18 +97,18 @@ Ein guter Kommentar sagt, wozu ein Teil da ist, nicht was in der Zeile steht. �
 
 ### Wie es weitergeht
 
-Du kannst jetzt fremden Quelltext lesen und ändern. **Frau Berg** schreibt: „Bevor ein Programm an den Stand kommt, testen wir es.“ Wie man gut testet, lernst du als Nächstes.
+Du kannst jetzt fremden Quelltext lesen und ändern. Als Nächstes testest du Programme, bevor sie an den Stand kommen.
 
 ### Aufgabe wozu-raute
 
 - Aufgabe: Wozu stehen die Zeilen mit # im Programm?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie erklären Menschen, wozu der Code da ist. Kiko überspringt sie. – Alles ab # bis zum Zeilenende ist für Menschen, nicht für Kiko.
-  - ✗ Kiko führt sie als Befehle aus. – „an der Wand abbiegen“ ist kein Befehl, den Kiko kennt. Die Zeile wird übersprungen.
+  - ✗ Kiko führt sie als Befehle aus. – Wegen des # überspringt Python die Zeile. Ohne # wäre „an der Wand abbiegen“ ein Fehler, denn diesen Befehl gibt es nicht.
+  - ✓ Sie erklären Menschen, wozu der Code da ist. Python überspringt sie. – Alles ab # bis zum Zeilenende ist für Menschen. Python überspringt es.
   - ✗ Sie markieren Fehler im Programm. – Das Programm läuft ohne Fehler. Die Zeilen beschreiben, was die Teile tun sollen.
   - ✗ Python braucht sie als Überschriften. – Ohne die Zeilen mit # liefe das Programm genauso.
-- Lösung: Sie erklären Menschen, wozu der Code da ist. Kiko überspringt sie.
+- Lösung: Sie erklären Menschen, wozu der Code da ist. Python überspringt sie.
 - Erklärung: Zeilen mit # sind Kommentare. Sie helfen, fremden Quelltext zu verstehen.
 - Link: [../?via=tutor#wozu-raute](../?via=tutor#wozu-raute)
 
@@ -128,9 +128,9 @@ Du kannst jetzt fremden Quelltext lesen und ändern. **Frau Berg** schreibt: „
 - Aufgabe: Welcher Kommentar passt am besten in Zeile 1?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ # bis zur Wand gehen und dann abbiegen – Der Kommentar sagt, wozu die Zeilen da sind.
   - ✗ # while not wand_voraus – Das steht schon in Zeile 2. Der Kommentar wiederholt nur den Code.
   - ✗ # Schleife – Dass es eine Schleife ist, sieht man. Wozu sie da ist, sagt der Kommentar nicht.
+  - ✓ # bis zur Wand gehen und dann abbiegen – Der Kommentar sagt, wozu die Zeilen da sind.
   - ✗ # hier ist ein Fehler – Das Programm hat keinen Fehler. Ein falscher Kommentar führt andere in die Irre.
 - Lösung: # bis zur Wand gehen und dann abbiegen
 - Erklärung: Ein guter Kommentar sagt, wozu ein Teil da ist.
@@ -138,19 +138,19 @@ Du kannst jetzt fremden Quelltext lesen und ändern. **Frau Berg** schreibt: „
 
 ### Aufgabe auskommentiert-zaehlen
 
-- Aufgabe: Wie oft geht Kiko bei diesem Programm vorwärts?
+- Aufgabe: In diesem Programm ist eine Zeile auskommentiert. Wie oft geht Kiko vorwärts?
 - Antwortformat: eine Zahl eintippen
 - Lösung: 4
 - Erklärung: Zeile 2 läuft 3-mal, Zeile 3 gar nicht, Zeile 5 einmal: 4.
 - Typische Fehler und was die App sagt:
-  - 7: Zeile 3 ist auskommentiert. Kiko überspringt sie.
+  - 7: Zeile 3 ist auskommentiert. Python überspringt sie.
   - 3: Das ist die Schleife. Zeile 5 läuft danach noch einmal.
 - Link: [../?via=tutor#auskommentiert-zaehlen](../?via=tutor#auskommentiert-zaehlen)
 
 ### Aufgabe kommentar-aendert-nichts
 
-- Aufgabe: Ben ändert in Selins Programm den Kommentar „# an der Wand abbiegen“ in „# an der Wand links abbiegen“. Er sagt: „Jetzt biegt Kiko links ab.“ Stimmt das?
+- Aufgabe: Ben ändert im Programm der 9a den Kommentar „# an der Wand abbiegen“ in „# an der Wand links abbiegen“. Er sagt: „Jetzt biegt Kiko links ab.“ Stimmt das?
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt nicht.
-- Erklärung: Kiko überspringt Kommentare. Damit er links abbiegt, muss aus „rechts()“ „links()“ werden.
+- Erklärung: Python überspringt Kommentare. Damit Kiko links abbiegt, muss aus „rechts()“ „links()“ werden.
 - Link: [../?via=tutor#kommentar-aendert-nichts](../?via=tutor#kommentar-aendert-nichts)

@@ -73,7 +73,7 @@ In the call there is exactly one value in the brackets for each parameter. Insid
 
 1. Open the [challenge “Corridors with a length”](https://lernapps.net/coding/en/app/?c=dVXNbtw2EH6VAXNpAFmOC590bIwWQVKgqFsUcODDrDSSmKWG2-HQ67WxQB4kzcmPkZvfxE9SDLW7_gGsi0RyON_w43yfbl0fZUJ1zUnlfOcat_TLeLRCwYmU5OhnVzn1Gsg1t64j17jf7u94IJi8wqfy6SpH7Br3Por4LkqCtdcREALxoKPbVk4xLQ8JPvplhBRDgJs8wYWnUMMZCfxDAywoKY0KmBN0Qh4GEuyIYUblGs4wwd-sJCuJg-A0wYA8_BSQeKC34JNCasfI0GEFuCABSjBYTj9NJMBZgDwTw3k7ilet4ROmZFFzjv082S5D_DP3ttohM_T3PwS-UKkIeSgsJEsnOzIAc1-V6Xn2TGjMPECHN2uf2pLw4v5uDND5J1CYe-hI4COKUlMO-SuFrtotTFBIm8mAQlEFN5ZGgX07qiHW-4uYCR5jDh0MpKARdCQYIoYa_hoJ1rgBn2CyZLEHHYUsq6AfRoV2f49zcMqLHdUvmQYMQthtLLtQBYus4BUwrHGTYI1hmeBLTgqRS9GrGn7HJVmMLe75tpUZi6HFEGy9jwKE7XgoZu4pr2nXVdW-yTQLg2dYkK7J2H0fM2s5cEkMkctgwlUzz_6bUWgm1CdIitx5Hiyui5SAo1GQWWvr3HWU0Fnr6mZlzRtwsRHPOrrKXZEkH7lop43c-8ECJ1y55rN7c3hc5d6c13Vd7wf2PB_U9cVhMO-5rFyPrefBNY4wqduajGIMi3ht6a-irJFEk6tc8Ly0t1A7lom1p45kjMG0mZ-KxVXuoG3DSIqic9WeXfP51iXXOLsFVznGyY5st-4qhzKkEmFznC3VFYZMrjndXm4vK7eS2M4RzzcWQFtw84Ub7iJ2m0e4qXtEe3qwHeSl5d_aOSevyaotN-uak3fvjBVKWsIq147ULgvUjadwRCJk6njJQmOVNSdWyOhZ56KLN32YXpjLQjC3Y1LoclG0STaQ76kqAk4RYq8Q7u9yr9aTdOhqHLQpfeytPQV5oL12mr1SP8y9-URim5iBiTqzzxhXoCMqSOYEmAyK2D4OGJv0Osa22h3KzJUkKc2eZRZ5WuyFBIIxMQv79K25K7MZ76izQJJvR2AT4txckLmb3dQskO_vjJudGR78x1yj95IercSEdrpTXoIQn2EW4Rc003ICKS6E3O0sxBhiun7MVjtrtytPa9c4pWu73wW25Q-TJRx-NMee57-bXx5hGKJ4HSfi4ysUj4tAfHzQwvG-9tf2vLbN2hIX9Ah6keX-R7uEmyxwTl4JHr5-_2O_4eHrtz3SL9gu99a8wsHivh3i0sPX_9x2u_0f).
 2. Make “gang(laenge)” go “laenge” squares with a loop.
-3. Count the squares of each corridor on the map and call “gang” three times, with a turn in between. Then press “Run”.
+3. Count the squares of each corridor on the board and call “gang” three times, with a turn in between. Then press “Run”.
 
 ### Practice
 
@@ -87,16 +87,16 @@ In the call there is exactly one value in the brackets for each parameter. Insid
 
 ### Looking back
 
-**Frau Berg:** The Kiko station is ready. You have described algorithms, programmed with blocks, written them down as structograms, flowcharts and pseudocode, typed them in Python, run them by hand, changed them, tested them and built them with variables, subroutines and parameters. At the open day you'll show all of it. If you want more: there are more challenges waiting in the workshop.
+**Frau Berg:** Your stand for the open day is ready. You have described algorithms, programmed with blocks, written them down as structograms, flowcharts and pseudocode, typed them in Python, run them by hand, changed them, tested them and built them with variables, subroutines and parameters. At the open day you'll show all of it. If you want more: there are more challenges waiting in the workshop.
 
 ### Exercise was-heisst-gang-drei
 
 - Task: What happens in line 5, “gang(3)”?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ In the subroutine “laenge” gets the value 3, so Kiko moves 3 squares. – The 3 goes into “laenge”, and “range(laenge)” makes Kiko move forward 3 times.
   - ✗ The subroutine is called 3 times. – It is called once. The 3 says how far Kiko goes in this one call.
   - ✗ Kiko goes into the corridor with number 3. – Corridors have no numbers. The number is the value for “laenge”.
+  - ✓ In the subroutine “laenge” gets the value 3, so Kiko moves 3 squares. – The 3 goes into “laenge”, and “range(laenge)” makes Kiko move forward 3 times.
   - ✗ Kiko always moves 3 squares, even with “gang(2)”. – With each call “laenge” gets its value anew. In line 7 it is 2.
 - Solution: In the subroutine “laenge” gets the value 3, so Kiko moves 3 squares.
 - Explanation: “laenge” is a parameter. It gets the value from the brackets with each call.
@@ -157,7 +157,7 @@ No. | a | b | Solution | F1 | F2 | F3
 
 - Task: What is what in “def gang(laenge):” and in the call “gang(3)”?
 - Answer format: match each item on the left with one on the right
-- Solution: “laenge” in the line with def – parameter; “3” in the call – value in the call; “gang” – name of the command
+- Solution: “laenge” in the line with def – parameter; “3” in the call – argument; “gang” – name of the command
 - Explanation: The parameter is in the definition, the value in the call (the argument) in the brackets of the call.
 - Link: [../?via=tutor#parameter-oder-argument](../?via=tutor#parameter-oder-argument)
 

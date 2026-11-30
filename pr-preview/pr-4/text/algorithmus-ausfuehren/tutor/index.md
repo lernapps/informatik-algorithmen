@@ -53,12 +53,12 @@ Ein Programm von Hand ausführen: Zeile für Zeile in einer Ablaufverfolgung auf
 
 ### Zeile für Zeile mitschreiben
 
-- **Ablaufverfolgung**: Bei einer Ablaufverfolgung (auch Trace-Tabelle oder Schreibtischtest) führst du ein Programm von Hand aus. Nach jeder ausgeführten Programmzeile schreibst du in eine Zeile der Tabelle, wie Kiko jetzt steht.
+- **Ablaufverfolgung**: Bei einer Ablaufverfolgung (auch Trace-Tabelle oder Schreibtischtest) führst du ein Programm von Hand aus. Nach jedem ausgeführten Befehl schreibst du in eine Zeile der Tabelle, wie Kiko jetzt steht. Schleifenköpfe wie „for …“ bekommen hier keine eigene Zeile.
 
 Bild: Python-Programm mit Zeilennummern: 1 for i in range(2):; 2 eingerückt vorwaerts(); 3 eingerückt rechts(). Bildunterschrift: Ein Programm mit Schleife. Kiko startet in (2|2) und schaut im Bild nach rechts.
 
 Die Ablaufverfolgung dazu: Zeile 2 und 3 kommen zweimal vor.:
-- Nr. | Zeile im Programm | Feld | Blick
+- Nr. | Programm­zeile | Feld | Blick
 - 0 | Start | (2|2) | rechts
 - 1 | 2 | (3|2) | rechts
 - 2 | 3 | (3|2) | unten
@@ -67,7 +67,7 @@ Die Ablaufverfolgung dazu: Zeile 2 und 3 kommen zweimal vor.:
 
 **Merke: Merke**
 
-In einer Schleife kommt dieselbe Programmzeile mehrmals in die Tabelle. Eine Drehung ändert nur den Blick, nie das Feld. Eine Bedingung wie „wand_voraus()“ prüfst du genau in dem Schritt, in dem sie dran ist.
+In einer Schleife kommt dieselbe Programmzeile mehrmals in die Tabelle. Eine Drehung ändert nur den Blick, nie das Feld. Die Bedingung einer solange-Schleife wird einmal öfter geprüft, als der Rumpf läuft.
 
 ### Selbst ausprobieren
 
@@ -105,17 +105,17 @@ In einer Schleife kommt dieselbe Programmzeile mehrmals in die Tabelle. Eine Dre
 
 ### Wie es weitergeht
 
-Du kannst jetzt ein Programm von Hand ausführen. **Selin** schreibt: „Ich hab ein Programm von letztem Jahr gefunden. Es tut fast, was wir brauchen.“ Wie man fremden Quelltext liest und ändert, lernst du als Nächstes.
+Du kannst jetzt ein Programm von Hand ausführen. Als Nächstes liest und änderst du Quelltext, den jemand anders geschrieben hat.
 
 ### Aufgabe naechste-tabellenzeile
 
 - Aufgabe: Jona hat seine Tabelle bis Schritt 2 ausgefüllt. Was gehört in Schritt 3, zur Programmzeile 3?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ (4|5), Blick nach oben – Kiko dreht sich auf der Stelle. Wer nach rechts schaut und sich links dreht, schaut nach oben.
   - ✗ (4|4), Blick nach oben – Beim Drehen bleibt Kiko auf seinem Feld. Erst Zeile 4 bringt ihn nach (4|4).
   - ✗ (4|5), Blick nach unten – Das wäre eine Drehung nach rechts. „links()“ dreht aus Kikos Sicht nach links.
   - ✗ (5|5), Blick nach rechts – Zeile 3 ist kein „vorwaerts()“, sondern eine Drehung.
+  - ✓ (4|5), Blick nach oben – Kiko dreht sich auf der Stelle. Wer nach rechts schaut und sich links dreht, schaut nach oben.
 - Lösung: (4|5), Blick nach oben
 - Erklärung: Nach jeder Programmzeile schreibt Jona auf, wo Kiko steht und wohin er schaut.
 - Link: [../?via=tutor#naechste-tabellenzeile](../?via=tutor#naechste-tabellenzeile)

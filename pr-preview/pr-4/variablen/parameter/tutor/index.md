@@ -73,7 +73,7 @@ Beim Aufruf steht für jeden Parameter genau ein Wert in den Klammern. Im Unterp
 
 1. Öffne die [Challenge „Gänge mit Länge“](https://lernapps.net/coding/app/?c=dVXNbtw2EH6VAXNpAFmOC590bIwWQVKgqFsUcODDrDSSmKWG2-HQ67WxQB4kzcmPkZvfxE9SDLW7_gGsi0RyON_w43yfbl0fZUJ1zUnlfOcat_TLeLRCwYmU5OhnVzn1Gsg1t64j17jf7u94IJi8wqfy6SpH7Br3Por4LkqCtdcREALxoKPbVk4xLQ8JPvplhBRDgJs8wYWnUMMZCfxDAywoKY0KmBN0Qh4GEuyIYUblGs4wwd-sJCuJg-A0wYA8_BSQeKC34JNCasfI0GEFuCABSjBYTj9NJMBZgDwTw3k7ilet4ROmZFFzjv082S5D_DP3ttohM_T3PwS-UKkIeSgsJEsnOzIAc1-V6Xn2TGjMPECHN2uf2pLw4v5uDND5J1CYe-hI4COKUlMO-SuFrtotTFBIm8mAQlEFN5ZGgX07qiHW-4uYCR5jDh0MpKARdCQYIoYa_hoJ1rgBn2CyZLEHHYUsq6AfRoV2f49zcMqLHdUvmQYMQthtLLtQBYus4BUwrHGTYI1hmeBLTgqRS9GrGn7HJVmMLe75tpUZi6HFEGy9jwKE7XgoZu4pr2nXVdW-yTQLg2dYkK7J2H0fM2s5cEkMkctgwlUzz_6bUWgm1CdIitx5Hiyui5SAo1GQWWvr3HWU0Fnr6mZlzRtwsRHPOrrKXZEkH7lop43c-8ECJ1y55rN7c3hc5d6c13Vd7wf2PB_U9cVhMO-5rFyPrefBNY4wqduajGIMi3ht6a-irJFEk6tc8Ly0t1A7lom1p45kjMG0mZ-KxVXuoG3DSIqic9WeXfP51iXXOLsFVznGyY5st-4qhzKkEmFznC3VFYZMrjndXm4vK7eS2M4RzzcWQFtw84Ub7iJ2m0e4qXtEe3qwHeSl5d_aOSevyaotN-uak3fvjBVKWsIq147ULgvUjadwRCJk6njJQmOVNSdWyOhZ56KLN32YXpjLQjC3Y1LoclG0STaQ76kqAk4RYq8Q7u9yr9aTdOhqHLQpfeytPQV5oL12mr1SP8y9-URim5iBiTqzzxhXoCMqSOYEmAyK2D4OGJv0Osa22h3KzJUkKc2eZRZ5WuyFBIIxMQv79K25K7MZ76izQJJvR2AT4txckLmb3dQskO_vjJudGR78x1yj95IercSEdrpTXoIQn2EW4Rc003ICKS6E3O0sxBhiun7MVjtrtytPa9c4pWu73wW25Q-TJRx-NMee57-bXx5hGKJ4HSfi4ysUj4tAfHzQwvG-9tf2vLbN2hIX9Ah6keX-R7uEmyxwTl4JHr5-_2O_4eHrtz3SL9gu99a8wsHivh3i0sPX_9x2u_0f).
 2. Lass „gang(laenge)“ mit einer Schleife „laenge“ Felder gehen.
-3. Zähl die Felder jedes Gangs auf der Karte und ruf „gang“ dreimal auf, mit einer Drehung dazwischen. Dann drück „Start“.
+3. Zähl die Felder jedes Gangs auf dem Spielfeld und ruf „gang“ dreimal auf, mit einer Drehung dazwischen. Dann drück „Start“.
 
 ### Übung
 
@@ -87,16 +87,16 @@ Beim Aufruf steht für jeden Parameter genau ein Wert in den Klammern. Im Unterp
 
 ### Rückblick
 
-**Frau Berg:** Die Kiko-Station steht. Ihr habt Algorithmen beschrieben, mit Blöcken programmiert, als Struktogramm, Programmablaufplan und Pseudocode aufgeschrieben, in Python getippt, von Hand ausgeführt, geändert, getestet und mit Variablen, Unterprogrammen und Parametern gebaut. Am Tag der offenen Tür zeigt ihr das alles. Wer mehr will: In der Werkstatt warten noch weitere Challenges.
+**Frau Berg:** Euer Stand für den Tag der offenen Tür steht. Ihr habt Algorithmen beschrieben, mit Blöcken programmiert, als Struktogramm, Programmablaufplan und Pseudocode aufgeschrieben, in Python getippt, von Hand ausgeführt, geändert, getestet und mit Variablen, Unterprogrammen und Parametern gebaut. Am Tag der offenen Tür zeigt ihr das alles. Wer mehr will: In der Werkstatt warten noch weitere Challenges.
 
 ### Aufgabe was-heisst-gang-drei
 
 - Aufgabe: Was passiert in Zeile 5, „gang(3)“?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Im Unterprogramm bekommt „laenge“ den Wert 3, also geht Kiko 3 Felder. – Die 3 kommt in „laenge“, und „range(laenge)“ lässt Kiko 3-mal vorwärts gehen.
   - ✗ Das Unterprogramm wird 3-mal aufgerufen. – Es wird einmal aufgerufen. Die 3 sagt, wie weit Kiko in diesem einen Aufruf geht.
   - ✗ Kiko geht in den Gang mit der Nummer 3. – Gänge haben keine Nummern. Die Zahl ist der Wert für „laenge“.
+  - ✓ Im Unterprogramm bekommt „laenge“ den Wert 3, also geht Kiko 3 Felder. – Die 3 kommt in „laenge“, und „range(laenge)“ lässt Kiko 3-mal vorwärts gehen.
   - ✗ Kiko geht immer 3 Felder, auch bei „gang(2)“. – Bei jedem Aufruf bekommt „laenge“ den Wert neu. In Zeile 7 ist es 2.
 - Lösung: Im Unterprogramm bekommt „laenge“ den Wert 3, also geht Kiko 3 Felder.
 - Erklärung: „laenge“ ist ein Parameter. Er bekommt bei jedem Aufruf den Wert aus den Klammern.

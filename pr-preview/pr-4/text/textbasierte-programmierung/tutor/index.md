@@ -45,7 +45,7 @@ Kikos Programme als Python-Text: Befehle mit Klammern, Schleifen mit Doppelpunkt
 
 **Ben:** Kann ich Kikos Programme auch tippen, statt Blöcke zu ziehen?
 
-**Frau Berg:** Ja, in der Werkstatt-Ansicht „Text“, in echtem Python.
+**Frau Berg:** Ja, in der Werkstatt unter „Dein Programm (Python)“, in echtem Python.
 
 **Lea:** Sieht aus wie Pseudocode, nur ohne ENDE.
 
@@ -58,23 +58,24 @@ Kikos Programme als Python-Text: Befehle mit Klammern, Schleifen mit Doppelpunkt
 Kikos Blöcke als Python-Text:
 - Block | Python
 - gehe vorwärts | vorwaerts()
-- drehe dich nach links | links()
+- drehe dich nach links / rechts | links() / rechts()
 - wiederhole 3 mal | for i in range(3):
 - solange nicht Wand voraus | while not wand_voraus():
 - wenn Wand voraus … sonst | if wand_voraus(): … else:
+- am Ziel? | am_ziel()
 
 **Merke: Merke**
 
 - Jeder Befehl braucht Klammern: „vorwaerts()“.
 - Nach „for“, „while“, „if“ und „else“ steht ein Doppelpunkt.
-- Der Schleifenrumpf steht 4 Leerzeichen eingerückt, jede Zeile gleich weit.
-- Keine Umlaute in Namen: „vorwaerts“, nicht „vorwärts“.
+- Der Schleifenrumpf steht eingerückt, jede Zeile gleich weit (üblich: 4 Leerzeichen).
+- Befehle ohne Umlaut: „vorwaerts()“, nicht „vorwärts()“.
 
 ### Selbst ausprobieren
 
 **In der Werkstatt, Challenge 1:**
 
-1. Öffne die [Challenge „Die Treppe als Text“](https://lernapps.net/coding/app/?c=jVXBbhs3EP2VB-aSACsZQePLXoSkLhAgAWrABgw4yGF2d7ScLpdUyVnLdiAgH5L2lG_oKTf_Sb6kIFeSHbQFqoNEkJzHNzPvjT6ZdYgjqalfVkY6U5tBhrBQvtXFS1MZFXVs6k-mY1ObM2FcRt5sGOQSLvlWTWXYm9pcWkZSkphACTne7CqjlIan0Wkkh9TayNIkRTeho4TzGPpI43gErSAe53dqg1_inQwBSVl6BYs_MhhF0UUW9I6ltexxodOaPax4mtZLXLSWJnQS57ByCvI1rjLDSQtyhUYSOGIr3HGEp9Yicms1ZaI06SoDZcKFa341w0VclQAb3OT7GusQIZl2JN_z859e1Jh8h47i5JVjhVd4zxzv91RZfM_x4Vs7aIVOGG94zdbxHrtwXeLtw1-tTco-4RTXLI798rHgkqAyMu7ChG0UZahlbOZiHrrwz1K2TsYmgeZ2tZQYW1ELtZEZ_PuUW6S8SUu8D2EAKYLnslVja0nRBU4zVhcweRUHUayp5YQovVVQT-JXuCqsROcHCC6Ezb-WinyHhl3YQgrjjr1yh-YOr5A2GbgqybVhHMl3CWF9JLXEa8UYkuIUTjynZVbeNkTXZenp3SaLz1FzF8WrNZW54Zgk-KL5Nvi19PniSBtTfzDPysdUZXG9XyyX82K5nI8ulo93nj0zHyuzplZ8b2rDlNTssvZDcE24zZg3IW6JoyZTGSd-yL-zxkxltgcdccZJSlFN7Sfn8t1RNGVyjQvtkEx9moE55c0PHyvTWi7bH8y9sFtwjFlf2ZQ28F46i8YFboeCbsWX0L0jf3n0Re7rjXA8CLHOSsxuzdwfvkZNFTryfvbSWWQ7-b46uObJpf3O02tHzf66bxksJazDFI8NLarYUuwQfMul2R4EnaKvjkdFVRXIB7Ucy2Hu9T6Z8_jwbV3jQtlqngHK8aiwTAdnYbNht5n8oCu8JcVvhemcMFJh_M7ROHL0eP5iVaAyDef4h9rsJw62PA-Dg5NXhzx_zm2pkQ1qOTIIbXDBg9ZPSa1wlo3EeeLs6wBLN9kwCU2kdmBNhcjrjOHcjyV7tEl2RqKRV2b3sTI3wltTG52Hc0NtmcBTdMdBfCJ-nvoyLMj1IYrakf1JDilfDSXhqLzYD5NROE6-Pznk918A_wtjV2Uz8iOd66mUD_dTxAXnifH985-XTyCOfxAzxPfPXw5E3lA7QMM8-KjPkV9y5KKhxB2OT-egP8xut_sb). Sie öffnet sich gleich in der Ansicht „Text“.
+1. Öffne die [Challenge „Die Treppe als Text“](https://lernapps.net/coding/app/?c=jVXBbhs3EP2VB-aSACsZQePLXoSkLhAgAWrABgw4yGF2d7ScLpdUyVnLdiAgH5L2lG_oKTf_Sb6kIFeSHbQFqoNEkJzHNzPvjT6ZdYgjqalfVkY6U5tBhrBQvtXFS1MZFXVs6k-mY1ObM2FcRt5sGOQSLvlWTWXYm9pcWkZSkphACTne7CqjlIan0Wkkh9TayNIkRTeho4TzGPpI43gErSAe53dqg1_inQwBSVl6BYs_MhhF0UUW9I6ltexxodOaPax4mtZLXLSWJnQS57ByCvI1rjLDSQtyhUYSOGIr3HGEp9Yicms1ZaI06SoDZcKFa341w0VclQAb3OT7GusQIZl2JN_z859e1Jh8h47i5JVjhVd4zxzv91RZfM_x4Vs7aIVOGG94zdbxHrtwXeLtw1-tTco-4RTXLI798rHgkqAyMu7ChG0UZahlbOZiHrrwz1K2TsYmgeZ2tZQYW1ELtZEZ_PuUW6S8SUu8D2EAKYLnslVja0nRBU4zVhcweRUHUayp5YQovVVQT-JXuCqsROcHCC6Ezb-WinyHhl3YQgrjjr1yh-YOr5A2GbgqybVhHMl3CWF9JLXEa8UYkuIUTjynZVbeNkTXZenp3SaLz1FzF8WrNZW54Zgk-KL5Nvi19PniSBtTfzDPysdUZXG9XyyX82K5nI8ulo93nj0zHyuzplZ8b2rDlNTssvZDcE24zZg3IW6JoyZTGSd-yL-zxkxltgcdccZJSlFN7Sfn8t1RNGVyjQvtkEx9moE55c0PHyvTWi7bH8y9sFtwjFlf2ZQ28F46i8YFboeCbsWX0L0jf3n0Re7rjXA8CLHOSsxuzdwfvkZNFTryfvbSWWQ7-b46uObJpf3O02tHzf66bxksJazDFI8NLarYUuwQfMul2R4EnaKvjkdFVRXIB7Ucy2Hu9T6Z8_jwbV3jQtlqngHK8aiwTAdnYbNht5n8oCu8JcVvhemcMFJh_M7ROHL0eP5iVaAyDef4h9rsJw62PA-Dg5NXhzx_zm2pkQ1qOTIIbXDBg9ZPSa1wlo3EeeLs6wBLN9kwCU2kdmBNhcjrjOHcjyV7tEl2RqKRV2b3sTI3wltTG52Hc0NtmcBTdMdBfCJ-nvoyLMj1IYrakf1JDilfDSXhqLzYD5NROE6-Pznk918A_wtjV2Uz8iOd66mUD_dTxAXnifH985-XTyCOfxAzxPfPXw5E3lA7QMM8-KjPkV9y5KKhxB2OT-egP8xut_sb). Du schreibst unter „Dein Programm (Python)“.
 2. Schau dir eine Stufe an und schreib ihre vier Befehle untereinander.
 3. Schreib darüber „for i in range(3):“ und rück die vier Befehle mit 4 Leerzeichen ein.
 4. Drück „Start“. Kommt Kiko ins Ziel, ist die Challenge geschafft.
@@ -104,15 +105,15 @@ Kikos Blöcke als Python-Text:
 
 ### Wie es weitergeht
 
-Du kannst jetzt Kikos Programme als Python-Text lesen und schreiben. **Jona** schreibt: „Am Stand fragen Leute bestimmt: Wo landet Kiko? Ich will das sagen können, bevor ich auf Start drücke.“ Das lernst du als Nächstes.
+Du kannst jetzt Kikos Programme als Python-Text lesen und schreiben. Als Nächstes sagst du voraus, wo Kiko landet, bevor du auf „Start“ drückst.
 
 ### Aufgabe woran-erkennt-python
 
 - Aufgabe: Ohne ENDE-Zeile – woran erkennt Python, welche Zeilen wiederholt werden?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ An der Einrückung. Die Zeilen darunter stehen 4 Leerzeichen weiter rechts. – Was eingerückt unter „for …:“ steht, ist der Schleifenrumpf.
   - ✗ An den Klammern (). – Klammern hat jeder Befehl, auch einer außerhalb der Schleife.
+  - ✓ An der Einrückung. Die Zeilen darunter stehen 4 Leerzeichen weiter rechts. – Was eingerückt unter „for …:“ steht, ist der Schleifenrumpf.
   - ✗ Python wiederholt immer alle Zeilen bis zum Schluss. – Eine Zeile ganz links unter der Schleife liefe nur einmal.
   - ✗ Am Wort „range“. – „range(3)“ sagt, wie oft. Welche Zeilen dazugehören, zeigt die Einrückung.
 - Lösung: An der Einrückung. Die Zeilen darunter stehen 4 Leerzeichen weiter rechts.
@@ -121,10 +122,10 @@ Du kannst jetzt Kikos Programme als Python-Text lesen und schreiben. **Jona** sc
 
 ### Aufgabe fehler-zeile
 
-- Aufgabe: Python meldet bei Bens Programm einen Fehler. In welcher Zeile steckt er?
+- Aufgabe: Die Werkstatt meldet bei Bens Programm einen Fehler. In welcher Zeile steckt er?
 - Antwortformat: eine Zahl eintippen
 - Lösung: 3
-- Erklärung: In Zeile 3 fehlen die Klammern. Richtig ist „links()“.
+- Erklärung: In Zeile 3 fehlen die Klammern. Richtig ist „links()“. In echtem Python passiert in Zeile 3 einfach nichts: Kiko dreht sich nicht.
 - Typische Fehler und was die App sagt:
   - 1: Zeile 1 stimmt, der Doppelpunkt steht da.
   - 4: Zeile 4 steht mit Absicht ganz links, sie läuft nach der Schleife. Das ist kein Fehler.
@@ -148,7 +149,7 @@ Du kannst jetzt Kikos Programme als Python-Text lesen und schreiben. **Jona** sc
 - Aufgabe: Welche Python-Zeile gehört zu welchem Block?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: gehe vorwärts – vorwaerts(); wiederhole 4 mal – for i in range(4):; solange nicht Wand voraus – while not wand_voraus():; wenn Wand voraus – if wand_voraus():
-- Erklärung: Befehle und Sensoren haben Klammern, Schleifen und Verzweigungen enden mit einem Doppelpunkt. Umlaute gibt es in Namen nicht.
+- Erklärung: Befehle und Sensoren haben Klammern, Schleifen und Verzweigungen enden mit einem Doppelpunkt. „vorwärts()“ mit Umlaut kennt Python nicht.
 - Link: [../?via=tutor#block-zu-python](../?via=tutor#block-zu-python)
 
 ### Aufgabe klammern-beim-sensor

@@ -43,7 +43,7 @@ Ein Programm als Kästen von oben nach unten: Struktogramme lesen und zeichnen, 
 
 ### Ein Plakat für den Tag der offenen Tür
 
-Im Chat der 9b. Frau Berg ist Klassenlehrerin und unterrichtet Informatik.
+Im Chat der 9b, der 7b von früher, jetzt alle 14. Frau Berg ist ihre Klassen- und Informatiklehrerin.
 
 **Frau Berg:** Am Tag der offenen Tür zeigt ihr Kiko. Plakate sollen zeigen, was seine Programme tun, ohne Blöcke.
 
@@ -59,7 +59,7 @@ Du brauchst die Blöcke aus Programmieren mit Blöcken.
 
 - **Struktogramm**: Ein Struktogramm zeigt einen Algorithmus als einen großen Kasten aus kleineren Kästen, den Strukturblöcken. Du liest es von oben nach unten. Nach seinen zwei Erfindern heißt es auch Nassi-Shneiderman-Diagramm.
 
-Bild: Ein Struktogramm mit drei Arten von Strukturblöcken. Oben die Anweisung „gehe vorwärts“. Darunter eine Wiederholung „wiederhole 3 mal“ mit blauem Balken links. Rechts vom Balken steht eine Verzweigung: ein Kasten mit zwei Dreiecken und der Frage „Wand voraus?“, links „ja“ mit „drehe dich nach links“, rechts „nein“ mit „gehe vorwärts“. Bildunterschrift: Die drei Strukturblöcke: Anweisung, Wiederholung, Verzweigung
+Bild: Ein Struktogramm mit drei Arten von Strukturblöcken. Oben die Anweisung „gehe vorwärts“. Darunter eine Wiederholung „wiederhole 3 mal“ mit blauem Balken links. Rechts vom Balken steht eine Verzweigung: ein Kasten mit zwei Dreiecken und der Frage „Wand voraus?“, links „ja“ mit „drehe dich nach links“, rechts „nein“ mit „gehe vorwärts“. Bildunterschrift: Selins zweites Plakat: die drei Strukturblöcke Anweisung, Wiederholung, Verzweigung
 
 - **Anweisung:** ein einfacher Kasten.
 - **Wiederholung:** Kasten mit Balken links. Oben steht, wie oft oder solange was gilt.
@@ -91,7 +91,7 @@ Ein Struktogramm hat keine Pfeile. Die Bedingung einer Wiederholung steht hier i
 
 - Aufgabe `wo-nach-struktogramm` (unten)
 
-- Aufgabe `strukturbloecke` (unten)
+- Aufgabe `struktogramm-zeichnen` (unten)
 
 - Aufgabe `welches-struktogramm` (unten)
 
@@ -101,16 +101,16 @@ Ein Struktogramm hat keine Pfeile. Die Bedingung einer Wiederholung steht hier i
 
 ### Wie es weitergeht
 
-Du kannst jetzt Struktogramme lesen und Kiko danach programmieren. **Lea** schreibt: „Ich mag Pfeile lieber. Gibt es auch eine Zeichnung, bei der man einem Weg folgt?“ Ja: den Programmablaufplan, auf der nächsten Seite.
+**Lea** schreibt: „Ich mag Pfeile lieber. Gibt es auch eine Zeichnung, bei der man einem Weg folgt?“ Ja: den Programmablaufplan, auf der nächsten Seite.
 
 ### Aufgabe balken-links
 
 - Aufgabe: Selin hat die Blöcke als Struktogramm gezeichnet. Was bedeutet der blaue Balken links im oberen Kasten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Was rechts vom Balken eingerückt steht, wird wiederholt. – „gehe vorwärts“ steckt in der Schleife, im Struktogramm rechts vom Balken.
   - ✗ Kiko dreht sich hier nach links. – Der Balken ist kein Befehl.
   - ✗ Alle Kästen darunter werden wiederholt. – „drehe dich nach rechts“ steht nicht rechts vom Balken, kommt also einmal nach der Schleife.
+  - ✓ Was rechts vom Balken eingerückt steht, wird wiederholt. – „gehe vorwärts“ steckt in der Schleife, im Struktogramm rechts vom Balken.
   - ✗ Hier endet das Programm. – Darunter geht es weiter.
 - Lösung: Was rechts vom Balken eingerückt steht, wird wiederholt.
 - Erklärung: Ein Kasten mit Balken links ist eine Wiederholung; der Balken umfasst den Schleifenrumpf.
@@ -121,21 +121,21 @@ Du kannst jetzt Struktogramme lesen und Kiko danach programmieren. **Lea** schre
 - Aufgabe: Kiko schaut im Bild nach rechts und führt das Struktogramm aus. Auf welchem Feld endet er?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Feld A – So wäre es nach einem Durchlauf. Die Wiederholung läuft aber 2-mal.
+  - ✗ Feld A – Das wäre ein Durchlauf und der Kasten darunter. Die Wiederholung läuft aber 2-mal.
   - ✗ Feld B – Du hast den letzten Kasten in die Wiederholung gezählt. Er steht unter ihr, nicht rechts vom Balken.
   - ✓ Feld C – Richtig: 2 Felder nach rechts, links drehen, 2 Felder nach oben, links drehen, dann 1 Feld nach links.
-  - ✗ Feld D – So wäre es nach 3 Durchläufen. Oben steht aber „wiederhole 2 mal“.
+  - ✗ Feld D – Das wären 3 Durchläufe und der Kasten darunter. Oben steht aber „wiederhole 2 mal“.
 - Lösung: Feld C
 - Erklärung: Erst läuft der ganze Rumpf zweimal, dann einmal der Kasten darunter.
 - Link: [../?via=tutor#wo-nach-struktogramm](../?via=tutor#wo-nach-struktogramm)
 
-### Aufgabe strukturbloecke
+### Aufgabe struktogramm-zeichnen
 
-- Aufgabe: Jona will diese Teile eines Programms als Struktogramm zeichnen. Welche Form gehört jeweils dazu?
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Kiko dreht sich einmal nach rechts. – einfacher Kasten; Kiko geht 5-mal vorwärts. – Kasten mit Balken links; Nur wenn eine Wand vor Kiko ist, dreht er sich. – Kasten mit Dreiecken
-- Erklärung: Einmal etwas tun: Anweisung. Etwas mehrmals tun: Wiederholung. Etwas nur in einem Fall tun: Verzweigung.
-- Link: [../?via=tutor#strukturbloecke](../?via=tutor#strukturbloecke)
+- Aufgabe: Selin zeichnet das Struktogramm zu diesen Blöcken. In welcher Reihenfolge zeichnet sie die Kästen, von oben nach unten?
+- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
+- Lösung: 1. Kasten „drehe dich nach links“, 2. Kasten mit Balken, oben „wiederhole 2 mal“, 3. rechts vom Balken: „gehe vorwärts“, 4. rechts vom Balken: „drehe dich nach rechts“, 5. unter dem Kasten mit Balken: „gehe vorwärts“
+- Erklärung: Was in der Schleife steckt, steht rechts vom Balken.
+- Link: [../?via=tutor#struktogramm-zeichnen](../?via=tutor#struktogramm-zeichnen)
 
 ### Aufgabe welches-struktogramm
 

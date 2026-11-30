@@ -53,7 +53,7 @@ Teaching Kiko a new command: defining and calling subroutines.
 
 ### Defining and calling
 
-- **subroutine**: A subroutine is a new command you teach Kiko: a name and below it the lines it should carry out. In Python you write “def”, in pseudocode “COMMAND … END COMMAND”.
+- **subroutine**: A subroutine (also called a procedure or function) is a new command you teach Kiko: a name and below it the lines it should carry out. In Python you write “def”, in pseudocode “COMMAND … END COMMAND”.
 
 Picture: Two structograms. At the top “COMMAND stufe()” with move forward, turn left, move forward, turn right. Below it the main program: twice a box “stufe()” with double side lines. Caption: In a structogram a call has double side lines. At the top the subroutine, below it the main program.
 
@@ -70,7 +70,7 @@ The definition comes before the first call. The brackets belong to the call: “
 
 1. Open the [challenge “Three squares”](https://lernapps.net/coding/en/app/?c=7VbNbuM2EH6VAU8JIDtOEyywurVYtIf20MLbyy5yGIkjkTBFaknKih0YyDv0uu2T7G3fJE9SDGXLcuJssfeeZJjz8_Gb0ffpQVTONxhFfp0JLUUuVnrlZp2N5Fvvao9NM7sWmYg6GhL5g5AkcvHOk4Y_OpQeI4lMkBW5eK88EYRPHXoKYpeJiGF1TMEAv-8rwpZ0qSxFIG0PdaCzEmpSESRam06W8euXcgU96Uh-Dr_qlYPgjAE57Q-WCrKkLVpJ_lDbzmFZKk-6AIlhbCKx-vrFA5oAf04vmYOkCj4NUReXOTQ6giQLH0gbsiBprBFAok8MzeEdQ_XdJBOCA-yqjLsGkJoGsLXHjuwRM9kYIimy8yN9BHs0ID32AXBPJqCVEBVZaNyaAjgLCIWOB0aU64xMORCnM4CgJUGxSc85_Ow8RIUxg97rSFxxbJCadcW-_wsyeh1VijfaMoBqmlyQcT0wnPeMsURjTungpilhQFd72owQsW0J_ZzXpXfeSN6XuGl5Y2LneecysSYftLNpR0tnK11z1FaT4WeD2or844MIIheeWsKY9rWhwMdcyXYNl0HTkchvdpkonNx8T87t85yykSITFhsOrUkxTPR1SAEv0xe7u112JlN6UjQz2q7CLCW8XuMt1zhfJURdxZlypTpWOB_5n0jfLL7ZY1j7aZeESYSIPjJz9yL_YZGJjciv-dlru-IpvV3sdiwIzpnC3Yv84wHJCwKGPzyVKu7_ObndMxi9JkleubQmJ6Il7iaovndF_h_36-POhNGNjom4EKkNPPEFD5dCTEGZKBWVK_4tCm3krDYsyc8nlO81Il_wrJS2cQCZ3OIXtFtwBVlglYzP9ejp8a9RhDO4hd-IfNJ9SsZRk2fjiNlRf8_J-AWfVs7P0mHyH608wbY_JlhXqr0BTStfjrL94yBta_IbiK6F2lE4B_egkhloK8lGkqzMtxBaLClkE308p7EX_LtyPh0mP9AxQOzdPnqsWXU-KvKXrKh7LpPPgaTm1PEyGN4eqJnrtJQ5X5HYNw3pigb6bmYNTgUdu8p31WDXEi2WKnkl72NNW1eTpQaWvD_wZrGnjm19ZOynxES63Og4GeCER0NVBKxR2xwQjHPt4CFsLWEC5QbSO3zGH7nzwbNastC1c7G7y8RaU8_WQvesAAWW6QOl82b8TrnSdvgk0qsZmtp5HVVD9mqNXmNhyF6dbDFdHa71WuI3c_l1woKO7T90acFg23lYMnfw9PjPydzo6fHzSCWWK4huuCbWHPx52RXedZHX4unxb7Hb7f4F). Kiko draws lines.
 2. Write “def quadrat():” and indent the lines that draw the square below it.
-3. Call “quadrat()” three times in a loop, each time followed by the lines that move Kiko on.
+3. Call “quadrat()” three times in a loop, each time followed by the lines that move Kiko on: “pen_up()” lifts the pen, “pen_down()” puts it down.
 4. Press “Run” and compare with the three grey squares.
 
 **Without a computer:** think of a new command for your way to school, for example “traffic_light()”, and write down which steps belong to it.
@@ -87,17 +87,17 @@ The definition comes before the first call. The brackets belong to the call: “
 
 ### What comes next
 
-You can now define and call subroutines. **Jona** writes: “My corridors have different lengths. Can I tell Kiko how far when I call it?” Yes: with a parameter, on the next page.
+You can now define and call subroutines. Next you give a subroutine a value when you call it, for example how far Kiko should go.
 
 ### Exercise was-macht-aufruf
 
 - Task: What happens in line 7, “stufe()”?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Kiko carries out lines 2 to 5, so one whole step. – The call “stufe()” jumps into the new command and then back to line 8.
   - ✗ Kiko learns the command “stufe” here. – Kiko already learned the command in lines 1 to 5. Line 7 uses it.
   - ✗ Nothing, because “stufe” is not one of Kiko's commands. – Since line 1 it is one. “def” teaches Kiko the command.
   - ✗ Kiko only does line 2. – All indented lines under “def stufe():” belong to the command.
+  - ✓ Kiko carries out lines 2 to 5, so one whole step. – The call “stufe()” jumps into the new command and then back to line 8.
 - Solution: Kiko carries out lines 2 to 5, so one whole step.
 - Explanation: Each call of “stufe()” carries out all lines of the new command. Two calls: two steps.
 - Link: [../?via=tutor#was-macht-aufruf](../?via=tutor#was-macht-aufruf)
@@ -153,8 +153,8 @@ No. | b | a | Solution | F1 | F2 | F3
 - Task: Selin wants to write the program more briefly. Which lines are worth making a subroutine?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ lines 1 to 4 – Lines 5 to 8 are exactly the same four commands. With a subroutine two calls are enough.
   - ✗ lines 1 and 2 – What follows is not “forward(), left()” again but “forward(), right()”. The pattern is longer.
+  - ✓ lines 1 to 4 – Lines 5 to 8 are exactly the same four commands. With a subroutine two calls are enough.
   - ✗ only line 8 – A single command is not worth a new command.
   - ✗ all 8 lines – Then you'd have a subroutine that is called only once. It doesn't get shorter.
 - Solution: lines 1 to 4

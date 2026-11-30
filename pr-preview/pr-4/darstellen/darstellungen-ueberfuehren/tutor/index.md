@@ -64,10 +64,10 @@ Jeder Baustein im Struktogramm und im Programmablaufplan:
 
 Jeder Baustein im Pseudocode:
 - Baustein | Pseudocode
-- An­weisung | eine Zeile
+- Anweisung | eine Zeile
 - Zähl­schleife | WIEDERHOLE 3 MAL … ENDE WIEDERHOLE
 - bedingte Wiederholung | SOLANGE … TUE … ENDE SOLANGE
-- Ver­zweigung | WENN … DANN … SONST … ENDE WENN
+- Verzweigung | WENN … DANN … SONST … ENDE WENN
 
 **Merke: Merke**
 
@@ -110,9 +110,9 @@ Du kannst jetzt ein Programm von einer Darstellungsform in eine andere bringen. 
 - Aufgabe: Selin, Lea und Ben haben dasselbe Programm dargestellt. Woran siehst du in jeder Form, was 3-mal wiederholt wird?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Rechts vom Balken, zwischen den Schleifenbegrenzungen, zwischen WIEDERHOLE und ENDE WIEDERHOLE. – In allen drei Formen ist es die Verzweigung „Wand voraus?“.
   - ✗ In allen drei Formen steht es ganz unten. – Ganz unten steht das Ende der Wiederholung, nicht das, was wiederholt wird.
   - ✗ Nur das Struktogramm zeigt das, die anderen nicht. – Der Plan zeigt es mit Schleifenbegrenzungen, der Pseudocode mit WIEDERHOLE und ENDE WIEDERHOLE.
+  - ✓ Rechts vom Balken, zwischen den Schleifenbegrenzungen, zwischen WIEDERHOLE und ENDE WIEDERHOLE. – In allen drei Formen ist es die Verzweigung „Wand voraus?“.
   - ✗ Was nach dem Wort „Ende“ steht. – Nach dem Ende der Wiederholung geht es weiter, aber nur einmal.
 - Lösung: Rechts vom Balken, zwischen den Schleifenbegrenzungen, zwischen WIEDERHOLE und ENDE WIEDERHOLE.
 - Erklärung: Jede Form hat ihr eigenes Zeichen für den Anfang und das Ende einer Wiederholung.

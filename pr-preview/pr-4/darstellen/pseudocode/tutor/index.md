@@ -43,7 +43,7 @@ Ein Programm als Zeilen mit festen Wörtern: Pseudocode lesen, mit WIEDERHOLE, S
 
 ### Tippen statt zeichnen
 
-**Ben:** Zeichnen dauert ewig. Ich tippe Selins Struktogramm einfach ab.
+**Ben:** Zeichnen dauert ewig. Ich tippe Selins zweites Plakat einfach ab.
 
 **Jona:** Wie willst du Kästen tippen?
 
@@ -93,17 +93,17 @@ Für Pseudocode gibt es keine Norm. Wichtig ist, dass du dieselben Wörter durch
 
 ### Wie es weitergeht
 
-Du kannst jetzt Pseudocode lesen. **Frau Berg** schreibt: „Für die Plakate brauchen wir jedes Programm in allen Formen.“ Wie man von einer Form in die andere kommt, lernst du auf der nächsten Seite.
+Du kannst jetzt Pseudocode lesen. Für die Plakate braucht die 9b jedes Programm in allen drei Formen: Auf der nächsten Seite bringst du ein Programm von einer Form in die andere.
 
 ### Aufgabe ende-wiederhole
 
 - Aufgabe: Ben hat das Struktogramm als Pseudocode getippt. Wozu steht unten „ENDE WIEDERHOLE“?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Es zeigt, wo die Wiederholung aufhört. – Es ist das untere Ende des blauen Balkens im Struktogramm.
   - ✗ Kiko bleibt hier stehen. – Die Zeile ist kein Befehl für Kiko. Sie zeigt nur ein Ende.
   - ✗ Ab hier wird alles noch einmal gemacht. – Wie oft wiederholt wird, steht oben bei „WIEDERHOLE 3 MAL“.
   - ✗ Hier endet die Frage „Wand voraus“. – Die Verzweigung endet schon eine Zeile davor, bei „ENDE WENN“.
+  - ✓ Es zeigt, wo die Wiederholung aufhört. – Es ist das untere Ende des blauen Balkens im Struktogramm.
 - Lösung: Es zeigt, wo die Wiederholung aufhört.
 - Erklärung: Jede Wiederholung und jede Verzweigung hat eine Zeile mit ENDE. Was dazwischen steht und eingerückt ist, gehört dazu.
 - Link: [../?via=tutor#ende-wiederhole](../?via=tutor#ende-wiederhole)

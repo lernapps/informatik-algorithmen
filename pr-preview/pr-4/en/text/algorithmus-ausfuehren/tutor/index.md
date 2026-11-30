@@ -53,12 +53,12 @@ Running a program by hand: writing down line by line in a trace table where Kiko
 
 ### Writing down line by line
 
-- **trace table**: In a trace table you run a program by hand. After each program line that runs, you write in one row of the table how Kiko is now.
+- **trace table**: In a trace table (also called a dry run) you run a program by hand. After each command that runs, you write in one row of the table how Kiko is now. Loop heads like “for …” get no row of their own here.
 
 Picture: Python program with line numbers: 1 for i in range(2):; 2 indented forward(); 3 indented right(). Caption: A program with a loop. Kiko starts at (2|2) and faces right on the board.
 
 Its trace table: lines 2 and 3 appear twice.:
-- No. | Line | Square | Facing
+- No. | Program line | Square | Facing
 - 0 | start | (2|2) | right
 - 1 | 2 | (3|2) | right
 - 2 | 3 | (3|2) | down
@@ -67,7 +67,7 @@ Its trace table: lines 2 and 3 appear twice.:
 
 **Remember: Remember**
 
-In a loop the same program line appears in the table several times. A turn only changes the facing, never the square. A condition like “wall_ahead()” is checked exactly in the step where it comes up.
+In a loop the same program line appears in the table several times. A turn only changes the facing, never the square. The condition of a while loop is checked once more than the body runs.
 
 ### Try it yourself
 
@@ -105,19 +105,19 @@ In a loop the same program line appears in the table several times. A turn only 
 
 ### What comes next
 
-You can now run a program by hand. **Selin** writes: “I found a program from last year. It does almost what we need.” How to read and change other people's source code comes next.
+You can now run a program by hand. Next you read and change source code that someone else wrote.
 
 ### Exercise naechste-tabellenzeile
 
 - Task: Jona has filled in his table up to step 2. What belongs in step 3, for program line 3?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ (4|5), facing up – Kiko turns on the spot. Facing right and turning left, it faces up.
   - ✗ (4|4), facing up – When turning, Kiko stays on its square. Only line 4 takes it to (4|4).
   - ✗ (4|5), facing down – That would be a right turn. “left()” turns left from Kiko's point of view.
   - ✗ (5|5), facing right – Line 3 is not “forward()” but a turn.
+  - ✓ (4|5), facing up – Kiko turns on the spot. Facing right and turning left, it faces up.
 - Solution: (4|5), facing up
-- Explanation: After each program line Jona writes down where Kiko is and which way it faces.
+- Explanation: After each command Jona writes down where Kiko is and which way it faces.
 - Link: [../?via=tutor#naechste-tabellenzeile](../?via=tutor#naechste-tabellenzeile)
 
 ### Exercise fehler-in-der-tabelle

@@ -97,18 +97,18 @@ A good comment says what a part is for, not what the line says. “# turn at the
 
 ### What comes next
 
-You can now read and change other people's source code. **Frau Berg** writes: “Before a program goes to the stand, we test it.” How to test well comes next.
+You can now read and change other people's source code. Next you test programs before they go to the stand.
 
 ### Exercise wozu-raute
 
 - Task: What are the lines with # in the program for?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ They explain to people what the code is for. Kiko skips them. – Everything from # to the end of the line is for people, not for Kiko.
-  - ✗ Kiko carries them out as commands. – “turn at the wall” is not a command Kiko knows. The line is skipped.
+  - ✗ Kiko carries them out as commands. – Because of the # Python skips the line. Without the # “turn at the wall” would be an error, because there is no such command.
+  - ✓ They explain to people what the code is for. Python skips them. – Everything from # to the end of the line is for people. Python skips it.
   - ✗ They mark mistakes in the program. – The program runs without errors. The lines describe what the parts are meant to do.
   - ✗ Python needs them as headings. – Without the lines with # the program would run just the same.
-- Solution: They explain to people what the code is for. Kiko skips them.
+- Solution: They explain to people what the code is for. Python skips them.
 - Explanation: Lines with # are comments. They help you understand other people's source code.
 - Link: [../?via=tutor#wozu-raute](../?via=tutor#wozu-raute)
 
@@ -128,9 +128,9 @@ You can now read and change other people's source code. **Frau Berg** writes: �
 - Task: Which comment fits line 1 best?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ # go up to the wall and then turn – The comment says what the lines are for.
   - ✗ # while not wall_ahead – That is already in line 2. The comment only repeats the code.
   - ✗ # loop – You can see it is a loop. The comment doesn't say what it is for.
+  - ✓ # go up to the wall and then turn – The comment says what the lines are for.
   - ✗ # there is a mistake here – The program has no mistake. A wrong comment misleads others.
 - Solution: # go up to the wall and then turn
 - Explanation: A good comment says what a part is for.
@@ -138,19 +138,19 @@ You can now read and change other people's source code. **Frau Berg** writes: �
 
 ### Exercise auskommentiert-zaehlen
 
-- Task: How many times does Kiko move forward with this program?
+- Task: One line of this program is commented out. How many times does Kiko move forward?
 - Answer format: type a number
 - Solution: 4
 - Explanation: Line 2 runs 3 times, line 3 not at all, line 5 once: 4.
 - Typical mistakes and what the app says:
-  - 7: Line 3 is commented out. Kiko skips it.
+  - 7: Line 3 is commented out. Python skips it.
   - 3: That is the loop. Line 5 runs once more after it.
 - Link: [../?via=tutor#auskommentiert-zaehlen](../?via=tutor#auskommentiert-zaehlen)
 
 ### Exercise kommentar-aendert-nichts
 
-- Task: In Selin's program Ben changes the comment “# turn at the wall” to “# turn left at the wall”. He says: “Now Kiko turns left.” Is that true?
+- Task: In the 9a's program Ben changes the comment “# turn at the wall” to “# turn left at the wall”. He says: “Now Kiko turns left.” Is that true?
 - Answer format: choose “true” or “false”
 - Solution: The statement is false.
-- Explanation: Kiko skips comments. To make it turn left, “right()” has to become “left()”.
+- Explanation: Python skips comments. To make Kiko turn left, “right()” has to become “left()”.
 - Link: [../?via=tutor#kommentar-aendert-nichts](../?via=tutor#kommentar-aendert-nichts)

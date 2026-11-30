@@ -43,7 +43,7 @@ A program as boxes from top to bottom: reading and drawing structograms, with in
 
 ### A poster for the open day
 
-In the 9b group chat. Frau Berg is the class teacher and teaches computing.
+In the 9b group chat, the former 7b, now all 14. Frau Berg is their class and computing teacher.
 
 **Frau Berg:** At the open day you will show Kiko. Posters should show what its programs do, without blocks.
 
@@ -57,9 +57,9 @@ You need the blocks from Programming with blocks.
 
 ### Boxes instead of blocks
 
-- **structogram**: A structogram (Nassi-Shneiderman diagram) shows an algorithm as one big box made of smaller boxes, the blocks. You read it from top to bottom. It is used mainly in German schools.
+- **structogram**: A structogram (Nassi-Shneiderman diagram) shows an algorithm as one big box made of smaller boxes, the structure blocks. You read it from top to bottom. It is used mainly in German schools.
 
-Picture: A structogram with three kinds of block. At the top the instruction “move forward”. Below it a loop “repeat 3 times” with a blue bar on the left. To the right of the bar is a selection: a box with two triangles and the question “wall ahead?”, on the left “yes” with “turn left”, on the right “no” with “move forward”. Caption: The three kinds of block: instruction, loop, selection
+Picture: A structogram with three kinds of structure block. At the top the instruction “move forward”. Below it a loop “repeat 3 times” with a blue bar on the left. To the right of the bar is a selection: a box with two triangles and the question “wall ahead?”, on the left “yes” with “turn left”, on the right “no” with “move forward”. Caption: Selin's second poster: the three kinds of structure block instruction, loop, selection
 
 - **Instruction:** a simple box.
 - **Loop:** a box with a bar on the left. The top says how often or while what is true.
@@ -91,7 +91,7 @@ A structogram has no arrows. Here the condition of a loop is always at the top. 
 
 - Exercise `wo-nach-struktogramm` (below)
 
-- Exercise `strukturbloecke` (below)
+- Exercise `struktogramm-zeichnen` (below)
 
 - Exercise `welches-struktogramm` (below)
 
@@ -101,16 +101,16 @@ A structogram has no arrows. Here the condition of a loop is always at the top. 
 
 ### What comes next
 
-You can now read structograms and program Kiko from them. **Lea** writes: “I like arrows better. Is there a drawing where you follow a path?” Yes: the flowchart, on the next page.
+**Lea** writes: “I like arrows better. Is there a drawing where you follow a path?” Yes: the flowchart, on the next page.
 
 ### Exercise balken-links
 
 - Task: Selin has drawn the blocks as a structogram. What does the blue bar on the left of the top box mean?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ What is indented to the right of the bar is repeated. – “move forward” sits inside the loop; in the structogram it is right of the bar.
   - ✗ Kiko turns left here. – The bar is not a command.
   - ✗ All boxes below it are repeated. – “turn right” is not right of the bar, so it comes once after the loop.
+  - ✓ What is indented to the right of the bar is repeated. – “move forward” sits inside the loop; in the structogram it is right of the bar.
   - ✗ The program ends here. – It carries on below.
 - Solution: What is indented to the right of the bar is repeated.
 - Explanation: A box with a bar on the left is a loop; the bar wraps around the loop body.
@@ -121,21 +121,21 @@ You can now read structograms and program Kiko from them. **Lea** writes: “I l
 - Task: Kiko faces right on the board and carries out the structogram. Which square does it end on?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ Square A – That would be after one pass. But the loop runs 2 times.
+  - ✗ Square A – That would be after one pass and the box below. But the loop runs 2 times.
   - ✗ Square B – You counted the last box as part of the loop. It stands below it, not to the right of the bar.
   - ✓ Square C – Right: 2 squares right, turn left, 2 squares up, turn left, then 1 square left.
-  - ✗ Square D – That would be after 3 passes. But the top says “repeat 2 times”.
+  - ✗ Square D – That would be after 3 passes and the box below. But the top says “repeat 2 times”.
 - Solution: Square C
 - Explanation: First the whole body runs twice, then the box below it once.
 - Link: [../?via=tutor#wo-nach-struktogramm](../?via=tutor#wo-nach-struktogramm)
 
-### Exercise strukturbloecke
+### Exercise struktogramm-zeichnen
 
-- Task: Jona wants to draw these parts of a program as a structogram. Which shape belongs to each?
-- Answer format: match each item on the left with one on the right
-- Solution: Kiko turns right once. – simple box; Kiko moves forward 5 times. – box with left bar; Only if there is a wall ahead does Kiko turn. – box with triangles
-- Explanation: Do something once: instruction. Do something several times: loop. Do something only in one case: selection.
-- Link: [../?via=tutor#strukturbloecke](../?via=tutor#strukturbloecke)
+- Task: Selin draws the structogram for these blocks. In which order does she draw the boxes, from top to bottom?
+- Answer format: put the items in the right order (the app shows them shuffled)
+- Solution: 1. box “turn left”, 2. box with a bar, “repeat 2 times” at the top, 3. right of the bar: “move forward”, 4. right of the bar: “turn right”, 5. below the box with the bar: “move forward”
+- Explanation: What is inside the loop stands right of the bar.
+- Link: [../?via=tutor#struktogramm-zeichnen](../?via=tutor#struktogramm-zeichnen)
 
 ### Exercise welches-struktogramm
 
