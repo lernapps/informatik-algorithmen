@@ -38,8 +38,8 @@ blocks:
               de: images/kiko-aendern-einstieg-de.svg
               en: images/kiko-aendern-einstieg-en.svg
             alt:
-              de: "Python-Programm mit Zeilennummern: 1 # Kiko folgt dem Gang bis zum Ziel; 2 while not am_ziel():; 3 eingerückt # an der Wand abbiegen; 4 eingerückt if wand_voraus():; 5 doppelt eingerückt rechts(); 6 eingerückt else:; 7 doppelt eingerückt vorwaerts()"
-              en: "Python program with line numbers: 1 # Kiko follows the corridor to the goal; 2 while not at_goal():; 3 indented # turn at the wall; 4 indented if wall_ahead():; 5 indented twice right(); 6 indented else:; 7 indented twice forward()"
+              de: "Python-Programm mit Zeilennummern: 1 # zum Ziel laufen; 2 while not am_ziel():; 3 eingerückt # an der Wand abbiegen; 4 eingerückt if wand_voraus():; 5 doppelt eingerückt rechts(); 6 eingerückt else:; 7 doppelt eingerückt vorwaerts()"
+              en: "Python program with line numbers: 1 # walk to the goal; 2 while not at_goal():; 3 indented # turn at the wall; 4 indented if wall_ahead():; 5 indented twice right(); 6 indented else:; 7 indented twice forward()"
             caption:
               de: Das Programm der 9a
               en: The 9a's program

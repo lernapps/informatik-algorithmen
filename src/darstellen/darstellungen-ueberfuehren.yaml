@@ -122,29 +122,40 @@ blocks:
           en: "A representation is one way of writing down an algorithm, for example as a structogram. Converting means putting it into another form without changing the order, the nesting or the conditions."
       - type: table
         caption:
-          de: Jeder Baustein in jeder Darstellungsform
-          en: Each building block in each representation
+          de: Jeder Baustein im Struktogramm und im Programmablaufplan
+          en: Each building block in a structogram and in a flowchart
         header:
           - { de: Baustein, en: Building block }
-          - { de: Struktogramm, en: Structogram }
-          - { de: Programmablaufplan, en: Flowchart }
-          - { de: Pseudocode, en: Pseudocode }
+          - { de: "Strukto­gramm", en: "Structo­gram" }
+          - { de: "Programm­ablauf­plan", en: Flowchart }
         rows:
-          - - { de: Anweisung, en: instruction }
+          - - { de: "An­weisung", en: instruction }
             - { de: Kasten, en: box }
             - { de: Rechteck, en: rectangle }
-            - { de: eine Zeile, en: one line }
-          - - { de: Zählschleife, en: count-controlled loop }
+          - - { de: "Zähl­schleife", en: "count-­controlled loop" }
             - { de: "Balken, oben „wiederhole 3 mal“", en: "bar, “repeat 3 times” at the top" }
-            - { de: zwei Schleifenbegrenzungen, en: two loop limits }
-            - { de: "WIEDERHOLE 3 MAL … ENDE WIEDERHOLE", en: "REPEAT 3 TIMES … END REPEAT" }
-          - - { de: bedingte Wiederholung, en: condition-controlled loop }
+            - { de: "zwei Schleifen­begren­zungen", en: two loop limits }
+          - - { de: "bedingte Wieder­holung", en: "condition-­controlled loop" }
             - { de: "Balken, oben „solange …“", en: "bar, “while …” at the top" }
             - { de: Raute mit Pfeil zurück, en: diamond with an arrow back }
-            - { de: "SOLANGE … TUE … ENDE SOLANGE", en: "WHILE … DO … END WHILE" }
-          - - { de: Verzweigung, en: selection }
+          - - { de: "Ver­zweigung", en: selection }
             - { de: Kasten mit zwei Dreiecken, en: box with two triangles }
             - { de: "Raute, Wege für ja und nein", en: "diamond, paths for yes and no" }
+      - type: table
+        caption:
+          de: Jeder Baustein im Pseudocode
+          en: Each building block in pseudocode
+        header:
+          - { de: Baustein, en: Building block }
+          - { de: Pseudocode, en: Pseudocode }
+        rows:
+          - - { de: "An­weisung", en: instruction }
+            - { de: eine Zeile, en: one line }
+          - - { de: "Zähl­schleife", en: count-controlled loop }
+            - { de: "WIEDERHOLE 3 MAL … ENDE WIEDERHOLE", en: "REPEAT 3 TIMES … END REPEAT" }
+          - - { de: bedingte Wiederholung, en: condition-controlled loop }
+            - { de: "SOLANGE … TUE … ENDE SOLANGE", en: "WHILE … DO … END WHILE" }
+          - - { de: "Ver­zweigung", en: selection }
             - { de: "WENN … DANN … SONST … ENDE WENN", en: "IF … THEN … ELSE … END IF" }
       - type: note
         title:

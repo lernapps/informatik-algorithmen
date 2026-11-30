@@ -1823,7 +1823,7 @@
       },
       "texte": {
         "de": [
-          "# Kiko folgt dem Gang bis zum Ziel",
+          "# zum Ziel laufen",
           "while not am_ziel():",
           "    # an der Wand abbiegen",
           "    if wand_voraus():",
@@ -1832,7 +1832,7 @@
           "        vorwaerts()"
         ],
         "en": [
-          "# Kiko follows the corridor to the goal",
+          "# walk to the goal",
           "while not at_goal():",
           "    # turn at the wall",
           "    if wall_ahead():",

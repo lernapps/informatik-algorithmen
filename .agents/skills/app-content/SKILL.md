@@ -361,3 +361,6 @@ Kapitel 1–4: keine Recap-Seite und kein `ahead`; jede Voraussetzung liegt im S
 - Jede Zelle einer Tabelle braucht beide Sprachen, auch Zahlen: `{ de: "3", en: "3" }`.
 - Ein Wert mit „ #“ (Leerzeichen und Raute) steht in Anführungszeichen, sonst schneidet YAML den Rest als Kommentar ab.
   Kommentarzeilen im Code-Bild sind grau und kursiv.
+- Bei 360 px ist eine Übung nur 263 px breit: Code-Bilder höchstens etwa 300 px (Zeilen bis 27 Zeichen), Tabellen in
+  `material` mit kurzen Spaltenköpfen („Nr.“, „Zeile“, „Feld“, „Blick“, Erklärung in der Bildunterschrift), lange
+  Wörter mit weichem Trennstrich (U+00AD). Geprüft mit einem Skript, das `scrollWidth > clientWidth` misst.

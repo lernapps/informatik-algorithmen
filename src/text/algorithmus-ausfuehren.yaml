@@ -61,25 +61,25 @@ blocks:
             licence: CC-BY-4.0
           - type: table
             caption:
-              de: Jonas Tabelle
-              en: Jona's table
+              de: "Jonas Tabelle. Zeile: Zeile im Programm; Feld: (Spalte|Zeile) auf dem Spielfeld; Blick: im Bild"
+              en: "Jona's table. No.: step; square: (column|row); facing: on the board"
             header:
-              - { de: Schritt, en: Step }
-              - { de: Programmzeile, en: Program line }
-              - { de: "Feld (Spalte, Zeile)", en: "Square (column, row)" }
-              - { de: Blick im Bild, en: Facing on the board }
+              - { de: Nr., en: No. }
+              - { de: Zeile, en: Line }
+              - { de: Feld, en: Square }
+              - { de: Blick, en: Facing }
             rows:
               - - { de: "0", en: "0" }
                 - { de: Start, en: start }
-                - { de: "(2, 5)", en: "(2, 5)" }
+                - { de: "(2|5)", en: "(2|5)" }
                 - { de: rechts, en: right }
               - - { de: "1", en: "1" }
                 - { de: "1", en: "1" }
-                - { de: "(3, 5)", en: "(3, 5)" }
+                - { de: "(3|5)", en: "(3|5)" }
                 - { de: rechts, en: right }
               - - { de: "2", en: "2" }
                 - { de: "2", en: "2" }
-                - { de: "(4, 5)", en: "(4, 5)" }
+                - { de: "(4|5)", en: "(4|5)" }
                 - { de: rechts, en: right }
               - - { de: "3", en: "3" }
                 - { de: "3", en: "3" }
@@ -87,29 +87,29 @@ blocks:
                 - { de: "?", en: "?" }
         options:
           - text:
-              de: "(4, 5), Blick nach oben"
-              en: "(4, 5), facing up"
+              de: "(4|5), Blick nach oben"
+              en: "(4|5), facing up"
             correct: true
             info:
               de: Kiko dreht sich auf der Stelle. Wer nach rechts schaut und sich links dreht, schaut nach oben.
               en: Kiko turns on the spot. Facing right and turning left, it faces up.
           - text:
-              de: "(4, 4), Blick nach oben"
-              en: "(4, 4), facing up"
+              de: "(4|4), Blick nach oben"
+              en: "(4|4), facing up"
             correct: false
             info:
-              de: Beim Drehen bleibt Kiko auf seinem Feld. Erst Zeile 4 bringt ihn nach (4, 4).
-              en: When turning, Kiko stays on its square. Only line 4 takes it to (4, 4).
+              de: Beim Drehen bleibt Kiko auf seinem Feld. Erst Zeile 4 bringt ihn nach (4|4).
+              en: When turning, Kiko stays on its square. Only line 4 takes it to (4|4).
           - text:
-              de: "(4, 5), Blick nach unten"
-              en: "(4, 5), facing down"
+              de: "(4|5), Blick nach unten"
+              en: "(4|5), facing down"
             correct: false
             info:
               de: Das wäre eine Drehung nach rechts. „links()“ dreht aus Kikos Sicht nach links.
               en: That would be a right turn. “left()” turns left from Kiko's point of view.
           - text:
-              de: "(5, 5), Blick nach rechts"
-              en: "(5, 5), facing right"
+              de: "(5|5), Blick nach rechts"
+              en: "(5|5), facing right"
             correct: false
             info:
               de: Zeile 3 ist kein „vorwaerts()“, sondern eine Drehung.
@@ -138,8 +138,8 @@ blocks:
           de: "Python-Programm mit Zeilennummern: 1 for i in range(2):; 2 eingerückt vorwaerts(); 3 eingerückt rechts()"
           en: "Python program with line numbers: 1 for i in range(2):; 2 indented forward(); 3 indented right()"
         caption:
-          de: "Ein Programm mit Schleife. Kiko startet in (2, 2) und schaut im Bild nach rechts."
-          en: "A program with a loop. Kiko starts at (2, 2) and faces right on the board."
+          de: "Ein Programm mit Schleife. Kiko startet in (2|2) und schaut im Bild nach rechts."
+          en: "A program with a loop. Kiko starts at (2|2) and faces right on the board."
         source:
           de: eigene Darstellung nach lernapps.net/coding
           en: own rendering after lernapps.net/coding
@@ -149,30 +149,30 @@ blocks:
           de: "Die Ablaufverfolgung dazu: Zeile 2 und 3 kommen zweimal vor."
           en: "Its trace table: lines 2 and 3 appear twice."
         header:
-          - { de: Schritt, en: Step }
-          - { de: Programmzeile, en: Program line }
-          - { de: "Feld (Spalte, Zeile)", en: "Square (column, row)" }
-          - { de: Blick im Bild, en: Facing on the board }
+          - { de: Nr., en: No. }
+          - { de: Zeile im Programm, en: Line }
+          - { de: Feld, en: Square }
+          - { de: Blick, en: Facing }
         rows:
           - - { de: "0", en: "0" }
             - { de: Start, en: start }
-            - { de: "(2, 2)", en: "(2, 2)" }
+            - { de: "(2|2)", en: "(2|2)" }
             - { de: rechts, en: right }
           - - { de: "1", en: "1" }
             - { de: "2", en: "2" }
-            - { de: "(3, 2)", en: "(3, 2)" }
+            - { de: "(3|2)", en: "(3|2)" }
             - { de: rechts, en: right }
           - - { de: "2", en: "2" }
             - { de: "3", en: "3" }
-            - { de: "(3, 2)", en: "(3, 2)" }
+            - { de: "(3|2)", en: "(3|2)" }
             - { de: unten, en: down }
           - - { de: "3", en: "3" }
             - { de: "2", en: "2" }
-            - { de: "(3, 3)", en: "(3, 3)" }
+            - { de: "(3|3)", en: "(3|3)" }
             - { de: unten, en: down }
           - - { de: "4", en: "4" }
             - { de: "3", en: "3" }
-            - { de: "(3, 3)", en: "(3, 3)" }
+            - { de: "(3|3)", en: "(3|3)" }
             - { de: links, en: left }
       - type: note
         title:
@@ -248,8 +248,8 @@ blocks:
       - type: number
         id: fehler-in-der-tabelle
         text:
-          de: Kiko startet in (2, 2) und schaut im Bild nach rechts. In welchem Schritt hat Jona sich vertan?
-          en: Kiko starts at (2, 2) and faces right on the board. In which step did Jona make a mistake?
+          de: Kiko startet in (2|2) und schaut im Bild nach rechts. In welchem Schritt hat Jona sich vertan?
+          en: Kiko starts at (2|2) and faces right on the board. In which step did Jona make a mistake?
         material:
           - type: figure
             image:
@@ -267,44 +267,44 @@ blocks:
             licence: CC-BY-4.0
           - type: table
             caption:
-              de: Jonas Ablaufverfolgung
+              de: "Jonas Ablaufverfolgung. Zeile: Zeile im Programm; Feld: (Spalte|Zeile) auf dem Spielfeld"
               en: Jona's trace table
             header:
-              - { de: Schritt, en: Step }
-              - { de: Programmzeile, en: Program line }
-              - { de: "Feld (Spalte, Zeile)", en: "Square (column, row)" }
-              - { de: Blick im Bild, en: Facing on the board }
+              - { de: Nr., en: No. }
+              - { de: Zeile, en: Line }
+              - { de: Feld, en: Square }
+              - { de: Blick, en: Facing }
             rows:
               - - { de: "1", en: "1" }
                 - { de: "1", en: "1" }
-                - { de: "(3, 2)", en: "(3, 2)" }
+                - { de: "(3|2)", en: "(3|2)" }
                 - { de: rechts, en: right }
               - - { de: "2", en: "2" }
                 - { de: "2", en: "2" }
-                - { de: "(3, 2)", en: "(3, 2)" }
+                - { de: "(3|2)", en: "(3|2)" }
                 - { de: unten, en: down }
               - - { de: "3", en: "3" }
                 - { de: "3", en: "3" }
-                - { de: "(4, 2)", en: "(4, 2)" }
+                - { de: "(4|2)", en: "(4|2)" }
                 - { de: unten, en: down }
               - - { de: "4", en: "4" }
                 - { de: "4", en: "4" }
-                - { de: "(4, 3)", en: "(4, 3)" }
+                - { de: "(4|3)", en: "(4|3)" }
                 - { de: unten, en: down }
         answer: 3
         tolerance: 0
         mistakes:
           - answer: 2
             message:
-              de: Schritt 2 stimmt. Bei „rechts()“ bleibt Kiko auf (3, 2) und schaut danach nach unten.
-              en: Step 2 is right. With “right()” Kiko stays on (3, 2) and then faces down.
+              de: Schritt 2 stimmt. Bei „rechts()“ bleibt Kiko auf (3|2) und schaut danach nach unten.
+              en: Step 2 is right. With “right()” Kiko stays on (3|2) and then faces down.
           - answer: 4
             message:
               de: Schritt 4 folgt nur aus dem Fehler davor. Wo ging es zum ersten Mal schief?
               en: Step 4 only follows from the mistake before it. Where did it first go wrong?
         explanation:
-          de: Kiko schaut nach unten, also führt „vorwaerts()“ in Schritt 3 nach (3, 3), nicht nach rechts.
-          en: Kiko faces down, so “forward()” in step 3 leads to (3, 3), not to the right.
+          de: Kiko schaut nach unten, also führt „vorwaerts()“ in Schritt 3 nach (3|3), nicht nach rechts.
+          en: Kiko faces down, so “forward()” in step 3 leads to (3|3), not to the right.
       - type: single-choice
         id: wo-nach-trace
         text:
@@ -341,8 +341,8 @@ blocks:
           - text: { de: Feld A, en: Square A }
             correct: true
             info:
-              de: "Richtig: bis vor die Wand nach (6, 4), rechts drehen, also nach unten, dann ein Feld nach (6, 5)."
-              en: "Right: up to the wall at (6, 4), turn right, so down, then one square to (6, 5)."
+              de: "Richtig: bis vor die Wand nach (6|4), rechts drehen, also nach unten, dann ein Feld nach (6|5)."
+              en: "Right: up to the wall at (6|4), turn right, so down, then one square to (6|5)."
           - text: { de: Feld B, en: Square B }
             correct: false
             info:
