@@ -1516,8 +1516,8 @@
     "ueberfuehren-ende": {
       "als": "struktogramm",
       "title": {
-        "de": "Ein Struktogramm mit drei Strukturblöcken",
-        "en": "A structogram with three kinds of block"
+        "de": "Ein Struktogramm",
+        "en": "A structogram"
       },
       "program": {
         "main": [
@@ -2391,6 +2391,80 @@
                 ]
               }
             ]
+          }
+        ]
+      }
+    },
+    "struktogramm-zeichnen-bloecke": {
+      "als": "bloecke",
+      "title": {
+        "de": "Die Blöcke",
+        "en": "The blocks"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "cmd",
+            "name": "links",
+            "args": []
+          },
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 2
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              },
+              {
+                "s": "cmd",
+                "name": "rechts",
+                "args": []
+              }
+            ]
+          },
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          }
+        ]
+      }
+    },
+    "pap-zeichnen-bloecke": {
+      "als": "bloecke",
+      "title": {
+        "de": "Die Blöcke",
+        "en": "The blocks"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "while",
+            "cond": {
+              "e": "not",
+              "a": {
+                "e": "sense",
+                "name": "wand-voraus",
+                "args": []
+              }
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              }
+            ]
+          },
+          {
+            "s": "cmd",
+            "name": "links",
+            "args": []
           }
         ]
       }

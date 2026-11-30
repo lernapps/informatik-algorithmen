@@ -53,7 +53,7 @@ blocks:
               en: images/kiko-pap-bausteine-en.svg
             alt:
               de: "Programmablaufplan: Start, gehe vorwärts, Schleifenbegrenzung „wiederhole 3 mal“, Raute „Wand voraus?“ mit „drehe dich nach links“ bei ja und „gehe vorwärts“ bei nein, Schleifenbegrenzung „Ende der Wiederholung“, Ende."
-              en: "Flowchart: Start, move forward, loop limit “repeat 3 times”, diamond “wall ahead?” with “turn left” for yes and “move forward” for no, loop limit “end of loop”, End."
+              en: "Flowchart: Start, move forward, loop limit “repeat 3 times”, diamond “wall ahead?” with “turn left” for yes and “move forward” for no, loop limit “End of repeat”, End."
             caption:
               de: Leas Programmablaufplan
               en: Lea's flowchart

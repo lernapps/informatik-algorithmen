@@ -134,12 +134,12 @@ blocks:
               de: |-
                 - Jeder Befehl braucht Klammern: „vorwaerts()“.
                 - Nach „for“, „while“, „if“ und „else“ steht ein Doppelpunkt.
-                - Der Schleifenrumpf steht 4 Leerzeichen eingerückt, jede Zeile gleich weit.
-                - Keine Umlaute in Namen: „vorwaerts“, nicht „vorwärts“.
+                - Der Schleifenrumpf steht eingerückt, jede Zeile gleich weit (üblich: 4 Leerzeichen).
+                - Befehle ohne Umlaut: „vorwaerts()“, nicht „vorwärts()“.
               en: |-
                 - Every command needs brackets: “forward()”.
                 - After “for”, “while”, “if” and “else” there is a colon.
-                - The loop body is indented by 4 spaces, every line the same.
+                - The loop body is indented, every line the same (4 spaces is usual).
                 - Names are written exactly as in the table, with an underscore: “wall_ahead()”.
   - type: section
     id: ausprobieren
@@ -198,8 +198,8 @@ blocks:
       - type: number
         id: fehler-zeile
         text:
-          de: Python meldet bei Bens Programm einen Fehler. In welcher Zeile steckt er?
-          en: Python reports an error in Ben's program. Which line is it in?
+          de: Die Werkstatt meldet bei Bens Programm einen Fehler. In welcher Zeile steckt er?
+          en: The workshop reports an error in Ben's program. Which line is it in?
         material:
           - type: figure
             image:
@@ -231,8 +231,8 @@ blocks:
               de: Zeile 2 hat ihre Klammern. Schau dir die Zeile darunter an.
               en: Line 2 has its brackets. Look at the line below it.
         explanation:
-          de: In Zeile 3 fehlen die Klammern. Richtig ist „links()“.
-          en: In line 3 the brackets are missing. It should be “left()”.
+          de: "In Zeile 3 fehlen die Klammern. Richtig ist „links()“. In echtem Python passiert in Zeile 3 einfach nichts: Kiko dreht sich nicht."
+          en: "In line 3 the brackets are missing. It should be “left()”. In real Python nothing happens in line 3: Kiko doesn't turn."
       - type: number
         id: einrueckung-zaehlen
         text:
@@ -288,7 +288,7 @@ blocks:
         distractors:
           - { de: "vorwärts()", en: "forward" }
         explanation:
-          de: Befehle und Sensoren haben Klammern, Schleifen und Verzweigungen enden mit einem Doppelpunkt. Umlaute gibt es in Namen nicht.
+          de: Befehle und Sensoren haben Klammern, Schleifen und Verzweigungen enden mit einem Doppelpunkt. „vorwärts()“ mit Umlaut kennt Python nicht.
           en: Commands and sensors have brackets, loops and selections end with a colon.
       - type: true-false
         id: klammern-beim-sensor

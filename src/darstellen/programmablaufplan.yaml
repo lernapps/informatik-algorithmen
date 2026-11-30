@@ -112,7 +112,7 @@ blocks:
           en: images/kiko-pap-bausteine-en.svg
         alt:
           de: "Ein Programmablaufplan: Oval „Start“, Rechteck „gehe vorwärts“, Kasten mit abgeschrägten oberen Ecken „wiederhole 3 mal“. Darin die Raute „Wand voraus?“: links „ja“ zum Rechteck „drehe dich nach links“, rechts „nein“ zum Rechteck „gehe vorwärts“. Beide Wege treffen sich am Kasten mit abgeschrägten unteren Ecken „Ende der Wiederholung“. Dann Oval „Ende“."
-          en: "A flowchart: oval “Start”, rectangle “move forward”, box with cut top corners “repeat 3 times”. Inside it the diamond “wall ahead?”: on the left “yes” to the rectangle “turn left”, on the right “no” to the rectangle “move forward”. Both paths meet at the box with cut bottom corners “end of loop”. Then oval “End”."
+          en: "A flowchart: oval “Start”, rectangle “move forward”, box with cut top corners “repeat 3 times”. Inside it the diamond “wall ahead?”: on the left “yes” to the rectangle “turn left”, on the right “no” to the rectangle “move forward”. Both paths meet at the box with cut bottom corners “End of repeat”. Then oval “End”."
         caption:
           de: Dasselbe Programm wie im Struktogramm auf der Seite davor
           en: The same program as in the structogram on the page before
@@ -249,25 +249,38 @@ blocks:
         explanation:
           de: Die Raute fragt vor jedem Schritt. Erst bei „nein“ geht es weiter nach unten.
           en: The diamond asks before every step. Only for “no” does it go on down.
-      - type: matching
-        id: pap-symbole
+      - type: ordering
+        id: pap-zeichnen
         text:
-          de: Lea zeichnet diese Teile als Programmablaufplan. Welches Symbol gehört jeweils dazu?
-          en: Lea draws these parts as a flowchart. Which symbol belongs to each?
-        pairs:
-          - left: { de: Hier beginnt das Programm., en: This is where the program begins. }
-            right: { de: Oval, en: oval }
-          - left: { de: Kiko dreht sich nach links., en: Kiko turns left. }
-            right: { de: Rechteck, en: rectangle }
-          - left: { de: Ist eine Wand voraus?, en: Is there a wall ahead? }
-            right: { de: Raute, en: diamond }
-          - left: { de: Das Folgende 4-mal tun., en: Do the following 4 times. }
-            right: { de: Kasten mit Schrägen, en: box with cut corners }
-        distractors:
-          - { de: Dreieck, en: triangle }
+          de: Lea zeichnet den Programmablaufplan zu diesen Blöcken, von „Start“ bis „Ende“. In welcher Reihenfolge zeichnet sie die Symbole?
+          en: Lea draws the flowchart for these blocks, from “Start” to “End”. In which order does she draw the symbols?
+        material:
+          - type: figure
+            image:
+              de: images/kiko-pap-zeichnen-bloecke-de.svg
+              en: images/kiko-pap-zeichnen-bloecke-en.svg
+            alt:
+              de: "Blöcke: solange nicht Wand voraus tue, darin gehe vorwärts. Danach drehe dich nach links."
+              en: "Blocks: while not wall ahead do, inside it move forward. After that turn left."
+            caption:
+              de: Die Blöcke
+              en: The blocks
+            source:
+              de: eigene Zeichnung nach lernapps.net/coding
+              en: own drawing after lernapps.net/coding
+            licence: CC-BY-4.0
+        items:
+          - { de: "Oval „Start“", en: "oval “Start”" }
+          - { de: "Raute „nicht Wand voraus?“", en: "diamond “not wall ahead?”" }
+          - {
+              de: "bei „ja“: Rechteck „gehe vorwärts“, Pfeil zurück vor die Raute",
+              en: "for “yes”: rectangle “move forward”, arrow back to before the diamond",
+            }
+          - { de: "bei „nein“: Rechteck „drehe dich nach links“", en: "for “no”: rectangle “turn left”" }
+          - { de: "Oval „Ende“", en: "oval “End”" }
         explanation:
-          de: "Oval: Start und Ende. Rechteck: Anweisung. Raute: Frage. Kasten mit Schrägen: Schleifenbegrenzung."
-          en: "Oval: start and end. Rectangle: instruction. Diamond: question. Box with cut corners: loop limit."
+          de: Die solange-Schleife wird eine Raute mit Pfeil zurück. Erst bei „nein“ geht es weiter zur Drehung und zum Ende.
+          en: The while loop becomes a diamond with an arrow back. Only for “no” does it go on to the turn and the end.
       - type: single-choice
         id: welcher-pap
         text:
@@ -294,10 +307,10 @@ blocks:
               en: images/kiko-pap-passt-a-en.svg
             alt:
               de: "Plan A: Start, wiederhole 2 mal, gehe vorwärts, Ende der Wiederholung, drehe dich nach rechts, gehe vorwärts, Ende."
-              en: "Chart A: Start, repeat 2 times, move forward, end of loop, turn right, move forward, End."
+              en: "Flowchart A: Start, repeat 2 times, move forward, End of repeat, turn right, move forward, End."
             caption:
               de: Plan A
-              en: Chart A
+              en: Flowchart A
             source:
               de: eigene Zeichnung nach lernapps.net/coding
               en: own drawing after lernapps.net/coding
@@ -308,10 +321,10 @@ blocks:
               en: images/kiko-pap-passt-b-en.svg
             alt:
               de: "Plan B: Start, wiederhole 2 mal, gehe vorwärts, drehe dich nach rechts, Ende der Wiederholung, gehe vorwärts, Ende."
-              en: "Chart B: Start, repeat 2 times, move forward, turn right, end of loop, move forward, End."
+              en: "Flowchart B: Start, repeat 2 times, move forward, turn right, End of repeat, move forward, End."
             caption:
               de: Plan B
-              en: Chart B
+              en: Flowchart B
             source:
               de: eigene Zeichnung nach lernapps.net/coding
               en: own drawing after lernapps.net/coding
@@ -322,30 +335,30 @@ blocks:
               en: images/kiko-pap-passt-c-en.svg
             alt:
               de: "Plan C: Start, wiederhole 2 mal, gehe vorwärts, drehe dich nach rechts, gehe vorwärts, Ende der Wiederholung, Ende."
-              en: "Chart C: Start, repeat 2 times, move forward, turn right, move forward, end of loop, End."
+              en: "Flowchart C: Start, repeat 2 times, move forward, turn right, move forward, End of repeat, End."
             caption:
               de: Plan C
-              en: Chart C
+              en: Flowchart C
             source:
               de: eigene Zeichnung nach lernapps.net/coding
               en: own drawing after lernapps.net/coding
             licence: CC-BY-4.0
         options:
-          - text: { de: Plan A, en: Chart A }
+          - text: { de: Plan A, en: Flowchart A }
             correct: false
             info:
               de: Hier steht „drehe dich nach rechts“ hinter „Ende der Wiederholung“, läuft also nur einmal.
-              en: Here “turn right” is after “end of loop”, so it runs only once.
-          - text: { de: Plan B, en: Chart B }
+              en: Here “turn right” is after “End of repeat”, so it runs only once.
+          - text: { de: Plan B, en: Flowchart B }
             correct: true
             info:
               de: Zwischen den Schleifenbegrenzungen stehen genau die zwei Blöcke der Schleife.
               en: Between the loop limits are exactly the two blocks of the loop.
-          - text: { de: Plan C, en: Chart C }
+          - text: { de: Plan C, en: Flowchart C }
             correct: false
             info:
               de: Hier steht das letzte „gehe vorwärts“ vor „Ende der Wiederholung“ und liefe 2-mal.
-              en: Here the last “move forward” is before “end of loop” and would run twice.
+              en: Here the last “move forward” is before “End of repeat” and would run twice.
         explanation:
           de: Wiederholt wird nur, was zwischen den beiden Schleifenbegrenzungen steht.
           en: Only what is between the two loop limits is repeated.

@@ -54,10 +54,10 @@ Kapitel 2 `bloecke` · Programmieren mit Blöcken
 Kapitel 3 `darstellen` · Algorithmen aufschreiben (9-10, Klasse 9b)
 
 - `struktogramm` · „Ich kann einen Algorithmus als Struktogramm darstellen und ein Struktogramm lesen.“ ·
-  `src/darstellen/struktogramm.yaml` · Übungen `balken-links`, `wo-nach-struktogramm`, `strukturbloecke`,
-  `welches-struktogramm`, `verschachtelt-zaehlen`, `beide-seiten` · Challenges `kiko-struktogramm-1`, `kiko-struktogramm-2`
+  `src/darstellen/struktogramm.yaml` · Übungen `balken-links`, `wo-nach-struktogramm`,
+  `struktogramm-zeichnen`, `welches-struktogramm`, `verschachtelt-zaehlen`, `beide-seiten` · Challenges `kiko-struktogramm-1`, `kiko-struktogramm-2`
 - `programmablaufplan` · „Ich kann einen Algorithmus als Programmablaufplan darstellen und einen lesen.“ ·
-  `src/darstellen/programmablaufplan.yaml` · Übungen `pfeil-zurueck`, `wo-nach-pap`, `pap-symbole`, `welcher-pap`,
+  `src/darstellen/programmablaufplan.yaml` · Übungen `pfeil-zurueck`, `wo-nach-pap`, `pap-zeichnen`, `welcher-pap`,
   `raute-zaehlen`, `ohne-rueckpfeil` · Challenges `kiko-pap-1` (Vorhersage, Turtle-Welt), `kiko-pap-2`
 - `pseudocode` · „Ich kann einen Algorithmus in Pseudocode aufschreiben und Pseudocode lesen.“ ·
   `src/darstellen/pseudocode.yaml` · Übungen `ende-wiederhole`, `zeilen-ordnen`, `welcher-pseudocode`,
@@ -366,3 +366,10 @@ Kapitel 1–4: keine Recap-Seite und kein `ahead`; jede Voraussetzung liegt im S
 - Bei 360 px ist eine Übung nur 263 px breit: Code-Bilder höchstens etwa 300 px (Zeilen bis 27 Zeichen), Tabellen in
   `material` mit kurzen Spaltenköpfen („Nr.“, „Zeile“, „Feld“, „Blick“, Erklärung in der Bildunterschrift), lange
   Wörter mit weichem Trennstrich (U+00AD). Geprüft mit einem Skript, das `scrollWidth > clientWidth` misst.
+- Darstellen heißt zeichnen: Auf `struktogramm` und `programmablaufplan` ordnen Lernende die Kästen bzw. Symbole in
+  der Reihenfolge, in der sie sie zeichnen (`ordering`), nicht nur Diagramme auswählen.
+- Fachprüfung 9-10: Werkstatt ≠ Python (fehlende Klammern meldet nur die Werkstatt); Python überspringt Kommentare
+  (nicht „Kiko“); Python erlaubt Umlaute, die Befehle heißen nur ohne; ein Test, der scheitert, zeigt, dass und in
+  welchem Fall es einen Fehler gibt, nicht wo; Unterprogramm in Python „Funktion“; Vergleich in Python mit ==; die
+  Bedingung einer solange-Schleife wird einmal öfter geprüft, als der Rumpf läuft; EN Datentypen integer, real
+  number, string, Boolean; EN Schleifenbegrenzung im Bild „End of repeat“.

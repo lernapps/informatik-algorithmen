@@ -18,7 +18,7 @@ blocks:
           de: |-
             **Jona:** Am Stand soll Kiko seine Schritte zählen.
 
-            **Selin:** Dann muss er sich eine Zahl merken.
+            **Selin:** Dann muss er sich etwas merken.
 
             **Jona:** So? Zeile 4 sieht komisch aus.
           en: |-
@@ -97,8 +97,8 @@ blocks:
           de: Wertzuweisung
           en: assignment
         explanation:
-          de: "Eine Wertzuweisung legt einen Wert in eine Variable: in Python mit =, im Pseudocode mit ←. Erst wird rechts gerechnet."
-          en: "An assignment puts a value into a variable: in Python with =, in pseudocode with ←. The right side is worked out first."
+          de: "Eine Wertzuweisung legt einen Wert in eine Variable: in Python mit =, im Pseudocode mit ←."
+          en: "An assignment puts a value into a variable: in Python with =, in pseudocode with ←."
       - type: figure
         image:
           de: images/kiko-variable-pseudocode-de.svg
@@ -107,16 +107,16 @@ blocks:
           de: "Pseudocode mit Zeilennummern: 1 schritte ← 0; 2 WIEDERHOLE 3 MAL; 3 eingerückt gehe vorwärts; 4 eingerückt schritte ← schritte + 1; 5 ENDE WIEDERHOLE"
           en: "Pseudocode with line numbers: 1 schritte ← 0; 2 REPEAT 3 TIMES; 3 indented move forward; 4 indented schritte ← schritte + 1; 5 END REPEAT"
         caption:
-          de: "Als Pseudocode: Der Pfeil zeigt, wohin der Wert kommt."
-          en: "As pseudocode: the arrow shows where the value goes."
+          de: "Als Pseudocode, mit ← statt ="
+          en: "As pseudocode, with ← instead of ="
         source:
           de: eigene Darstellung nach lernapps.net/coding
           en: own rendering after lernapps.net/coding
         licence: CC-BY-4.0
       - type: table
         caption:
-          de: "Ablaufverfolgung für „schritte“ (Zeilen des Python-Programms)"
-          en: "Trace table for “schritte” (lines of the Python program)"
+          de: "Ablaufverfolgung für „schritte“ zu Jonas Programm"
+          en: "Trace table for “schritte” in Jona's program"
         header:
           - { de: Schritt, en: Step }
           - { de: Programmzeile, en: Program line }
@@ -142,9 +142,9 @@ blocks:
           - type: text
             text:
               de: >-
-                Das = ist keine Gleichung. „schritte = schritte + 1“ heißt: um 1 erhöhen.
+                „schritte = schritte + 1“ ist keine Gleichung, sondern heißt: um 1 erhöhen. Eine Kiste hält genau einen Wert; ein neuer ersetzt den alten.
               en: >-
-                The = is not an equation. “schritte = schritte + 1” means: raise by 1.
+                “schritte = schritte + 1” is not an equation; it means: raise by 1. A box holds exactly one value; a new one replaces the old one.
   - type: section
     id: ausprobieren
     title:
@@ -207,7 +207,7 @@ blocks:
           a: { int: [0, 10] }
           b: { int: [2, 5] }
           n: { int: [3, 6] }
-        where: ["a + n * b != n * b", "a + n * b != a + b", "a + n * b != a + (n - 1) * b", "n * b != a + b"]
+        where: ["a != b", "a + n * b != n * b", "a + n * b != a + b", "a + n * b != a + (n - 1) * b", "n * b != a + b"]
         task:
           text:
             de: "Am Anfang steht „x = {{a}}“. Danach kommt „for i in range({{n}}):“ und eingerückt darunter „x = x + {{b}}“. Welchen Wert hat x am Ende?"
@@ -319,6 +319,6 @@ blocks:
       - type: text
         text:
           de: >-
-            Du kannst jetzt mit Variablen zählen und rechnen. **Lea** schreibt: „Ich tippe für jede Treppe dieselben vier Zeilen. Kann Kiko keinen neuen Befehl lernen?“ Doch: mit einem Unterprogramm.
+            **Lea** schreibt: „Ich tippe für jede Treppe dieselben vier Zeilen. Kann Kiko keinen neuen Befehl lernen?“ Doch: mit einem Unterprogramm.
           en: >-
-            You can now count and calculate with variables. **Lea** writes: “I type the same four lines for every staircase. Can't Kiko learn a new command?” It can: with a subroutine.
+            **Lea** writes: “I type the same four lines for every staircase. Can't Kiko learn a new command?” It can: with a subroutine.

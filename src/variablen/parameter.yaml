@@ -237,7 +237,7 @@ blocks:
           - left: { de: „laenge“ in der Zeile mit def, en: “laenge” in the line with def }
             right: { de: Parameter, en: parameter }
           - left: { de: „3“ im Aufruf, en: “3” in the call }
-            right: { de: Wert beim Aufruf, en: value in the call }
+            right: { de: Wert beim Aufruf, en: argument }
           - left: { de: „gang“, en: “gang” }
             right: { de: Name des Befehls, en: name of the command }
         distractors:

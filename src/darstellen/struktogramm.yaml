@@ -113,17 +113,17 @@ blocks:
           en: structogram
         explanation:
           de: "Ein Struktogramm zeigt einen Algorithmus als einen großen Kasten aus kleineren Kästen, den Strukturblöcken. Du liest es von oben nach unten. Nach seinen zwei Erfindern heißt es auch Nassi-Shneiderman-Diagramm."
-          en: "A structogram (Nassi-Shneiderman diagram) shows an algorithm as one big box made of smaller boxes, the blocks. You read it from top to bottom. It is used mainly in German schools."
+          en: "A structogram (Nassi-Shneiderman diagram) shows an algorithm as one big box made of smaller boxes, the structure blocks. You read it from top to bottom. It is used mainly in German schools."
       - type: figure
         image:
           de: images/kiko-struktogramm-bausteine-de.svg
           en: images/kiko-struktogramm-bausteine-en.svg
         alt:
           de: "Ein Struktogramm mit drei Arten von Strukturblöcken. Oben die Anweisung „gehe vorwärts“. Darunter eine Wiederholung „wiederhole 3 mal“ mit blauem Balken links. Rechts vom Balken steht eine Verzweigung: ein Kasten mit zwei Dreiecken und der Frage „Wand voraus?“, links „ja“ mit „drehe dich nach links“, rechts „nein“ mit „gehe vorwärts“."
-          en: "A structogram with three kinds of block. At the top the instruction “move forward”. Below it a loop “repeat 3 times” with a blue bar on the left. To the right of the bar is a selection: a box with two triangles and the question “wall ahead?”, on the left “yes” with “turn left”, on the right “no” with “move forward”."
+          en: "A structogram with three kinds of structure block. At the top the instruction “move forward”. Below it a loop “repeat 3 times” with a blue bar on the left. To the right of the bar is a selection: a box with two triangles and the question “wall ahead?”, on the left “yes” with “turn left”, on the right “no” with “move forward”."
         caption:
           de: "Die drei Strukturblöcke: Anweisung, Wiederholung, Verzweigung"
-          en: "The three kinds of block: instruction, loop, selection"
+          en: "The three kinds of structure block: instruction, loop, selection"
         source:
           de: eigene Zeichnung nach lernapps.net/coding
           en: own drawing after lernapps.net/coding
@@ -233,8 +233,8 @@ blocks:
           - text: { de: Feld A, en: Square A }
             correct: false
             info:
-              de: So wäre es nach einem Durchlauf. Die Wiederholung läuft aber 2-mal.
-              en: That would be after one pass. But the loop runs 2 times.
+              de: Das wäre ein Durchlauf und der Kasten darunter. Die Wiederholung läuft aber 2-mal.
+              en: That would be after one pass and the box below. But the loop runs 2 times.
           - text: { de: Feld B, en: Square B }
             correct: false
             info:
@@ -248,32 +248,40 @@ blocks:
           - text: { de: Feld D, en: Square D }
             correct: false
             info:
-              de: So wäre es nach 3 Durchläufen. Oben steht aber „wiederhole 2 mal“.
-              en: That would be after 3 passes. But the top says “repeat 2 times”.
+              de: Das wären 3 Durchläufe und der Kasten darunter. Oben steht aber „wiederhole 2 mal“.
+              en: That would be after 3 passes and the box below. But the top says “repeat 2 times”.
         explanation:
           de: Erst läuft der ganze Rumpf zweimal, dann einmal der Kasten darunter.
           en: First the whole body runs twice, then the box below it once.
-      - type: matching
-        id: strukturbloecke
+      - type: ordering
+        id: struktogramm-zeichnen
         text:
-          de: Jona will diese Teile eines Programms als Struktogramm zeichnen. Welche Form gehört jeweils dazu?
-          en: Jona wants to draw these parts of a program as a structogram. Which shape belongs to each?
-        pairs:
-          - left: { de: Kiko dreht sich einmal nach rechts., en: Kiko turns right once. }
-            right: { de: einfacher Kasten, en: simple box }
-          - left: { de: Kiko geht 5-mal vorwärts., en: Kiko moves forward 5 times. }
-            right: { de: Kasten mit Balken links, en: box with left bar }
-          - left:
-              {
-                de: "Nur wenn eine Wand vor Kiko ist, dreht er sich.",
-                en: "Only if there is a wall ahead does Kiko turn.",
-              }
-            right: { de: Kasten mit Dreiecken, en: box with triangles }
-        distractors:
-          - { de: Pfeil zum nächsten Kasten, en: arrow to the next box }
+          de: Selin zeichnet das Struktogramm zu diesen Blöcken. In welcher Reihenfolge zeichnet sie die Kästen, von oben nach unten?
+          en: Selin draws the structogram for these blocks. In which order does she draw the boxes, from top to bottom?
+        material:
+          - type: figure
+            image:
+              de: images/kiko-struktogramm-zeichnen-bloecke-de.svg
+              en: images/kiko-struktogramm-zeichnen-bloecke-en.svg
+            alt:
+              de: "Blöcke: drehe dich nach links. Dann wiederhole 2 mal, darin gehe vorwärts und drehe dich nach rechts. Danach, außerhalb der Schleife: gehe vorwärts."
+              en: "Blocks: turn left. Then repeat 2 times, inside it move forward and turn right. After that, outside the loop: move forward."
+            caption:
+              de: Die Blöcke
+              en: The blocks
+            source:
+              de: eigene Zeichnung nach lernapps.net/coding
+              en: own drawing after lernapps.net/coding
+            licence: CC-BY-4.0
+        items:
+          - { de: "Kasten „drehe dich nach links“", en: "box “turn left”" }
+          - { de: "Kasten mit Balken, oben „wiederhole 2 mal“", en: "box with a bar, “repeat 2 times” at the top" }
+          - { de: "rechts vom Balken: „gehe vorwärts“", en: "right of the bar: “move forward”" }
+          - { de: "rechts vom Balken: „drehe dich nach rechts“", en: "right of the bar: “turn right”" }
+          - { de: "unter dem Balken: „gehe vorwärts“", en: "below the bar: “move forward”" }
         explanation:
-          de: "Einmal etwas tun: Anweisung. Etwas mehrmals tun: Wiederholung. Etwas nur in einem Fall tun: Verzweigung."
-          en: "Do something once: instruction. Do something several times: loop. Do something only in one case: selection."
+          de: Was in der Schleife steckt, steht rechts vom Balken.
+          en: What is inside the loop stands right of the bar.
       - type: single-choice
         id: welches-struktogramm
         text:

@@ -61,7 +61,7 @@ blocks:
             licence: CC-BY-4.0
           - type: table
             caption:
-              de: "Jonas Tabelle. Zeile: Zeile im Programm; Feld: (Spalte|Zeile) auf dem Spielfeld; Blick: im Bild"
+              de: "Jonas Tabelle. Zeile: Programmzeile; Feld: (Spalte|Zeile) auf dem Spielfeld; Blick: im Bild"
               en: "Jona's table. No.: step; square: (column|row); facing: on the board"
             header:
               - { de: Nr., en: No. }
@@ -116,7 +116,7 @@ blocks:
               en: Line 3 is not “forward()” but a turn.
         explanation:
           de: Nach jeder Programmzeile schreibt Jona auf, wo Kiko steht und wohin er schaut.
-          en: After each program line Jona writes down where Kiko is and which way it faces.
+          en: After each command Jona writes down where Kiko is and which way it faces.
   - type: section
     id: idee
     title:
@@ -128,8 +128,8 @@ blocks:
           de: Ablaufverfolgung
           en: trace table
         explanation:
-          de: "Bei einer Ablaufverfolgung (auch Trace-Tabelle oder Schreibtischtest) führst du ein Programm von Hand aus. Nach jeder ausgeführten Programmzeile schreibst du in eine Zeile der Tabelle, wie Kiko jetzt steht."
-          en: "In a trace table you run a program by hand. After each program line that runs, you write in one row of the table how Kiko is now."
+          de: "Bei einer Ablaufverfolgung (auch Trace-Tabelle oder Schreibtischtest) führst du ein Programm von Hand aus. Nach jedem ausgeführten Befehl schreibst du in eine Zeile der Tabelle, wie Kiko jetzt steht. Schleifenköpfe wie „for …“ bekommen hier keine eigene Zeile."
+          en: "In a trace table (also called a dry run) you run a program by hand. After each command that runs, you write in one row of the table how Kiko is now. Loop heads like “for …” get no row of their own here."
       - type: figure
         image:
           de: images/kiko-ausfuehren-schleife-de.svg
@@ -150,7 +150,7 @@ blocks:
           en: "Its trace table: lines 2 and 3 appear twice."
         header:
           - { de: Nr., en: No. }
-          - { de: Zeile im Programm, en: Line }
+          - { de: "Programm­zeile", en: Program line }
           - { de: Feld, en: Square }
           - { de: Blick, en: Facing }
         rows:
@@ -183,10 +183,10 @@ blocks:
             text:
               de: >-
                 In einer Schleife kommt dieselbe Programmzeile mehrmals in die Tabelle. Eine Drehung ändert nur den Blick,
-                nie das Feld. Eine Bedingung wie „wand_voraus()“ prüfst du genau in dem Schritt, in dem sie dran ist.
+                nie das Feld. Die Bedingung einer solange-Schleife wird einmal öfter geprüft, als der Rumpf läuft.
               en: >-
                 In a loop the same program line appears in the table several times. A turn only changes the facing, never
-                the square. A condition like “wall_ahead()” is checked exactly in the step where it comes up.
+                the square. The condition of a while loop is checked once more than the body runs.
   - type: section
     id: ausprobieren
     title:
@@ -267,14 +267,18 @@ blocks:
             licence: CC-BY-4.0
           - type: table
             caption:
-              de: "Jonas Ablaufverfolgung. Zeile: Zeile im Programm; Feld: (Spalte|Zeile) auf dem Spielfeld"
-              en: Jona's trace table
+              de: "Jonas Ablaufverfolgung. Zeile: Programmzeile; Feld: (Spalte|Zeile) auf dem Spielfeld"
+              en: "Jona's trace table. Line: program line; square: (column|row) on the board"
             header:
               - { de: Nr., en: No. }
               - { de: Zeile, en: Line }
               - { de: Feld, en: Square }
               - { de: Blick, en: Facing }
             rows:
+              - - { de: "0", en: "0" }
+                - { de: Start, en: start }
+                - { de: "(2|2)", en: "(2|2)" }
+                - { de: rechts, en: right }
               - - { de: "1", en: "1" }
                 - { de: "1", en: "1" }
                 - { de: "(3|2)", en: "(3|2)" }

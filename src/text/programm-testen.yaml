@@ -113,8 +113,8 @@ blocks:
           de: Testfall
           en: test case
         explanation:
-          de: "Ein Testfall ist eine Ausgangslage, mit der du ein Programm ausprobierst, zusammen mit dem, was herauskommen soll. Bei Kiko: ein Spielfeld und „Kiko kommt ins Ziel“."
-          en: "A test case is a starting situation you try a program with, together with what should come out. For Kiko: a board and “Kiko reaches the goal”."
+          de: "Ein Testfall ist eine Ausgangslage, mit der du ein Programm ausprobierst, zusammen mit dem, was herauskommen soll, vorher aufgeschrieben. Bei Kiko: ein Spielfeld und „Kiko kommt ins Ziel“."
+          en: "A test case is a starting situation you try a program with, together with what should come out, written down beforehand. For Kiko: a board and “Kiko reaches the goal”."
       - type: definition
         term:
           de: Grenzfall
@@ -156,11 +156,11 @@ blocks:
           - type: text
             text:
               de: >-
-                Ein Test, der klappt, beweist nicht, dass das Programm immer klappt. Ein Test, der scheitert, zeigt dir
-                genau, wo du suchen musst.
+                Ein Test, der klappt, beweist nicht, dass das Programm immer klappt. Ein Test, der scheitert, zeigt dir,
+                dass es einen Fehler gibt, und in welchem Fall.
               en: >-
-                A test that works doesn't prove the program always works. A test that fails shows you exactly where to
-                look.
+                A test that works doesn't prove the program always works. A test that fails shows you that there is a
+                mistake, and in which case.
   - type: section
     id: ausprobieren
     title:

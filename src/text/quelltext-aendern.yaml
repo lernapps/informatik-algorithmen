@@ -49,19 +49,19 @@ blocks:
             licence: CC-BY-4.0
         options:
           - text:
-              de: Sie erklären Menschen, wozu der Code da ist. Kiko überspringt sie.
-              en: They explain to people what the code is for. Kiko skips them.
+              de: Sie erklären Menschen, wozu der Code da ist. Python überspringt sie.
+              en: They explain to people what the code is for. Python skips them.
             correct: true
             info:
-              de: "Alles ab # bis zum Zeilenende ist für Menschen, nicht für Kiko."
-              en: "Everything from # to the end of the line is for people, not for Kiko."
+              de: "Alles ab # bis zum Zeilenende ist für Menschen. Python überspringt es."
+              en: "Everything from # to the end of the line is for people. Python skips it."
           - text:
               de: Kiko führt sie als Befehle aus.
               en: Kiko carries them out as commands.
             correct: false
             info:
-              de: „an der Wand abbiegen“ ist kein Befehl, den Kiko kennt. Die Zeile wird übersprungen.
-              en: “turn at the wall” is not a command Kiko knows. The line is skipped.
+              de: "Wegen des # überspringt Python die Zeile. Ohne # wäre „an der Wand abbiegen“ ein Fehler, denn diesen Befehl gibt es nicht."
+              en: "Because of the # Python skips the line. Without the # “turn at the wall” would be an error, because there is no such command."
           - text:
               de: Sie markieren Fehler im Programm.
               en: They mark mistakes in the program.
@@ -272,8 +272,8 @@ blocks:
         mistakes:
           - answer: 7
             message:
-              de: Zeile 3 ist auskommentiert. Kiko überspringt sie.
-              en: Line 3 is commented out. Kiko skips it.
+              de: Zeile 3 ist auskommentiert. Python überspringt sie.
+              en: Line 3 is commented out. Python skips it.
           - answer: 3
             message:
               de: Das ist die Schleife. Zeile 5 läuft danach noch einmal.
@@ -288,8 +288,8 @@ blocks:
           en: "In Selin's program Ben changes the comment “# turn at the wall” to “# turn left at the wall”. He says: “Now Kiko turns left.” Is that true?"
         answer: false
         explanation:
-          de: Kiko überspringt Kommentare. Damit er links abbiegt, muss aus „rechts()“ „links()“ werden.
-          en: Kiko skips comments. To make it turn left, “right()” has to become “left()”.
+          de: Python überspringt Kommentare. Damit Kiko links abbiegt, muss aus „rechts()“ „links()“ werden.
+          en: Python skips comments. To make Kiko turn left, “right()” has to become “left()”.
   - type: section
     id: weiter
     title:

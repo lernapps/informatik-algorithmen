@@ -90,8 +90,8 @@ blocks:
           de: Unterprogramm
           en: subroutine
         explanation:
-          de: "Ein Unterprogramm ist ein neuer Befehl, den du Kiko beibringst: ein Name und darunter die Zeilen, die er ausführen soll. In Python schreibt man „def“, im Pseudocode „BEFEHL … ENDE BEFEHL“."
-          en: "A subroutine is a new command you teach Kiko: a name and below it the lines it should carry out. In Python you write “def”, in pseudocode “COMMAND … END COMMAND”."
+          de: "Ein Unterprogramm ist ein neuer Befehl, den du Kiko beibringst: ein Name und darunter die Zeilen, die er ausführen soll. In Python heißt es Funktion und beginnt mit „def“, im Pseudocode mit „BEFEHL … ENDE BEFEHL“."
+          en: "A subroutine (also called a procedure or function) is a new command you teach Kiko: a name and below it the lines it should carry out. In Python you write “def”, in pseudocode “COMMAND … END COMMAND”."
       - type: figure
         image:
           de: images/kiko-up-struktogramm-de.svg
