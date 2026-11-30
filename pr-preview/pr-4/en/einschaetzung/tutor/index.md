@@ -66,6 +66,8 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 - no self-assessment
 - “Text-based programming” · not asked
 - “Running an algorithm” · not asked
+- “Changing source code” · not asked
+- “Testing a program” · not asked
 
 ## The tasks of this self-assessment
 

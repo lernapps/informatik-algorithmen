@@ -66,6 +66,8 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - keine Selbsteinschätzung
 - „Textbasierte Programmierung“ · nicht abgefragt
 - „Algorithmus ausführen“ · nicht abgefragt
+- „Quelltext ändern“ · nicht abgefragt
+- „Programm testen“ · nicht abgefragt
 
 ## Die Aufgaben dieser Selbsteinschätzung
 

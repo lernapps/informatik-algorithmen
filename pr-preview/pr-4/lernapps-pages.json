@@ -131,6 +131,26 @@
       "competencies": [
         "algorithmus-ausfuehren"
       ]
+    },
+    {
+      "path": "text/quelltext-aendern/",
+      "title": {
+        "de": "Quelltext ändern",
+        "en": "Changing source code"
+      },
+      "competencies": [
+        "quelltext-aendern"
+      ]
+    },
+    {
+      "path": "text/programm-testen/",
+      "title": {
+        "de": "Programm testen",
+        "en": "Testing a program"
+      },
+      "competencies": [
+        "programm-testen"
+      ]
     }
   ]
 }
