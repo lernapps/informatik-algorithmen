@@ -101,6 +101,16 @@
       "competencies": [
         "pseudocode"
       ]
+    },
+    {
+      "path": "darstellen/darstellungen-ueberfuehren/",
+      "title": {
+        "de": "Darstellungen überführen",
+        "en": "Converting representations"
+      },
+      "competencies": [
+        "darstellungen-ueberfuehren"
+      ]
     }
   ]
 }

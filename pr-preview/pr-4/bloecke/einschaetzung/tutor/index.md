@@ -59,6 +59,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - „Struktogramm“
 - „Programmablaufplan“
 - „Pseudocode“
+- „Darstellungen überführen“
 
 ## Die Aufgaben dieser Selbsteinschätzung
 

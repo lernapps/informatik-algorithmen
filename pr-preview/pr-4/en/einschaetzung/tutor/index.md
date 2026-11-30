@@ -59,6 +59,7 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 - “Structogram” · not asked
 - “Flowchart” · not asked
 - “Pseudocode” · not asked
+- “Converting representations” · not asked
 
 ## The tasks of this self-assessment
 
