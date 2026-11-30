@@ -248,33 +248,39 @@ links↔rechts, Schleife falsch geschachtelt, Parameter fest statt variabel), Vo
       as it says. Commit.
 - [x] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
       says.
-- [ ] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
+- [x] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
       and wait for the yes.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: the pull request squash-merged into
+      Creator: Inkrement 9-10 ist veröffentlicht (Mensch: „Mach Informatik fertig“), PR #4 gemergt (f5054bb), Katalog auf Klassen 7–10 (lernapps/apps#1057).
+- [x] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: the pull request squash-merged into
       `main`, the run of `Pages` watched to its end.
-- [ ] Open the address the job `deploy` printed and confirm the new content. Never use a derived address.
-- [ ] The app is listed and its entry changes (school years, summary): load skill `lernapps-listing` and write the
+- [x] Open the address the job `deploy` printed and confirm the new content. Never use a derived address.
+- [x] (skipped: Katalogeintrag auf Klassen 7–10 hat der Orchestrator gemacht (lernapps/apps#1057)) The app is listed and its entry changes (school years, summary): load skill `lernapps-listing` and write the
       changed entry. Else skip this task.
-- [ ] Fill the retrospective.
-- [ ] Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
-- [ ] The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
+- [x] Fill the retrospective.
+- [x] (skipped: Plan kommt nach Vorgabe des Orchestrators als eigener PR (nur .vibe/), nicht direkt auf main) Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
+- [x] (skipped: Katalog-PR hat der Orchestrator geöffnet (lernapps/apps#1057)) The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
       and see it to "bestanden". Else skip this task: `npx --no -- lernapps plan skip "entry unchanged"`.
-- [ ] **Checkpoint:** list. Tell the creator the result: the pull request and its result, or, when the entry did not
+- [x] **Checkpoint:** list. Tell the creator the result: the pull request and its result, or, when the entry did not
       change, that the catalog takes over the app by itself. Tick it with their reply.
-- [ ] If the plan changed since its last push, commit it on `main` and push again.
+      Creator: Katalog auf Klassen 7–10 (lernapps/apps#1057). #495 ist damit komplett.
+- [x] (skipped: Plan geht als eigener PR (nur .vibe/), nicht auf main) If the plan changed since its last push, commit it on `main` and push again.
 
 ## Retrospective
 
-<!-- At the end of Commit. Facts, short, no names. Read by review and evals. -->
-
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+Commit; Checkpoints Recherche, Plan, Musterseite und Veröffentlichen bestanden; veröffentlicht (PR #4 squash-gemergt, f5054bb), Katalog auf Klasse 7–10 (durch den Orchestrator).
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+2, beide über den Orchestrator: Musterseite `struktogramm` angenommen („die übrigen 11 Seiten folgen diesem Muster“); Veröffentlichen freigegeben. Dazwischen keine Rückfragen.
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, content guide, messages or answers, and your choice. "None" if none. -->
+- Der Block `code` kennt keinen Text je Sprache: Pseudocode und Python als Bilder mit Zeilennummern und vollständigem alt (Plan sah `code`-Blöcke vor; an app-templates gemeldet).
+- Test-Challenges (`testfall-findet-fehler`) ohne Musterlösung, im Prüfskript wie Vorhersagen behandelt (Regel nannte nur Vorhersagen).
+- Abweichungen vom Layout aus coding: Balken im Struktogramm getönt, „ja“/„nein“ außen an der Raute (nach der Lernenden-Prüfung der Musterseite).
+- Recap-Seite mit einer Übung (erlaubt bis zwei), nicht Teil der Selbsteinschätzung.
+- Tabellen in Übungen mit kurzen Spaltenköpfen und Feldern als (Spalte|Zeile), damit sie bei 360 px passen.
+- Die Reihenfolge der Optionen mischt die Seite nicht: richtige Antworten von Hand an wechselnde Stellen gesetzt (Befund der Lernenden-Prüfung, 20 Fragen in allen Kapiteln).
+- Zwei Prüfer am Ende: Fachprüfung (16 Befunde) und Lernende über die ganze App (rund 30 Befunde), alle behoben oder an coding/app-templates gemeldet (coding#26, app-templates#245).
