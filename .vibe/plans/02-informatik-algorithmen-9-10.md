@@ -8,7 +8,7 @@ phase: code
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: { checks-pass: 5 }
+failedChecks: { checks-pass: 6 }
 ---
 
 # Increment: informatik-algorithmen-9-10
@@ -219,7 +219,7 @@ links↔rechts, Schleife falsch geschachtelt, Parameter fest statt variabel), Vo
 - [x] Seite darstellen/pseudocode (pseudocode): Pseudocode als code-Block de/en, Hinweis klein schreiben erlaubt, Challenges pseudocode-1/2 (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)
 - [x] Seite darstellen/darstellungen-ueberfuehren (darstellungen-ueberfuehren): dieselbe Aufgabe in vier Ansichten, Challenges ueberfuehren-1/2 (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)
 - [x] Seite text/textbasierte-programmierung (textbasierte-programmierung): Python-Teilmenge, Challenges text-1/2, ueberfuehren-3 (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)
-- [ ] Seite text/algorithmus-ausfuehren (algorithmus-ausfuehren): Spur von Kikos Zustand, Challenges vorhersage-1/2/3 (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)
+- [x] Seite text/algorithmus-ausfuehren (algorithmus-ausfuehren): Spur von Kikos Zustand, Challenges vorhersage-1/2/3 (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)
 - [ ] Seite text/quelltext-aendern (quelltext-aendern): lesen, kommentieren, ändern, Challenges aendern-1/2 (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)
 - [ ] Seite text/programm-testen (programm-testen): Testfälle und Grenzfälle, Challenges testen-1/2 (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)
 - [ ] Recap-Seite variablen/das-brauchst-du (datentypen, rechnen-und-vergleichen, logische-verknuepfungen aus informatik-tabellen, verlinkt) (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)

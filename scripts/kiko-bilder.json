@@ -113,6 +113,27 @@
         "C": [6, 2],
         "D": [6, 3]
       }
+    },
+    "ausfuehren-einstieg": {
+      "title": "Spielfeld mit Kiko in Spalte 2, Zeile 5",
+      "map": ["#######", "#.....#", "#.....#", "#.....#", "#S....#", "#.....#", "#######"],
+      "facing": "east"
+    },
+    "ausfuehren-schleife": {
+      "title": "Spielfeld mit Kiko in Spalte 2, Zeile 2",
+      "map": ["#######", "#S....#", "#.....#", "#.....#", "#.....#", "#.....#", "#######"],
+      "facing": "east"
+    },
+    "ausfuehren-wo": {
+      "title": "Spielfeld mit Kiko und vier markierten Feldern A bis D",
+      "map": ["#######", "#.....#", "#.....#", "#S....#", "#.....#", "#.....#", "#######"],
+      "facing": "east",
+      "marks": {
+        "A": [6, 5],
+        "B": [6, 3],
+        "C": [5, 5],
+        "D": [6, 4]
+      }
     }
   },
   "programme": {
@@ -1633,6 +1654,137 @@
           {
             "s": "cmd",
             "name": "links",
+            "args": []
+          },
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          }
+        ]
+      }
+    },
+    "ausfuehren-einstieg": {
+      "als": "python",
+      "title": {
+        "de": "Jonas Programm",
+        "en": "Jona's program"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          },
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          },
+          {
+            "s": "cmd",
+            "name": "links",
+            "args": []
+          },
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          }
+        ]
+      }
+    },
+    "ausfuehren-schleife": {
+      "als": "python",
+      "title": {
+        "de": "Ein Programm mit Schleife",
+        "en": "A program with a loop"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 2
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              },
+              {
+                "s": "cmd",
+                "name": "rechts",
+                "args": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ausfuehren-fehler": {
+      "als": "python",
+      "title": {
+        "de": "Das Programm zu Jonas Tabelle",
+        "en": "The program for Jona's table"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          },
+          {
+            "s": "cmd",
+            "name": "rechts",
+            "args": []
+          },
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          },
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          }
+        ]
+      }
+    },
+    "ausfuehren-wo": {
+      "als": "python",
+      "title": {
+        "de": "Ein Programm mit Sensor",
+        "en": "A program with a sensor"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "while",
+            "cond": {
+              "e": "not",
+              "a": {
+                "e": "sense",
+                "name": "wand-voraus",
+                "args": []
+              }
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              }
+            ]
+          },
+          {
+            "s": "cmd",
+            "name": "rechts",
             "args": []
           },
           {

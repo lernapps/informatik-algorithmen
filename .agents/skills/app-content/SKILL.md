@@ -72,7 +72,12 @@ Kapitel 4 `text` · Von Blöcken zu Text (9-10, Klasse 9b)
   `src/text/textbasierte-programmierung.yaml` · Tabelle Block → Python · Übungen `woran-erkennt-python`,
   `fehler-zeile`, `einrueckung-zaehlen`, `block-zu-python`, `klammern-beim-sensor` · Challenges `kiko-text-1`,
   `kiko-text-2` (Turtle), `kiko-ueberfuehren-3` (Struktogramm → Python)
-- `algorithmus-ausfuehren`, `quelltext-aendern`, `programm-testen`: folgen (Plan 02).
+- `algorithmus-ausfuehren` · „Ich kann einen Algorithmus von Hand ausführen und vorhersagen, was er tut.“ ·
+  `src/text/algorithmus-ausfuehren.yaml` · Ablaufverfolgung als `table` (Spalten Schritt, Programmzeile, Feld (Spalte,
+  Zeile), Blick im Bild; Startzeile „0 / Start“) · Übungen `naechste-tabellenzeile`, `fehler-in-der-tabelle`,
+  `wo-nach-trace`, `tabellenzeilen-zaehlen`, `drehen-aendert-feld` · Challenges `kiko-vorhersage-1`, `-2`, `-3`
+  (Vorhersage; nicht verwechseln mit `kiko-vorhersage-sequenz/-schleife/-solange` aus Kapitel 1–2)
+- `quelltext-aendern`, `programm-testen`: folgen (Plan 02).
 
 Kapitel 5 `variablen` (9-10): folgt (Plan 02); Kapitel 5 beginnt mit der Recap-Seite
 `das-brauchst-du` für `informatik/datentypen`, `informatik/rechnen-und-vergleichen`, `informatik/logische-verknuepfungen`
@@ -304,3 +309,4 @@ Kapitel 1–4: keine Recap-Seite und kein `ahead`; jede Voraussetzung liegt im S
 - Ein Wert mit „: “ (Doppelpunkt und Leerzeichen) steht in Anführungszeichen, sonst bricht das YAML.
 - Die Werkstatt meldet fehlende Klammern als Fehler („Hinter wand_voraus fehlen die Klammern“), echtes Python nicht:
   Eine Aufgabe zu Python-Fallen sagt, ob sie die Werkstatt oder echtes Python meint.
+- Jede Zelle einer Tabelle braucht beide Sprachen, auch Zahlen: `{ de: "3", en: "3" }`.
