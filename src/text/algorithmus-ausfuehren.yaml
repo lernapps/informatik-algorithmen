@@ -61,11 +61,11 @@ blocks:
             licence: CC-BY-4.0
           - type: table
             caption:
-              de: "Jonas Tabelle. Zeile: Programmzeile; Feld: (Spalte|Zeile) auf dem Spielfeld; Blick: im Bild"
+              de: "Jonas Tabelle. Feld: (Spalte|Zeile) auf dem Spielfeld; Blick: im Bild"
               en: "Jona's table. No.: step; square: (column|row); facing: on the board"
             header:
               - { de: Nr., en: No. }
-              - { de: Zeile, en: Line }
+              - { de: "Pro­gramm­zeile", en: Line }
               - { de: Feld, en: Square }
               - { de: Blick, en: Facing }
             rows:
@@ -87,13 +87,6 @@ blocks:
                 - { de: "?", en: "?" }
         options:
           - text:
-              de: "(4|5), Blick nach oben"
-              en: "(4|5), facing up"
-            correct: true
-            info:
-              de: Kiko dreht sich auf der Stelle. Wer nach rechts schaut und sich links dreht, schaut nach oben.
-              en: Kiko turns on the spot. Facing right and turning left, it faces up.
-          - text:
               de: "(4|4), Blick nach oben"
               en: "(4|4), facing up"
             correct: false
@@ -114,6 +107,13 @@ blocks:
             info:
               de: Zeile 3 ist kein „vorwaerts()“, sondern eine Drehung.
               en: Line 3 is not “forward()” but a turn.
+          - text:
+              de: "(4|5), Blick nach oben"
+              en: "(4|5), facing up"
+            correct: true
+            info:
+              de: Kiko dreht sich auf der Stelle. Wer nach rechts schaut und sich links dreht, schaut nach oben.
+              en: Kiko turns on the spot. Facing right and turning left, it faces up.
         explanation:
           de: Nach jeder Programmzeile schreibt Jona auf, wo Kiko steht und wohin er schaut.
           en: After each command Jona writes down where Kiko is and which way it faces.
@@ -267,11 +267,11 @@ blocks:
             licence: CC-BY-4.0
           - type: table
             caption:
-              de: "Jonas Ablaufverfolgung. Zeile: Programmzeile; Feld: (Spalte|Zeile) auf dem Spielfeld"
+              de: "Jonas Ablaufverfolgung. Feld: (Spalte|Zeile) auf dem Spielfeld"
               en: "Jona's trace table. Line: program line; square: (column|row) on the board"
             header:
               - { de: Nr., en: No. }
-              - { de: Zeile, en: Line }
+              - { de: "Pro­gramm­zeile", en: Line }
               - { de: Feld, en: Square }
               - { de: Blick, en: Facing }
             rows:
@@ -415,8 +415,6 @@ blocks:
       - type: text
         text:
           de: >-
-            Du kannst jetzt ein Programm von Hand ausführen. **Selin** schreibt: „Ich hab ein Programm von letztem Jahr
-            gefunden. Es tut fast, was wir brauchen.“ Wie man fremden Quelltext liest und ändert, lernst du als Nächstes.
+            Du kannst jetzt ein Programm von Hand ausführen. Als Nächstes liest und änderst du Quelltext, den jemand anders geschrieben hat.
           en: >-
-            You can now run a program by hand. **Selin** writes: “I found a program from last year. It does almost what we
-            need.” How to read and change other people's source code comes next.
+            You can now run a program by hand. Next you read and change source code that someone else wrote.

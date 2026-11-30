@@ -16,7 +16,7 @@ blocks:
       - type: text
         text:
           de: |-
-            Im Chat der 9b. Frau Berg ist Klassenlehrerin und unterrichtet Informatik.
+            Im Chat der 9b, der 7b von früher, jetzt alle 14. Frau Berg ist ihre Klassen- und Informatiklehrerin.
 
             **Frau Berg:** Am Tag der offenen Tür zeigt ihr Kiko. Plakate sollen zeigen, was seine Programme tun, ohne Blöcke.
 
@@ -26,7 +26,7 @@ blocks:
 
             Du brauchst die Blöcke aus [Programmieren mit Blöcken](/bloecke/bloecke/).
           en: |-
-            In the 9b group chat. Frau Berg is the class teacher and teaches computing.
+            In the 9b group chat, the former 7b, now all 14. Frau Berg is their class and computing teacher.
 
             **Frau Berg:** At the open day you will show Kiko. Posters should show what its programs do, without blocks.
 
@@ -71,13 +71,6 @@ blocks:
             licence: CC-BY-4.0
         options:
           - text:
-              de: Was rechts vom Balken eingerückt steht, wird wiederholt.
-              en: What is indented to the right of the bar is repeated.
-            correct: true
-            info:
-              de: „gehe vorwärts“ steckt in der Schleife, im Struktogramm rechts vom Balken.
-              en: “move forward” sits inside the loop; in the structogram it is right of the bar.
-          - text:
               de: Kiko dreht sich hier nach links.
               en: Kiko turns left here.
             correct: false
@@ -91,6 +84,13 @@ blocks:
             info:
               de: „drehe dich nach rechts“ steht nicht rechts vom Balken, kommt also einmal nach der Schleife.
               en: “turn right” is not right of the bar, so it comes once after the loop.
+          - text:
+              de: Was rechts vom Balken eingerückt steht, wird wiederholt.
+              en: What is indented to the right of the bar is repeated.
+            correct: true
+            info:
+              de: „gehe vorwärts“ steckt in der Schleife, im Struktogramm rechts vom Balken.
+              en: “move forward” sits inside the loop; in the structogram it is right of the bar.
           - text:
               de: Hier endet das Programm.
               en: The program ends here.
@@ -122,8 +122,8 @@ blocks:
           de: "Ein Struktogramm mit drei Arten von Strukturblöcken. Oben die Anweisung „gehe vorwärts“. Darunter eine Wiederholung „wiederhole 3 mal“ mit blauem Balken links. Rechts vom Balken steht eine Verzweigung: ein Kasten mit zwei Dreiecken und der Frage „Wand voraus?“, links „ja“ mit „drehe dich nach links“, rechts „nein“ mit „gehe vorwärts“."
           en: "A structogram with three kinds of structure block. At the top the instruction “move forward”. Below it a loop “repeat 3 times” with a blue bar on the left. To the right of the bar is a selection: a box with two triangles and the question “wall ahead?”, on the left “yes” with “turn left”, on the right “no” with “move forward”."
         caption:
-          de: "Die drei Strukturblöcke: Anweisung, Wiederholung, Verzweigung"
-          en: "The three kinds of structure block: instruction, loop, selection"
+          de: "Selins zweites Plakat: die drei Strukturblöcke Anweisung, Wiederholung, Verzweigung"
+          en: "Selin's second poster: the three kinds of structure block instruction, loop, selection"
         source:
           de: eigene Zeichnung nach lernapps.net/coding
           en: own drawing after lernapps.net/coding
@@ -278,7 +278,7 @@ blocks:
           - { de: "Kasten mit Balken, oben „wiederhole 2 mal“", en: "box with a bar, “repeat 2 times” at the top" }
           - { de: "rechts vom Balken: „gehe vorwärts“", en: "right of the bar: “move forward”" }
           - { de: "rechts vom Balken: „drehe dich nach rechts“", en: "right of the bar: “turn right”" }
-          - { de: "unter dem Balken: „gehe vorwärts“", en: "below the bar: “move forward”" }
+          - { de: "unter dem Kasten mit Balken: „gehe vorwärts“", en: "below the box with the bar: “move forward”" }
         explanation:
           de: Was in der Schleife steckt, steht rechts vom Balken.
           en: What is inside the loop stands right of the bar.
@@ -413,8 +413,8 @@ blocks:
       - type: text
         text:
           de: >-
-            Du kannst jetzt Struktogramme lesen und Kiko danach programmieren. **Lea** schreibt: „Ich mag Pfeile lieber. Gibt es
+            **Lea** schreibt: „Ich mag Pfeile lieber. Gibt es
             auch eine Zeichnung, bei der man einem Weg folgt?“ Ja: den Programmablaufplan, auf der nächsten Seite.
           en: >-
-            You can now read structograms and program Kiko from them. **Lea** writes: “I like arrows better. Is there a drawing where
+            **Lea** writes: “I like arrows better. Is there a drawing where
             you follow a path?” Yes: the flowchart, on the next page.

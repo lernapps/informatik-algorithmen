@@ -49,13 +49,6 @@ blocks:
             licence: CC-BY-4.0
         options:
           - text:
-              de: Kiko führt die Zeilen 2 bis 5 aus, also eine ganze Stufe.
-              en: Kiko carries out lines 2 to 5, so one whole step.
-            correct: true
-            info:
-              de: Der Aufruf „stufe()“ springt in den neuen Befehl und danach zurück zu Zeile 8.
-              en: The call “stufe()” jumps into the new command and then back to line 8.
-          - text:
               de: Kiko lernt hier den Befehl „stufe“.
               en: Kiko learns the command “stufe” here.
             correct: false
@@ -76,6 +69,13 @@ blocks:
             info:
               de: Alle eingerückten Zeilen unter „def stufe():“ gehören zum Befehl.
               en: All indented lines under “def stufe():” belong to the command.
+          - text:
+              de: Kiko führt die Zeilen 2 bis 5 aus, also eine ganze Stufe.
+              en: Kiko carries out lines 2 to 5, so one whole step.
+            correct: true
+            info:
+              de: Der Aufruf „stufe()“ springt in den neuen Befehl und danach zurück zu Zeile 8.
+              en: The call “stufe()” jumps into the new command and then back to line 8.
         explanation:
           de: "Jeder Aufruf von „stufe()“ führt alle Zeilen des neuen Befehls aus. Zwei Aufrufe: zwei Stufen."
           en: "Each call of “stufe()” carries out all lines of the new command. Two calls: two steps."
@@ -140,7 +140,7 @@ blocks:
 
             1. Öffne die [Challenge „Drei Quadrate“](https://lernapps.net/coding/app/?c=7VbNbuM2EH6VAU8JIDtOEyywurVYtIf20MLbyy5yGIkjkTBFaknKih0YyDv0uu2T7G3fJE9SDGXLcuJssfeeZJjz8_Gb0ffpQVTONxhFfp0JLUUuVnrlZp2N5Fvvao9NM7sWmYg6GhL5g5AkcvHOk4Y_OpQeI4lMkBW5eK88EYRPHXoKYpeJiGF1TMEAv-8rwpZ0qSxFIG0PdaCzEmpSESRam06W8euXcgU96Uh-Dr_qlYPgjAE57Q-WCrKkLVpJ_lDbzmFZKk-6AIlhbCKx-vrFA5oAf04vmYOkCj4NUReXOTQ6giQLH0gbsiBprBFAok8MzeEdQ_XdJBOCA-yqjLsGkJoGsLXHjuwRM9kYIimy8yN9BHs0ID32AXBPJqCVEBVZaNyaAjgLCIWOB0aU64xMORCnM4CgJUGxSc85_Ow8RIUxg97rSFxxbJCadcW-_wsyeh1VijfaMoBqmlyQcT0wnPeMsURjTungpilhQFd72owQsW0J_ZzXpXfeSN6XuGl5Y2LneecysSYftLNpR0tnK11z1FaT4WeD2or844MIIheeWsKY9rWhwMdcyXYNl0HTkchvdpkonNx8T87t85yykSITFhsOrUkxTPR1SAEv0xe7u112JlN6UjQz2q7CLCW8XuMt1zhfJURdxZlypTpWOB_5n0jfLL7ZY1j7aZeESYSIPjJz9yL_YZGJjciv-dlru-IpvV3sdiwIzpnC3Yv84wHJCwKGPzyVKu7_ObndMxi9JkleubQmJ6Il7iaovndF_h_36-POhNGNjom4EKkNPPEFD5dCTEGZKBWVK_4tCm3krDYsyc8nlO81Il_wrJS2cQCZ3OIXtFtwBVlglYzP9ejp8a9RhDO4hd-IfNJ9SsZRk2fjiNlRf8_J-AWfVs7P0mHyH608wbY_JlhXqr0BTStfjrL94yBta_IbiK6F2lE4B_egkhloK8lGkqzMtxBaLClkE308p7EX_LtyPh0mP9AxQOzdPnqsWXU-KvKXrKh7LpPPgaTm1PEyGN4eqJnrtJQ5X5HYNw3pigb6bmYNTgUdu8p31WDXEi2WKnkl72NNW1eTpQaWvD_wZrGnjm19ZOynxES63Og4GeCER0NVBKxR2xwQjHPt4CFsLWEC5QbSO3zGH7nzwbNastC1c7G7y8RaU8_WQvesAAWW6QOl82b8TrnSdvgk0qsZmtp5HVVD9mqNXmNhyF6dbDFdHa71WuI3c_l1woKO7T90acFg23lYMnfw9PjPydzo6fHzSCWWK4huuCbWHPx52RXedZHX4unxb7Hb7f4F). Kiko zeichnet Linien.
             2. Schreib „def quadrat():“ und rück die Zeilen, die das Quadrat zeichnen, darunter ein.
-            3. Ruf „quadrat()“ in einer Schleife dreimal auf, jedes Mal gefolgt von den Zeilen, die Kiko weiterschieben.
+            3. Ruf „quadrat()“ in einer Schleife dreimal auf, jedes Mal gefolgt von den Zeilen, die Kiko weiterschieben: „stift_hoch()“ hebt den Stift, „stift_runter()“ setzt ihn ab.
             4. Drück „Start“ und vergleich mit den drei grauen Quadraten.
 
             **Ohne Computer:** Denk dir einen neuen Befehl für deinen Schulweg aus, zum Beispiel „ampel()“, und schreib auf, welche Schritte dazugehören.
@@ -149,7 +149,7 @@ blocks:
 
             1. Open the [challenge “Three squares”](https://lernapps.net/coding/en/app/?c=7VbNbuM2EH6VAU8JIDtOEyywurVYtIf20MLbyy5yGIkjkTBFaknKih0YyDv0uu2T7G3fJE9SDGXLcuJssfeeZJjz8_Gb0ffpQVTONxhFfp0JLUUuVnrlZp2N5Fvvao9NM7sWmYg6GhL5g5AkcvHOk4Y_OpQeI4lMkBW5eK88EYRPHXoKYpeJiGF1TMEAv-8rwpZ0qSxFIG0PdaCzEmpSESRam06W8euXcgU96Uh-Dr_qlYPgjAE57Q-WCrKkLVpJ_lDbzmFZKk-6AIlhbCKx-vrFA5oAf04vmYOkCj4NUReXOTQ6giQLH0gbsiBprBFAok8MzeEdQ_XdJBOCA-yqjLsGkJoGsLXHjuwRM9kYIimy8yN9BHs0ID32AXBPJqCVEBVZaNyaAjgLCIWOB0aU64xMORCnM4CgJUGxSc85_Ow8RIUxg97rSFxxbJCadcW-_wsyeh1VijfaMoBqmlyQcT0wnPeMsURjTungpilhQFd72owQsW0J_ZzXpXfeSN6XuGl5Y2LneecysSYftLNpR0tnK11z1FaT4WeD2or844MIIheeWsKY9rWhwMdcyXYNl0HTkchvdpkonNx8T87t85yykSITFhsOrUkxTPR1SAEv0xe7u112JlN6UjQz2q7CLCW8XuMt1zhfJURdxZlypTpWOB_5n0jfLL7ZY1j7aZeESYSIPjJz9yL_YZGJjciv-dlru-IpvV3sdiwIzpnC3Yv84wHJCwKGPzyVKu7_ObndMxi9JkleubQmJ6Il7iaovndF_h_36-POhNGNjom4EKkNPPEFD5dCTEGZKBWVK_4tCm3krDYsyc8nlO81Il_wrJS2cQCZ3OIXtFtwBVlglYzP9ejp8a9RhDO4hd-IfNJ9SsZRk2fjiNlRf8_J-AWfVs7P0mHyH608wbY_JlhXqr0BTStfjrL94yBta_IbiK6F2lE4B_egkhloK8lGkqzMtxBaLClkE308p7EX_LtyPh0mP9AxQOzdPnqsWXU-KvKXrKh7LpPPgaTm1PEyGN4eqJnrtJQ5X5HYNw3pigb6bmYNTgUdu8p31WDXEi2WKnkl72NNW1eTpQaWvD_wZrGnjm19ZOynxES63Og4GeCER0NVBKxR2xwQjHPt4CFsLWEC5QbSO3zGH7nzwbNastC1c7G7y8RaU8_WQvesAAWW6QOl82b8TrnSdvgk0qsZmtp5HVVD9mqNXmNhyF6dbDFdHa71WuI3c_l1woKO7T90acFg23lYMnfw9PjPydzo6fHzSCWWK4huuCbWHPx52RXedZHX4unxb7Hb7f4F). Kiko draws lines.
             2. Write “def quadrat():” and indent the lines that draw the square below it.
-            3. Call “quadrat()” three times in a loop, each time followed by the lines that move Kiko on.
+            3. Call “quadrat()” three times in a loop, each time followed by the lines that move Kiko on: “pen_up()” lifts the pen, “pen_down()” puts it down.
             4. Press “Run” and compare with the three grey squares.
 
             **Without a computer:** think of a new command for your way to school, for example “traffic_light()”, and write down which steps belong to it.
@@ -246,16 +246,16 @@ blocks:
               en: own rendering after lernapps.net/coding
             licence: CC-BY-4.0
         options:
-          - text: { de: Zeile 1 bis 4, en: lines 1 to 4 }
-            correct: true
-            info:
-              de: Zeile 5 bis 8 sind genau dieselben vier Befehle. Mit einem Unterprogramm reichen zwei Aufrufe.
-              en: Lines 5 to 8 are exactly the same four commands. With a subroutine two calls are enough.
           - text: { de: Zeile 1 und 2, en: lines 1 and 2 }
             correct: false
             info:
               de: Danach folgt nicht noch einmal „vorwaerts(), links()“, sondern „vorwaerts(), rechts()“. Das Muster ist länger.
               en: What follows is not “forward(), left()” again but “forward(), right()”. The pattern is longer.
+          - text: { de: Zeile 1 bis 4, en: lines 1 to 4 }
+            correct: true
+            info:
+              de: Zeile 5 bis 8 sind genau dieselben vier Befehle. Mit einem Unterprogramm reichen zwei Aufrufe.
+              en: Lines 5 to 8 are exactly the same four commands. With a subroutine two calls are enough.
           - text: { de: nur Zeile 8, en: only line 8 }
             correct: false
             info:
@@ -287,8 +287,6 @@ blocks:
       - type: text
         text:
           de: >-
-            Du kannst jetzt Unterprogramme definieren und aufrufen. **Jona** schreibt: „Meine Gänge sind verschieden lang.
-            Kann ich Kiko beim Aufruf sagen, wie weit?“ Ja: mit einem Parameter, auf der nächsten Seite.
+            Du kannst jetzt Unterprogramme definieren und aufrufen. Als Nächstes gibst du einem Unterprogramm beim Aufruf einen Wert mit, zum Beispiel wie weit Kiko gehen soll.
           en: >-
-            You can now define and call subroutines. **Jona** writes: “My corridors have different lengths. Can I tell Kiko
-            how far when I call it?” Yes: with a parameter, on the next page.
+            You can now define and call subroutines. Next you give a subroutine a value when you call it, for example how far Kiko should go.

@@ -49,19 +49,19 @@ blocks:
             licence: CC-BY-4.0
         options:
           - text:
-              de: Sie erklären Menschen, wozu der Code da ist. Python überspringt sie.
-              en: They explain to people what the code is for. Python skips them.
-            correct: true
-            info:
-              de: "Alles ab # bis zum Zeilenende ist für Menschen. Python überspringt es."
-              en: "Everything from # to the end of the line is for people. Python skips it."
-          - text:
               de: Kiko führt sie als Befehle aus.
               en: Kiko carries them out as commands.
             correct: false
             info:
               de: "Wegen des # überspringt Python die Zeile. Ohne # wäre „an der Wand abbiegen“ ein Fehler, denn diesen Befehl gibt es nicht."
               en: "Because of the # Python skips the line. Without the # “turn at the wall” would be an error, because there is no such command."
+          - text:
+              de: Sie erklären Menschen, wozu der Code da ist. Python überspringt sie.
+              en: They explain to people what the code is for. Python skips them.
+            correct: true
+            info:
+              de: "Alles ab # bis zum Zeilenende ist für Menschen. Python überspringt es."
+              en: "Everything from # to the end of the line is for people. Python skips it."
           - text:
               de: Sie markieren Fehler im Programm.
               en: They mark mistakes in the program.
@@ -224,11 +224,6 @@ blocks:
               en: own rendering after lernapps.net/coding
             licence: CC-BY-4.0
         options:
-          - text: { de: "# bis zur Wand gehen und dann abbiegen", en: "# go up to the wall and then turn" }
-            correct: true
-            info:
-              de: Der Kommentar sagt, wozu die Zeilen da sind.
-              en: The comment says what the lines are for.
           - text: { de: "# while not wand_voraus", en: "# while not wall_ahead" }
             correct: false
             info:
@@ -239,6 +234,11 @@ blocks:
             info:
               de: Dass es eine Schleife ist, sieht man. Wozu sie da ist, sagt der Kommentar nicht.
               en: You can see it is a loop. The comment doesn't say what it is for.
+          - text: { de: "# bis zur Wand gehen und dann abbiegen", en: "# go up to the wall and then turn" }
+            correct: true
+            info:
+              de: Der Kommentar sagt, wozu die Zeilen da sind.
+              en: The comment says what the lines are for.
           - text: { de: "# hier ist ein Fehler", en: "# there is a mistake here" }
             correct: false
             info:
@@ -250,8 +250,8 @@ blocks:
       - type: number
         id: auskommentiert-zaehlen
         text:
-          de: Wie oft geht Kiko bei diesem Programm vorwärts?
-          en: How many times does Kiko move forward with this program?
+          de: In diesem Programm ist eine Zeile auskommentiert. Wie oft geht Kiko vorwärts?
+          en: One line of this program is commented out. How many times does Kiko move forward?
         material:
           - type: figure
             image:
@@ -284,8 +284,8 @@ blocks:
       - type: true-false
         id: kommentar-aendert-nichts
         text:
-          de: "Ben ändert in Selins Programm den Kommentar „# an der Wand abbiegen“ in „# an der Wand links abbiegen“. Er sagt: „Jetzt biegt Kiko links ab.“ Stimmt das?"
-          en: "In Selin's program Ben changes the comment “# turn at the wall” to “# turn left at the wall”. He says: “Now Kiko turns left.” Is that true?"
+          de: "Ben ändert im Programm der 9a den Kommentar „# an der Wand abbiegen“ in „# an der Wand links abbiegen“. Er sagt: „Jetzt biegt Kiko links ab.“ Stimmt das?"
+          en: "In the 9a's program Ben changes the comment “# turn at the wall” to “# turn left at the wall”. He says: “Now Kiko turns left.” Is that true?"
         answer: false
         explanation:
           de: Python überspringt Kommentare. Damit Kiko links abbiegt, muss aus „rechts()“ „links()“ werden.
@@ -299,8 +299,6 @@ blocks:
       - type: text
         text:
           de: >-
-            Du kannst jetzt fremden Quelltext lesen und ändern. **Frau Berg** schreibt: „Bevor ein Programm an den Stand
-            kommt, testen wir es.“ Wie man gut testet, lernst du als Nächstes.
+            Du kannst jetzt fremden Quelltext lesen und ändern. Als Nächstes testest du Programme, bevor sie an den Stand kommen.
           en: >-
-            You can now read and change other people's source code. **Frau Berg** writes: “Before a program goes to the
-            stand, we test it.” How to test well comes next.
+            You can now read and change other people's source code. Next you test programs before they go to the stand.

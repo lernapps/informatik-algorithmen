@@ -251,13 +251,6 @@ blocks:
             licence: CC-BY-4.0
         options:
           - text:
-              de: vorwärts, vorwärts, rechts, vorwärts, vorwärts, vorwärts
-              en: forward, forward, right, forward, forward, forward
-            correct: true
-            info:
-              de: "Richtig: 2 Felder hoch, rechts drehen, 3 Felder bis zum Ziel."
-              en: "Right: 2 squares up, turn right, 3 squares to the goal."
-          - text:
               de: vorwärts, vorwärts, links, vorwärts, vorwärts, vorwärts
               en: forward, forward, left, forward, forward, forward
             correct: false
@@ -278,6 +271,13 @@ blocks:
             info:
               de: "Die Karten stimmen, die Reihenfolge nicht: Kiko läuft gegen die Wand."
               en: "The cards are right, the order is not: Kiko walks into the wall."
+          - text:
+              de: vorwärts, vorwärts, rechts, vorwärts, vorwärts, vorwärts
+              en: forward, forward, right, forward, forward, forward
+            correct: true
+            info:
+              de: "Richtig: 2 Felder hoch, rechts drehen, 3 Felder bis zum Ziel."
+              en: "Right: 2 squares up, turn right, 3 squares to the goal."
         explanation:
           de: Erst geradeaus bis zur Kurve, dann drehen, dann weiter.
           en: First go straight to the bend, then turn, then go on to the goal.

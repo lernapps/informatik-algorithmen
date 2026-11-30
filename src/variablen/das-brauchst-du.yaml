@@ -20,7 +20,7 @@ blocks:
 
             - **Datentypen:** Ich kann die Datentypen ganze Zahl, Kommazahl, Text und Wahrheitswert unterscheiden und für eine Angabe den passenden Datentyp wählen. Bei Kiko: Die Zahl der Schritte ist eine ganze Zahl, die Antwort von „wand_voraus()“ ist ein Wahrheitswert.
             - **Rechen- und Vergleichsoperatoren:** Ich kann mit Daten in einem Programm rechnen und Werte vergleichen, zum Beispiel mit +, -, *, /, < und =. Bei Kiko: „schritte + 1“ oder „schritte < 5“; in Python vergleicht man mit ==, zum Beispiel „schritte == 5“.
-            - **Logische Verknüpfungen:** Ich kann Bedingungen mit und, oder und nicht verknüpfen und den Wahrheitswert des Ergebnisses bestimmen. Bei Kiko: „not wand_voraus()“ oder „wand_links() and wand_rechts()“.
+            - **Logische Verknüpfungen:** Ich kann Bedingungen mit und, oder und nicht verknüpfen und den Wahrheitswert des Ergebnisses bestimmen. Bei Kiko: „not wand_voraus()“, also „keine Wand voraus“.
 
             Bist du unsicher, schau dir die verlinkten Seiten an.
           en: |-
@@ -28,7 +28,7 @@ blocks:
 
             - **Data types:** I can tell apart the data types integer (whole number), real number (decimal), string (text) and Boolean (truth value) and choose the right data type for a piece of information. For Kiko: the number of steps is an integer, the answer of “wall_ahead()” is a Boolean.
             - **Arithmetic and comparison operators:** I can calculate with data in a program and compare values, for example with +, -, *, /, < and =. For Kiko: “schritte + 1” or “schritte < 5”; in Python you compare with ==, for example “schritte == 5”.
-            - **Logical operators:** I can combine conditions with and, or and not and work out the truth value of the result. For Kiko: “not wall_ahead()” or “wall_left() and wall_right()”.
+            - **Logical operators:** I can combine conditions with and, or and not and work out the truth value of the result. For Kiko: “not wall_ahead()”, meaning “no wall ahead”.
 
             If you are unsure, look at the linked pages.
       - type: single-choice
@@ -37,11 +37,6 @@ blocks:
           de: Welchen Datentyp hat die Antwort von „wand_voraus()“?
           en: What data type does the answer of “wall_ahead()” have?
         options:
-          - text: { de: Wahrheitswert, en: Boolean (truth value) }
-            correct: true
-            info:
-              de: Die Antwort ist wahr oder falsch, in Python „True“ oder „False“.
-              en: The answer is true or false, in Python “True” or “False”.
           - text: { de: ganze Zahl, en: integer (whole number) }
             correct: false
             info:
@@ -57,6 +52,11 @@ blocks:
             info:
               de: Es gibt nur zwei mögliche Antworten, keine Zahlen.
               en: There are only two possible answers, no numbers.
+          - text: { de: Wahrheitswert, en: Boolean (truth value) }
+            correct: true
+            info:
+              de: Die Antwort ist wahr oder falsch, in Python „True“ oder „False“.
+              en: The answer is true or false, in Python “True” or “False”.
         explanation:
           de: Die Abfrage „wand_voraus()“ liefert einen Wahrheitswert. Deshalb steht sie hinter „if“ oder „while“.
           en: The question “wall_ahead()” gives a truth value (a Boolean). That is why it stands after “if” or “while”.

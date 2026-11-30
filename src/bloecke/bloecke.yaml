@@ -218,11 +218,6 @@ blocks:
               en: own drawing after lernapps.net/coding
             licence: CC-BY-4.0
         options:
-          - text: { de: Block 3, en: Block 3 }
-            correct: true
-            info:
-              de: Nach zwei Schritten muss Kiko im Bild nach unten. Dafür dreht er sich nach rechts, nicht nach links.
-              en: After two steps Kiko has to go down the board. For that it turns right, not left.
           - text: { de: Block 6, en: Block 6 }
             correct: false
             info:
@@ -238,6 +233,11 @@ blocks:
             info:
               de: Bis Block 7 kommt Kiko gar nicht. Er läuft schon vorher gegen die Wand.
               en: Kiko never gets to block 7. It walks into the wall before that.
+          - text: { de: Block 3, en: Block 3 }
+            correct: true
+            info:
+              de: Nach zwei Schritten muss Kiko im Bild nach unten. Dafür dreht er sich nach rechts, nicht nach links.
+              en: After two steps Kiko has to go down the board. For that it turns right, not left.
         explanation:
           de: Geh das Programm Block für Block durch. Bei Block 3 schaut Kiko nach links gedreht im Bild nach oben, und bei Block 4 läuft er gegen die Wand.
           en: Go through the program block by block. At block 3, after turning left, Kiko faces up the board, and at block 4 it walks into the wall.

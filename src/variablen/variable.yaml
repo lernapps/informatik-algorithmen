@@ -49,13 +49,6 @@ blocks:
             licence: CC-BY-4.0
         options:
           - text:
-              de: Nimm den Wert aus „schritte“, zähl 1 dazu und leg das Ergebnis wieder in „schritte“.
-              en: Take the value from “schritte”, add 1 and put the result back into “schritte”.
-            correct: true
-            info:
-              de: Erst wird rechts gerechnet, dann links gespeichert.
-              en: First the right is worked out, then stored on the left.
-          - text:
               de: Das ist ein Fehler, weil eine Zahl nie gleich sich selbst plus 1 ist.
               en: That is a mistake, because a number is never equal to itself plus 1.
             correct: false
@@ -69,6 +62,13 @@ blocks:
             info:
               de: Den Schritt macht Zeile 3. Zeile 4 merkt sich nur die Zahl.
               en: Line 3 makes the step. Line 4 only remembers the number.
+          - text:
+              de: Nimm den Wert aus „schritte“, zähl 1 dazu und leg das Ergebnis wieder in „schritte“.
+              en: Take the value from “schritte”, add 1 and put the result back into “schritte”.
+            correct: true
+            info:
+              de: Erst wird rechts gerechnet, dann links gespeichert.
+              en: First the right is worked out, then stored on the left.
           - text:
               de: Zeile 4 prüft, ob „schritte“ größer geworden ist.
               en: Line 4 checks whether “schritte” has got bigger.
@@ -115,10 +115,10 @@ blocks:
         licence: CC-BY-4.0
       - type: table
         caption:
-          de: "Ablaufverfolgung für „schritte“ zu Jonas Programm"
-          en: "Trace table for “schritte” in Jona's program"
+          de: "Ablaufverfolgung für „schritte“: eine Zeile, sobald sich der Wert ändert"
+          en: "Trace table for “schritte”: one row whenever the value changes"
         header:
-          - { de: Schritt, en: Step }
+          - { de: Nr., en: No. }
           - { de: Programmzeile, en: Program line }
           - { de: schritte, en: schritte }
         rows:
@@ -173,7 +173,7 @@ blocks:
             **Challenge 4 und 5:**
 
             1. Öffne [„Zwei Kisten im Blick“](https://lernapps.net/coding/app/?c=jVbNbtw2EH6VAU8tIq9309ZBdXPiIihyaGADMWrDB4qaFVlR5IIcrbw2FtgHsd1LnqGn3Pwm-yTFUNof13aRk_gzM983v9StmPrQSBL5JBOmFLmoTe0PSBZoLR5MRCbIkEWR34oSRS4uOjTwyURCB6aB99aoWmQCncjFuSSljauAOg-Fv8YolpkgGeut-kkLUVaRYO6DbGMGHVqlEc4xEEJpcGM7oiGE1pVgJboKoUDTwHFhZTsFLQt0I5iM4OLxq7YZdAbBTwku0FiEd2Afv7ZTynp9rCB6mBu0CKdoNDqQDn5Yrx7SDkp5065Xdz-O4O0IzpQOaAowDv7CclBIxBLFLC2fkUuEMnBS6RKbLY0KmS5HKtIIfhrBSXj8pmpYrx7OSAZar-5y-GRqD9PHbzoQlDLC5-CrIJsGUnwG5DqSJII5hsqiUZpGcKw0ta7KB7QjCKi0Q4LGEDALJpxBuQ1mhUGWzJVGm4z96VuYBSyNIui0URrm0rYYgTT2GRx05b6vc2Rhi0lq1tOF0LqYUvLBt45A-44zgg6scRwLvk9mGlmzpiRopFtA8F3kZNwdlyVv1qv7PhPngYGNIw8olea7BDgwfJmXnBKGDaSWkWFT5D8HjBHWq7vT1q1X90PYlQzBYATf0r4zWdp0PtRR-xko38xkwDiCDzLgtLV5j3AESlrVWkkYoTOkd_wGesxA0uCtb9DRiFui88GW3BO0mHFXUBu4xzIxxxCNd6kblXdTU7HUjUHL30YaJ_LLq2UmIpcPn12L_GiciYXIJ7-MM9EZV7PweLnk1vPeFv5a5JeiQs0AZUCNB1wpFA_aRrAGlhi0T_gR6SbxkMHIIh31VSWu9jAHHrciipxVRCacbDBtDPX6tk0zgw9dwhmOJuPlMntBs0_i_6ruNAPOUFKaTQ3GF4V_Xmai8OViy1M15Q5tiIYMVUwCfDaX4b-OLK82iE-0nwfxiaEnPH4d74x8h8MyGNIiE34mcvGGLW9untAblNnHF-8H-i-H-sUkfSfwYHgP91l2l1fssbCmMZRyEwlnke_GXJIY-fTyKhNKo6p5LeY-aAxRVqnO9nbcIv1TlPqAB53I3-3qk8tw688QlCuufG0c9RlJz85H1GmSnilt0UwRTltXIk_dMCzLNig9gt_dsJ_wzB662HmlYTLON5OmM6GEMbyByXg7ST96IB18W_VDwHo_g-D5iSgW_SIZ748mg2ETIZKxdt94gco3GLf2OYXJh99C5AeC35iewfAKNTAZQxUe_3n8G8MITgwChkibp4vdkDb6fJB_O842UHv0_3B2MQzPNKxKvx2xFQ_eYsHScOaTd1PDXPjcxFfsLjmRBjuebnjN1VdIlf4D2mC3vwOHxvX_H6Y-kLbyXIQNusNtfrerww3T11Re0eJK5Ara_cC0_Rt80wY4S8zXq4cvg_x6dbfBeS9VDdT7O5MVi93txO65uf4F), dann [„Ist der Weg frei?“](https://lernapps.net/coding/app/?c=tVbNbtw2EH6VAX1JUFm2UyAHXQK3RgGjlyIOatSGD7PiSGKXIrfkaGWvIWAfZO1TniGn3Pwm-yTFUPtjN06BHronUuT8fDMfv9l7VfnQIqviJFNGq0JNzdQfMk7IWjp8pzLFhi2p4l5pUoU6jwyaAlxSDVUg80Flilw6AG4IeryD0hKGD2rIFGOc7k1dsvzVRKZkC5GpYfgUOsqgJ-dg7uV86mFKxhFcotNgImcQvYsMv6CNlMNZBxHryHIduyi2tmwILikwQSybYJgJOqfHMBMyLZxOLHYVNDghl8NJDldPnxubQW8IfMVwRcYSvAf79LmrOEvWlmqIHuaGLMFHMg05QAdv1svHtAONi269XL3N4V0OF2UTyEzAOPiT9MYAtNkklqXlt9mljDJwWDaa2l0eNUm-5AR_Dj_mcBaevpZTWC8fLxgDr5erHM4wQtpVZDUsBBGDM2XDgDamjAxzvu3Rp4Zg4m83cb3VMRUfegHGDQUCE8F56NFawVEF7xh8lZqSAdlI2yb84TuYBdKmZOgbUzYwR9tR3CPEPcK5xBBcQpFZ8HXAFkLnYurEz75zDI3vpRHkwErv36fz5KTFqVgiQ4vuDoLvo_Rgdaq1bNbLh7EBl8EwgXHsgbBs5CwF_PfEsGIK25gNRombCv5boBhhvVx97Nx6-ZCDlC9KtSH-1WEg0J6kXAxlQoARUDg9y4X7vQ9WC_n5bib0tzi5C8ZxozI1pxCNd-nVld5VppaLLc5Uca0Oxp_K1MFFnufj6uDg4Gq3ktObTFVYGlerQhFGVoO8N-_txN-Kl7kPPVLgqDIVvUVXk8pU4obKVI9OH47PR86JF3I6x2BwYmUZqGwcSZSEeEzPOFVc36uoCjERd9gKtG1lkwvbJbWQ765r95-OhyF7xVYa8Y2dlwu43UZykfYWL3PHUEdVXN8MO_eJaSoVVm9dzDH8I-SQqYnXdztAZav3N54Xbxcg-w_IMZjUaD9ThfrhOZgXmezMJZtXq3Yy_O9luxluhkxZ0xqOYisMjqo4OT4WRlHkdDFTZUPlNG641VCIWCeCPNsJ28fRIcuFSJkq3u-JJfx5XrOE4kaY2xiX4mxmhTwqHWQ6pEFw6rj3gaFrCzgfhX-cE_sx8UaU7G0GGl3SzPGFj2K11T_xyl1IsgLoYk8Bgu-cLsBUewHE1_VvFyJ5NnHrXPrzfMBZ4oXI2Kj_44xL9pJ1mp3otGi3SD7MwtPXijfyKJ4LcL5sBFmLNo2J5ulLYMCu2gE5T3INFiMnlUvuI6PT8UXa40S2NmmXexFk7CZ4VxK0PoyqGNnPYq4G6aqhXhWK6VZINcEyDfIu2N08PzJu_PNgpodoay-Ub8kd7Zq9Wx1t8_6eyXeshJZCp13Iq24cgosuwAWJ2q-Xj79v7q-Xq22cn7CcAvtx3GAt11b7aw9qGIa_AQ).
-            2. Füll die Ablaufverfolgung aus, wie die Aufgabe dort sagt. Dann drück „Start“.
+            2. Füll die Ablaufverfolgung aus, wie die Aufgabe dort sagt; „True“ heißt wahr, „False“ falsch. Dann „Start“.
           en: |-
             **In the workshop, challenge 1:**
 
@@ -194,7 +194,7 @@ blocks:
             **Challenges 4 and 5:**
 
             1. Open [“Watching two boxes”](https://lernapps.net/coding/en/app/?c=jVbNbtw2EH6VAU8tIq9309ZBdXPiIihyaGADMWrDB4qaFVlR5IIcrbw2FtgHsd1LnqGn3Pwm-yTFUNof13aRk_gzM983v9StmPrQSBL5JBOmFLmoTe0PSBZoLR5MRCbIkEWR34oSRS4uOjTwyURCB6aB99aoWmQCncjFuSSljauAOg-Fv8YolpkgGeut-kkLUVaRYO6DbGMGHVqlEc4xEEJpcGM7oiGE1pVgJboKoUDTwHFhZTsFLQt0I5iM4OLxq7YZdAbBTwku0FiEd2Afv7ZTynp9rCB6mBu0CKdoNDqQDn5Yrx7SDkp5065Xdz-O4O0IzpQOaAowDv7CclBIxBLFLC2fkUuEMnBS6RKbLY0KmS5HKtIIfhrBSXj8pmpYrx7OSAZar-5y-GRqD9PHbzoQlDLC5-CrIJsGUnwG5DqSJII5hsqiUZpGcKw0ta7KB7QjCKi0Q4LGEDALJpxBuQ1mhUGWzJVGm4z96VuYBSyNIui0URrm0rYYgTT2GRx05b6vc2Rhi0lq1tOF0LqYUvLBt45A-44zgg6scRwLvk9mGlmzpiRopFtA8F3kZNwdlyVv1qv7PhPngYGNIw8olea7BDgwfJmXnBKGDaSWkWFT5D8HjBHWq7vT1q1X90PYlQzBYATf0r4zWdp0PtRR-xko38xkwDiCDzLgtLV5j3AESlrVWkkYoTOkd_wGesxA0uCtb9DRiFui88GW3BO0mHFXUBu4xzIxxxCNd6kblXdTU7HUjUHL30YaJ_LLq2UmIpcPn12L_GiciYXIJ7-MM9EZV7PweLnk1vPeFv5a5JeiQs0AZUCNB1wpFA_aRrAGlhi0T_gR6SbxkMHIIh31VSWu9jAHHrciipxVRCacbDBtDPX6tk0zgw9dwhmOJuPlMntBs0_i_6ruNAPOUFKaTQ3GF4V_Xmai8OViy1M15Q5tiIYMVUwCfDaX4b-OLK82iE-0nwfxiaEnPH4d74x8h8MyGNIiE34mcvGGLW9untAblNnHF-8H-i-H-sUkfSfwYHgP91l2l1fssbCmMZRyEwlnke_GXJIY-fTyKhNKo6p5LeY-aAxRVqnO9nbcIv1TlPqAB53I3-3qk8tw688QlCuufG0c9RlJz85H1GmSnilt0UwRTltXIk_dMCzLNig9gt_dsJ_wzB662HmlYTLON5OmM6GEMbyByXg7ST96IB18W_VDwHo_g-D5iSgW_SIZ748mg2ETIZKxdt94gco3GLf2OYXJh99C5AeC35iewfAKNTAZQxUe_3n8G8MITgwChkibp4vdkDb6fJB_O842UHv0_3B2MQzPNKxKvx2xFQ_eYsHScOaTd1PDXPjcxFfsLjmRBjuebnjN1VdIlf4D2mC3vwOHxvX_H6Y-kLbyXIQNusNtfrerww3T11Re0eJK5Ara_cC0_Rt80wY4S8zXq4cvg_x6dbfBeS9VDdT7O5MVi93txO65uf4F), then [“Is the way clear?”](https://lernapps.net/coding/en/app/?c=tVbNbtw2EH6VAX1JUFm2UyAHXQK3RgGjlyIOatSGD7PiSGKXIrfkaGWvIWAfZO1TniGn3Pwm-yTFUPtjN06BHronUuT8fDMfv9l7VfnQIqviJFNGq0JNzdQfMk7IWjp8pzLFhi2p4l5pUoU6jwyaAlxSDVUg80Flilw6AG4IeryD0hKGD2rIFGOc7k1dsvzVRKZkC5GpYfgUOsqgJ-dg7uV86mFKxhFcotNgImcQvYsMv6CNlMNZBxHryHIduyi2tmwILikwQSybYJgJOqfHMBMyLZxOLHYVNDghl8NJDldPnxubQW8IfMVwRcYSvAf79LmrOEvWlmqIHuaGLMFHMg05QAdv1svHtAONi269XL3N4V0OF2UTyEzAOPiT9MYAtNkklqXlt9mljDJwWDaa2l0eNUm-5AR_Dj_mcBaevpZTWC8fLxgDr5erHM4wQtpVZDUsBBGDM2XDgDamjAxzvu3Rp4Zg4m83cb3VMRUfegHGDQUCE8F56NFawVEF7xh8lZqSAdlI2yb84TuYBdKmZOgbUzYwR9tR3CPEPcK5xBBcQpFZ8HXAFkLnYurEz75zDI3vpRHkwErv36fz5KTFqVgiQ4vuDoLvo_Rgdaq1bNbLh7EBl8EwgXHsgbBs5CwF_PfEsGIK25gNRombCv5boBhhvVx97Nx6-ZCDlC9KtSH-1WEg0J6kXAxlQoARUDg9y4X7vQ9WC_n5bib0tzi5C8ZxozI1pxCNd-nVld5VppaLLc5Uca0Oxp_K1MFFnufj6uDg4Gq3ktObTFVYGlerQhFGVoO8N-_txN-Kl7kPPVLgqDIVvUVXk8pU4obKVI9OH47PR86JF3I6x2BwYmUZqGwcSZSEeEzPOFVc36uoCjERd9gKtG1lkwvbJbWQ765r95-OhyF7xVYa8Y2dlwu43UZykfYWL3PHUEdVXN8MO_eJaSoVVm9dzDH8I-SQqYnXdztAZav3N54Xbxcg-w_IMZjUaD9ThfrhOZgXmezMJZtXq3Yy_O9luxluhkxZ0xqOYisMjqo4OT4WRlHkdDFTZUPlNG641VCIWCeCPNsJ28fRIcuFSJkq3u-JJfx5XrOE4kaY2xiX4mxmhTwqHWQ6pEFw6rj3gaFrCzgfhX-cE_sx8UaU7G0GGl3SzPGFj2K11T_xyl1IsgLoYk8Bgu-cLsBUewHE1_VvFyJ5NnHrXPrzfMBZ4oXI2Kj_44xL9pJ1mp3otGi3SD7MwtPXijfyKJ4LcL5sBFmLNo2J5ulLYMCu2gE5T3INFiMnlUvuI6PT8UXa40S2NmmXexFk7CZ4VxK0PoyqGNnPYq4G6aqhXhWK6VZINcEyDfIu2N08PzJu_PNgpodoay-Ub8kd7Zq9Wx1t8_6eyXeshJZCp13Iq24cgosuwAWJ2q-Xj79v7q-Xq22cn7CcAvtx3GAt11b7aw9qGIa_AQ).
-            2. Fill in the trace table as the task there says. Then press “Run”.
+            2. Fill in the trace table as the task there says; “True” means true, “False” false. Then “Run”.
   - type: section
     id: uebung
     title:
@@ -278,16 +278,16 @@ blocks:
           de: Mit welcher Python-Zeile bekommt die Variable „zahl“ den Wert 5?
           en: Which Python line gives the variable “zahl” the value 5?
         options:
-          - text: { de: "zahl = 5", en: "zahl = 5" }
-            correct: true
-            info:
-              de: Links die Kiste, rechts der Wert.
-              en: The box on the left, the value on the right.
           - text: { de: "5 = zahl", en: "5 = zahl" }
             correct: false
             info:
               de: Links vom = muss der Name der Variable stehen. Python meldet hier einen Fehler.
               en: The name of the variable must be on the left of =. Python reports an error here.
+          - text: { de: "zahl = 5", en: "zahl = 5" }
+            correct: true
+            info:
+              de: Links die Kiste, rechts der Wert.
+              en: The box on the left, the value on the right.
           - text: { de: "zahl == 5", en: "zahl == 5" }
             correct: false
             info:
@@ -319,6 +319,6 @@ blocks:
       - type: text
         text:
           de: >-
-            **Lea** schreibt: „Ich tippe für jede Treppe dieselben vier Zeilen. Kann Kiko keinen neuen Befehl lernen?“ Doch: mit einem Unterprogramm.
+            Als Nächstes bringst du Kiko neue Befehle bei, damit niemand dieselben Zeilen immer wieder tippen muss: mit Unterprogrammen.
           en: >-
-            **Lea** writes: “I type the same four lines for every staircase. Can't Kiko learn a new command?” It can: with a subroutine.
+            Next you teach Kiko new commands, so that nobody has to type the same lines again and again: with subroutines.

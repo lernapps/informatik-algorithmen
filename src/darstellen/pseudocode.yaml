@@ -16,13 +16,13 @@ blocks:
       - type: text
         text:
           de: |-
-            **Ben:** Zeichnen dauert ewig. Ich tippe Selins Struktogramm einfach ab.
+            **Ben:** Zeichnen dauert ewig. Ich tippe Selins zweites Plakat einfach ab.
 
             **Jona:** Wie willst du Kästen tippen?
 
             **Ben:** Mit Wörtern, die Anfang und Ende zeigen.
           en: |-
-            **Ben:** Drawing takes ages. I'll just type up Selin's structogram.
+            **Ben:** Drawing takes ages. I'll just type up Selin's second poster.
 
             **Jona:** How are you going to type boxes?
 
@@ -38,11 +38,11 @@ blocks:
               de: images/kiko-struktogramm-bausteine-de.svg
               en: images/kiko-struktogramm-bausteine-en.svg
             alt:
-              de: "Selins Struktogramm: oben „gehe vorwärts“. Darunter „wiederhole 3 mal“ mit blauem Balken, rechts davon die Verzweigung „Wand voraus?“ mit „drehe dich nach links“ bei ja und „gehe vorwärts“ bei nein."
-              en: "Selin's structogram: at the top “move forward”. Below it “repeat 3 times” with a blue bar, to its right the selection “wall ahead?” with “turn left” for yes and “move forward” for no."
+              de: "Selins zweites Plakat, ein Struktogramm: oben „gehe vorwärts“. Darunter „wiederhole 3 mal“ mit blauem Balken, rechts davon die Verzweigung „Wand voraus?“ mit „drehe dich nach links“ bei ja und „gehe vorwärts“ bei nein."
+              en: "Selin's second poster, a structogram: at the top “move forward”. Below it “repeat 3 times” with a blue bar, to its right the selection “wall ahead?” with “turn left” for yes and “move forward” for no."
             caption:
-              de: Selins Struktogramm
-              en: Selin's structogram
+              de: Selins zweites Plakat
+              en: Selin's second poster
             source:
               de: eigene Zeichnung nach lernapps.net/coding
               en: own drawing after lernapps.net/coding
@@ -62,13 +62,6 @@ blocks:
               en: own rendering after lernapps.net/coding
             licence: CC-BY-4.0
         options:
-          - text:
-              de: Es zeigt, wo die Wiederholung aufhört.
-              en: It shows where the loop stops.
-            correct: true
-            info:
-              de: Es ist das untere Ende des blauen Balkens im Struktogramm.
-              en: It is the bottom end of the blue bar in the structogram.
           - text:
               de: Kiko bleibt hier stehen.
               en: Kiko stops here.
@@ -90,6 +83,13 @@ blocks:
             info:
               de: Die Verzweigung endet schon eine Zeile davor, bei „ENDE WENN“.
               en: The selection already ends one line before, at “END IF”.
+          - text:
+              de: Es zeigt, wo die Wiederholung aufhört.
+              en: It shows where the loop stops.
+            correct: true
+            info:
+              de: Es ist das untere Ende des blauen Balkens im Struktogramm.
+              en: It is the bottom end of the blue bar in the structogram.
         explanation:
           de: Jede Wiederholung und jede Verzweigung hat eine Zeile mit ENDE. Was dazwischen steht und eingerückt ist, gehört dazu.
           en: Every loop and every selection has a line with END. What stands between and is indented belongs to it.
@@ -318,8 +318,6 @@ blocks:
       - type: text
         text:
           de: >-
-            Du kannst jetzt Pseudocode lesen. **Frau Berg** schreibt: „Für die Plakate brauchen wir jedes Programm in allen
-            Formen.“ Wie man von einer Form in die andere kommt, lernst du auf der nächsten Seite.
+            Du kannst jetzt Pseudocode lesen. Für die Plakate braucht die 9b jedes Programm in allen drei Formen: Auf der nächsten Seite bringst du ein Programm von einer Form in die andere.
           en: >-
-            You can now read pseudocode. **Frau Berg** writes: “For the posters we need every program in every form.” How
-            to get from one form to another you learn on the next page.
+            You can now read pseudocode. For the posters the 9b needs every program in all three forms: on the next page you bring a program from one form into another.

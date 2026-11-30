@@ -373,3 +373,11 @@ Kapitel 1–4: keine Recap-Seite und kein `ahead`; jede Voraussetzung liegt im S
   welchem Fall es einen Fehler gibt, nicht wo; Unterprogramm in Python „Funktion“; Vergleich in Python mit ==; die
   Bedingung einer solange-Schleife wird einmal öfter geprüft, als der Rumpf läuft; EN Datentypen integer, real
   number, string, Boolean; EN Schleifenbegrenzung im Bild „End of repeat“.
+- Die Seite mischt die Optionen nicht: Die richtige Antwort steht nie immer an erster Stelle (Lernenden-Prüfung 9-10:
+  22 von 35 standen vorn). Beim Schreiben die Stelle wechseln.
+- „Wie es weitergeht“ kündigt die nächste Seite kurz an und wiederholt nicht ihren Chat; jeder Chat-Einstieg steht
+  für sich.
+- Wörter der Werkstatt (Stand 28d1673): Textansicht „Dein Programm (Python)“, Testen „Mit welchem Rätsel testest
+  du?“, Stift „stift_hoch()“/„stift_runter()“, Werte „True“/„False“. Die Kinder heißen einmal auf `algorithmus`
+  (Ali, Jona, Selin, Mia, Tom, Ben, Lea); die 9b ist die 7b von früher (gesagt auf `struktogramm`).
+

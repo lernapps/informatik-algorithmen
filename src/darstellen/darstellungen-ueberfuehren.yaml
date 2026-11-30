@@ -41,8 +41,8 @@ blocks:
               de: "Struktogramm: oben „gehe vorwärts“. Darunter „wiederhole 3 mal“ mit blauem Balken, rechts davon die Verzweigung „Wand voraus?“ mit „drehe dich nach links“ bei ja und „gehe vorwärts“ bei nein."
               en: "Structogram: at the top “move forward”. Below it “repeat 3 times” with a blue bar, to its right the selection “wall ahead?” with “turn left” for yes and “move forward” for no."
             caption:
-              de: Selins Struktogramm
-              en: Selin's structogram
+              de: Selins zweites Plakat
+              en: Selin's second poster
             source:
               de: eigene Zeichnung nach lernapps.net/coding
               en: own drawing after lernapps.net/coding
@@ -77,13 +77,6 @@ blocks:
             licence: CC-BY-4.0
         options:
           - text:
-              de: "Rechts vom Balken, zwischen den Schleifenbegrenzungen, zwischen WIEDERHOLE und ENDE WIEDERHOLE."
-              en: "Right of the bar, between the loop limits, between REPEAT and END REPEAT."
-            correct: true
-            info:
-              de: In allen drei Formen ist es die Verzweigung „Wand voraus?“.
-              en: In all three forms it is the selection “wall ahead?”.
-          - text:
               de: In allen drei Formen steht es ganz unten.
               en: In all three forms it is at the very bottom.
             correct: false
@@ -97,6 +90,13 @@ blocks:
             info:
               de: Der Plan zeigt es mit Schleifenbegrenzungen, der Pseudocode mit WIEDERHOLE und ENDE WIEDERHOLE.
               en: The chart shows it with loop limits, the pseudocode with REPEAT and END REPEAT.
+          - text:
+              de: "Rechts vom Balken, zwischen den Schleifenbegrenzungen, zwischen WIEDERHOLE und ENDE WIEDERHOLE."
+              en: "Right of the bar, between the loop limits, between REPEAT and END REPEAT."
+            correct: true
+            info:
+              de: In allen drei Formen ist es die Verzweigung „Wand voraus?“.
+              en: In all three forms it is the selection “wall ahead?”.
           - text:
               de: Was nach dem Wort „Ende“ steht.
               en: What comes after the word “End”.
@@ -149,13 +149,13 @@ blocks:
           - { de: Baustein, en: Building block }
           - { de: Pseudocode, en: Pseudocode }
         rows:
-          - - { de: "An­weisung", en: instruction }
+          - - { de: Anweisung, en: instruction }
             - { de: eine Zeile, en: one line }
           - - { de: "Zähl­schleife", en: count-controlled loop }
             - { de: "WIEDERHOLE 3 MAL … ENDE WIEDERHOLE", en: "REPEAT 3 TIMES … END REPEAT" }
           - - { de: bedingte Wiederholung, en: condition-controlled loop }
             - { de: "SOLANGE … TUE … ENDE SOLANGE", en: "WHILE … DO … END WHILE" }
-          - - { de: "Ver­zweigung", en: selection }
+          - - { de: Verzweigung, en: selection }
             - { de: "WENN … DANN … SONST … ENDE WENN", en: "IF … THEN … ELSE … END IF" }
       - type: note
         title:

@@ -63,19 +63,19 @@ blocks:
             licence: CC-BY-4.0
         options:
           - text:
-              de: Damit „gehe vorwärts“ wiederholt wird, solange keine Wand voraus ist.
-              en: So that “move forward” is repeated as long as there is no wall ahead.
-            correct: true
-            info:
-              de: Der Pfeil führt zurück zur Frage. Das ist die solange-Schleife der Blöcke.
-              en: The arrow leads back to the question. That is the while loop of the blocks.
-          - text:
               de: Kiko geht ein Feld zurück.
               en: Kiko moves one square back.
             correct: false
             info:
               de: Ein Pfeil ist kein Befehl. Er zeigt nur, wo es weitergeht.
               en: An arrow is not a command. It only shows where to go next.
+          - text:
+              de: Damit „gehe vorwärts“ wiederholt wird, solange keine Wand voraus ist.
+              en: So that “move forward” is repeated as long as there is no wall ahead.
+            correct: true
+            info:
+              de: Der Pfeil führt zurück zur Frage. Das ist die solange-Schleife der Blöcke.
+              en: The arrow leads back to the question. That is the while loop of the blocks.
           - text:
               de: Das ganze Programm fängt von vorne an.
               en: The whole program starts again from the beginning.
@@ -406,8 +406,6 @@ blocks:
       - type: text
         text:
           de: >-
-            Du kannst jetzt Programmablaufpläne lesen. **Ben** schreibt: „Zeichnen dauert. Kann ich ein Programm nicht
-            einfach aufschreiben?“ Ja: als Pseudocode, auf der nächsten Seite.
+            Du kannst jetzt Programmablaufpläne lesen und zeichnen. Ben findet Zeichnen mühsam: Auf der nächsten Seite schreibt er Programme als Pseudocode.
           en: >-
-            You can now read flowcharts. **Ben** writes: “Drawing takes ages. Can't I just write a program down?” Yes: as
-            pseudocode, on the next page.
+            You can now read and draw flowcharts. Ben finds drawing tedious: on the next page he writes programs as pseudocode.
