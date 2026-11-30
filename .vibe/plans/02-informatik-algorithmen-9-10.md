@@ -227,11 +227,12 @@ links↔rechts, Schleife falsch geschachtelt, Parameter fest statt variabel), Vo
 - [x] Seite variablen/unterprogramme (unterprogramme): BEFEHL/def, aufrufen, Challenge unterprogramm-1 (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)
 - [x] Seite variablen/parameter (parameter): Parameter übergeben, Challenges parameter-1/2; Rückblick auf die App (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)
 <!-- tasks: slices (12 added): one per competency, as written in Plan -->
-- [ ] **Checkpoint:** the pattern page, after the first slice. A slice in a pattern the app already has: show it to
+- [x] **Checkpoint:** the pattern page, after the first slice. A slice in a pattern the app already has: show it to
       the creator and go on. A new pattern: load skill `lernapps-learner-check`, do its learner check, fix what it
       finds, then ask the creator whether the others may follow it, and wait.
-- [ ] Update the content guide so that it describes the app as it is now (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
+      Creator: Musterseite struktogramm ist angenommen; die übrigen 11 Seiten folgen diesem Muster. In coding gibt es tatsächlich kein „Prüfen“, gut korrigiert.
+- [x] Update the content guide so that it describes the app as it is now (`app-content-matches`).
+- [x] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every changed screen, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
 
 ## Commit

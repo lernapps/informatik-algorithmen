@@ -17,7 +17,8 @@ Werkstatt. **Programmieren findet in der Werkstatt statt.** Der Explainer erklä
   „Ich kann …“-Sätze und Reihenfolge (`requires`). Kein Land, keine Schulform: Richtstufe der Karte.
 - Orientierung: GI-Bildungsstandards Informatik Sek I (2025), doi:10.18420/rec2025_052, Abschnitt 5.2 „Algorithmen“,
   AL-1 bis AL-8 (S. 17).
-- Welle 2 (gebaut): Klasse 7-8, Kapitel 1 und 2. Später (9-10): Kapitel 3–5, siehe „Adding a chapter or round“.
+- Gebaut: Klasse 7-8 (Welle 2), Kapitel 1 und 2; Klasse 9-10 (Plan 02), Kapitel 3 `darstellen`, 4 `text`, 5
+  `variablen` mit Recap-Seite. Die Werkstatt lernapps.net/coding ist Stand 28d1673.
 
 ## Competencies
 
@@ -117,13 +118,20 @@ Kapitel 1–4: keine Recap-Seite und kein `ahead`; jede Voraussetzung liegt im S
      typischen Fehler.
   3. `ausprobieren` „Selbst ausprobieren“: nummerierte Unplugged-Anleitung (Druck-Links auf
      `https://lernapps.net/coding/karten/{de,en}/…`), dann „Mit Computer:“ und der Challenge-Link, darunter das
-     Spielfeld der Challenge als Bild. Nur, wo man etwas tut.
+     Spielfeld der Challenge als Bild. Nur, wo man etwas tut. Ab Kapitel 3 (9-10): je Challenge ein fetter Kopf
+     („**In der Werkstatt, Challenge 1:**“, dann „**Challenge 2:**“) und nummerierte Schritte: 1. Öffne die
+     [Challenge „Titel“](Link). 2.–3. was zu tun ist (bei Turtle-Challenges einmal „Hier zeichnet Kiko Linien“).
+     Letzter Schritt: wann „Start“ und woran man sieht, dass es geschafft ist (nie „Prüfen“). Am Ende „**Ohne
+     Computer:**“ mit einer Aufgabe auf Papier oder zu zweit.
   4. `uebung` „Übung“: mindestens 4 Übungen, gemischt, höchstens die Hälfte zum Ankreuzen.
   5. `weiter`: Rückblick und was als Nächstes kommt, mit der nächsten Chat-Nachricht. Die letzte Seite eines
      Kapitels blickt auf das ganze Kapitel zurück.
 - Höchstens 350 Wörter zum Lesen je Seite.
-- Geschichte: Klasse 7b (Jona, Selin, Mia, Tom, Ben, Ali, Lea; alle 12 oder 13) und Frau Berg, ihre
-  Informatiklehrerin, im Klassenchat, keine Szenenbilder. Eingeführt auf `algorithmus` (Einstieg und Rückblick). Wer
+- Geschichte Kapitel 1–2: Klasse 7b (Jona, Selin, Mia, Tom, Ben, Ali, Lea; alle 12 oder 13) und Frau Berg, ihre
+  Informatiklehrerin, im Klassenchat, keine Szenenbilder. Kapitel 3–5: dieselben Kinder als Klasse 9b (alle 14),
+  Frau Berg ist Klassenlehrerin und unterrichtet Informatik; sie bauen eine Kiko-Station für den Tag der offenen Tür
+  (Plakate in allen Darstellungsformen, Programme testen, am Stand zählen). Die erste Seite `struktogramm` stellt das
+  vor; `parameter` schließt mit Frau Bergs Rückblick auf die ganze App. Eingeführt auf `algorithmus` (Einstieg und Rückblick). Wer
   zum ersten Mal in einer Aufgabe auftaucht, heißt „Tom aus der 7b“. Erst
   steuern die Kinder sich gegenseitig mit Befehlskarten, ab Kapitel 2 übernimmt Kiko in der Werkstatt.
 
@@ -178,13 +186,11 @@ Kapitel 1–4: keine Recap-Seite und kein `ahead`; jede Voraussetzung liegt im S
   englisch “faces right on the board / up the board”. Nacktes „links/rechts“ nur für Drehungen, aus Kikos Sicht.
 - Felder auf dem Spielfeld: „Spalte 3, Zeile 2“ / “column 3, row 2” (die Nummern stehen am Rand des Bildes, die
   Wand am Rand zählt mit).
-- Pseudocode-Schlüsselwörter (für später): `wiederhole … mal`/`repeat … times`, `solange … tue`/`while … do`,
-  `wenn … dann … sonst`/`if … then … else`.
 
 - **Begriffe ab Klasse 9** (fachliche Prüfung, Plan 02): Struktogramm „nach seinen zwei Erfindern auch
-  Nassi-Shneiderman-Diagramm“ (DIN 66261 nicht im Lerntext, nur bei den Quellen), Strukturblock (Anweisung,
+  Nassi-Shneiderman-Diagramm“ (DIN-Nummern nicht im Lerntext; die Bilder folgen DIN 66261 und DIN 66001 wie coding), Strukturblock (Anweisung,
   Wiederholung, Verzweigung), **Schachtelung** (EN nesting) = Kästen ineinander, eingeführt auf `struktogramm`; EN „structogram (Nassi-Shneiderman diagram)“ beim ersten
-  Auftreten, einmal: in England kaum üblich. Programmablaufplan (PAP, auch Flussdiagramm, DIN 66001), EN flowchart.
+  Auftreten, einmal: in England kaum üblich. Programmablaufplan (PAP, auch Flussdiagramm), EN flowchart; Symbole Oval, Rechteck, Raute, Schleifenbegrenzung, Pfeil; Zählschleife mit Schleifenbegrenzung oder als Raute mit Pfeil zurück („Beides ist richtig“).
   Pseudocode mit großen Schlüsselwörtern wie coding (WIEDERHOLE n MAL … ENDE WIEDERHOLE, SOLANGE … TUE … ENDE
   SOLANGE, WENN … DANN … SONST … ENDE WENN, BEFEHL name(…) … ENDE BEFEHL), einmal: klein schreiben ist erlaubt.
   Quelltext („auch Programmcode“), Einrückung, Kommentar. Ablaufverfolgung (wie coding), einmal „(auch Trace-Tabelle
@@ -221,8 +227,24 @@ Kapitel 1–4: keine Recap-Seite und kein `ahead`; jede Voraussetzung liegt im S
   statt darunter (oder umgekehrt), ja/nein vertauscht, Bedingung umgedreht. Beispiel `welches-struktogramm`.
 - **Spur zählen** · von Hand ausführen · `generated` mit verschachtelten oder bedingten Wiederholungen, Variablen,
   Aufrufen; Fehler addiert statt multipliziert, nur ein Teil gezählt, ±1. Beispiel `verschachtelt-zaehlen`.
-- **Werkstatt-Auftrag** · bauen/übersetzen · in `ausprobieren` als nummerierte Schritte: öffnen, lesen/bauen, „Start“,
-  „Prüfen“ (Regel des Epics); jede Bauaufgabe hat eine Deutungsfrage auf der Seite.
+- **Werkstatt-Auftrag** · bauen/übersetzen · in `ausprobieren` als nummerierte Schritte: öffnen, lesen/bauen, „Start“
+  und woran man den Erfolg sieht (die Werkstatt hat keinen Knopf „Prüfen“); jede Bauaufgabe hat eine Deutungsfrage
+  auf der Seite.
+- **Zeilen ordnen** · Pseudocode schreiben/überführen · `ordering` mit Codezeilen, einschließlich der ENDE-Zeilen;
+  jede Zeile nur einmal (gleiche Zeilen wären nicht unterscheidbar). Beispiel `zeilen-ordnen`,
+  `struktogramm-zu-pseudocode`.
+- **Fehlerzeile / Zeile finden** · Quelltext lesen · `number` mit Code-Bild (Zeilennummern) als `material`: In welcher
+  Zeile steckt der Fehler, welche Zeile änderst du, in welchem Schritt der Ablaufverfolgung liegt der Fehler?
+  `mistakes` für die Nachbarzeilen. Beispiel `fehler-zeile`, `welche-zeile-aendern`, `fehler-in-der-tabelle`.
+- **Wert am Ende** · Variablen verfolgen · `number` oder `generated`: Startwert vergessen, nur ein Durchlauf, ±1,
+  Reihenfolge der Zeilen vertauscht. Beispiel `wert-am-ende`, `zwei-variablen`.
+- **Testfall wählen** · testen · `multiple-choice`: Welche Testfälle zeigen den Fehler? Falsch: der Fall, in dem es
+  zufällig klappt, und ein doppelter Testfall. Beispiel `testfaelle-waehlen`.
+- **Ablaufverfolgung** · von Hand ausführen · `table` (Schritt, Programmzeile, Feld (Spalte, Zeile), Blick im Bild,
+  je Variable eine Spalte) als `material` mit „?“ in der gesuchten Zeile oder mit einem Fehler. Beispiel
+  `naechste-tabellenzeile`.
+- Kapitel 3–5: höchstens die Hälfte der Übungen in `uebung` zum Ankreuzen (single-choice, multiple-choice,
+  true-false, matching); die andere Hälfte `number`, `generated` oder `ordering`.
 - Keine eigenen Vue-Komponenten.
 
 ## Figures
@@ -283,25 +305,29 @@ Kapitel 1–4: keine Recap-Seite und kein `ahead`; jede Voraussetzung liegt im S
   `kiko-vorhersage-solange` (bedingte-wiederholung). Auf der Seite als „Erst lesen, dann voraussagen“.
 - **Kopien aus coding** (ab Kapitel 3): `challenges/kiko-<id>.json` aus `lernapps/coding`
   `src/data/challenges/<id>.json` (Stand 28d1673), nur `id` und `back` geändert; Musterlösung aus
-  `src/data/solutions/<id>.json`; dazu 2–3 abgeleitete falsche Lösungen. Vorhersagen (auch mit Auswahl
-  `vorhersage.programme`) ohne Lösung.
+  `src/data/solutions/<id>.json`; dazu 3 abgeleitete falsche Lösungen, die sich im Verhalten unterscheiden (nicht nur
+  in der Form). Vorhersagen (auch mit Auswahl `vorhersage.programme`, Bildern `vorhersage.bilder` oder Ablaufverfolgung
+  `vorhersage.tabelle`) und Test-Aufgaben (`testfall-findet-fehler` mit `testen.auswahl`) ohne Lösung: Das Prüfskript
+  prüft ihr festes Programm selbst. 23 Kopien: struktogramm-1/2, pap-1/2, pseudocode-1/2, ueberfuehren-1/2/3,
+  text-1/2, vorhersage-1/2/3, aendern-1/2, testen-1/2, variable-1/2/3, tabelle-1/2, unterprogramm-1, parameter-1/2.
+  Hilfsschritte: Kopie anlegen, falsche Lösungen schreiben, Links mit `--links` holen und in die Seite setzen.
 - Höchstens 8 Blöcke in der Musterlösung, solange die Arbeitsfläche der Werkstatt klein ist (Orchestrator,
   Checkpoint Musterseite). `back.label` „Zurück zur Seite „<Titel>““ / “Back to the page “<title>””.
-- Die Challenge-Seite zeigt das Spielfeld der Challenge als Bild (`kiko-challenge-<name>.svg`) und erklärt einmal
-  (auf `sequenz`), dass die Werkstatt Felder kurz als (Spalte|Zeile) nennt.
+- Kapitel 1–2: Die Challenge-Seite zeigt das Spielfeld der Challenge als Bild (`kiko-challenge-<name>.svg`) und
+  erklärt einmal (auf `sequenz`), dass die Werkstatt Felder kurz als (Spalte|Zeile) nennt. Kapitel 3–5: kein
+  Spielfeldbild der Challenge, die Schritte reichen.
 - Fehlt in der Werkstatt etwas (Block, Welt, Aufgabentyp): dem Orchestrator melden, nicht selbst bauen.
 
 ## Adding a chapter or round
 
-1. Bausteine des Kapitels aus der Karte nehmen (id, „Ich kann …“, `requires`); Kapitel 3 `darstellen`
-   (struktogramm, programmablaufplan, pseudocode, darstellungen-ueberfuehren), 4 `text` (textbasierte-programmierung,
-   algorithmus-ausfuehren, quelltext-aendern, programm-testen), 5 `variablen` (Recap-Seite für
-   `informatik/datentypen` aus #494 am Anfang, dann variable, unterprogramme, parameter).
+1. Bausteine des Kapitels aus der Karte nehmen (id, „Ich kann …“, `requires`). Alle Bausteine des Strangs bis
+   Klasse 10, die die App übt, haben schon ihre Seite (Kapitel 1–5); ein neues Kapitel braucht neue Bausteine der
+   Karte. Voraussetzungen aus anderen Strängen kommen auf eine Recap-Seite am Kapitelanfang (wie
+   `variablen/das-brauchst-du`).
 2. Ordner `src/<kapitel>/` mit `chapter.yaml` (`title`, `summary`, `pages`), in `chapters` von `src/app.yaml`
    eintragen.
 3. Je Baustein eine Seite nach „Content structure“, mit Übungen nach „Exercise patterns“; 1 bis 3 ihrer Übungen in
-   `selfAssessment` des Kapitels aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt; dieselbe Kiko-Aufgabe in
-   allen Ansichten (Blöcke, Struktogramm nach DIN 66261, PAP, Pseudocode) nebeneinander.
+   `selfAssessment` des Kapitels aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt.
 4. Bilder in `scripts/kiko-bilder.json` eintragen, `node scripts/kiko-bilder.ts`.
 5. Challenges in `challenges/`, Links mit `node scripts/challenges.ts --links` holen.
 6. `npx vp check --fix`, `npx vp test`, `npx --no -- lernapps check`, Commit.
