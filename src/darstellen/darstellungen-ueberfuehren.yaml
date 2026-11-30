@@ -1,0 +1,378 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Darstellungen überführen
+  en: Converting representations
+description:
+  de: "Dasselbe Programm als Blöcke, Struktogramm, Programmablaufplan und Pseudocode: von einer Form in die andere."
+  en: "The same program as blocks, structogram, flowchart and pseudocode: from one form to another."
+competencies: [darstellungen-ueberfuehren]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Drei Plakate, ein Programm
+      en: Three posters, one program
+    blocks:
+      - type: text
+        text:
+          de: |-
+            **Frau Berg:** Für jedes Programm hängen wir drei Plakate auf: Struktogramm, Programmablaufplan, Pseudocode.
+
+            **Jona:** Woher weiß ich, dass alle drei dasselbe sagen?
+
+            **Selin:** Man schaut, wo in jeder Form die Schleife steht.
+          en: |-
+            **Frau Berg:** For each program we'll put up three posters: structogram, flowchart, pseudocode.
+
+            **Jona:** How do I know all three say the same thing?
+
+            **Selin:** You look at where the loop is in each form.
+      - type: single-choice
+        id: wo-steht-die-schleife
+        text:
+          de: Selin, Lea und Ben haben dasselbe Programm dargestellt. Woran siehst du in jeder Form, was 3-mal wiederholt wird?
+          en: Selin, Lea and Ben have shown the same program. How do you see in each form what is repeated 3 times?
+        material:
+          - type: figure
+            image:
+              de: images/kiko-struktogramm-bausteine-de.svg
+              en: images/kiko-struktogramm-bausteine-en.svg
+            alt:
+              de: "Struktogramm: oben „gehe vorwärts“. Darunter „wiederhole 3 mal“ mit blauem Balken, rechts davon die Verzweigung „Wand voraus?“ mit „drehe dich nach links“ bei ja und „gehe vorwärts“ bei nein."
+              en: "Structogram: at the top “move forward”. Below it “repeat 3 times” with a blue bar, to its right the selection “wall ahead?” with “turn left” for yes and “move forward” for no."
+            caption:
+              de: Selins Struktogramm
+              en: Selin's structogram
+            source:
+              de: eigene Zeichnung nach lernapps.net/coding
+              en: own drawing after lernapps.net/coding
+            licence: CC-BY-4.0
+          - type: figure
+            image:
+              de: images/kiko-pap-bausteine-de.svg
+              en: images/kiko-pap-bausteine-en.svg
+            alt:
+              de: "Programmablaufplan: Start, gehe vorwärts, Schleifenbegrenzung „wiederhole 3 mal“, Raute „Wand voraus?“ mit „drehe dich nach links“ bei ja und „gehe vorwärts“ bei nein, Schleifenbegrenzung „Ende der Wiederholung“, Ende."
+              en: "Flowchart: Start, move forward, loop limit “repeat 3 times”, diamond “wall ahead?” with “turn left” for yes and “move forward” for no, loop limit “end of loop”, End."
+            caption:
+              de: Leas Programmablaufplan
+              en: Lea's flowchart
+            source:
+              de: eigene Zeichnung nach lernapps.net/coding
+              en: own drawing after lernapps.net/coding
+            licence: CC-BY-4.0
+          - type: figure
+            image:
+              de: images/kiko-pseudocode-einstieg-de.svg
+              en: images/kiko-pseudocode-einstieg-en.svg
+            alt:
+              de: "Pseudocode mit Zeilennummern: 1 gehe vorwärts; 2 WIEDERHOLE 3 MAL; 3 eingerückt WENN Wand voraus DANN; 4 doppelt eingerückt drehe dich nach links; 5 eingerückt SONST; 6 doppelt eingerückt gehe vorwärts; 7 eingerückt ENDE WENN; 8 ENDE WIEDERHOLE"
+              en: "Pseudocode with line numbers: 1 move forward; 2 REPEAT 3 TIMES; 3 indented IF wall ahead THEN; 4 indented twice turn left; 5 indented ELSE; 6 indented twice move forward; 7 indented END IF; 8 END REPEAT"
+            caption:
+              de: Bens Pseudocode
+              en: Ben's pseudocode
+            source:
+              de: eigene Darstellung nach lernapps.net/coding
+              en: own rendering after lernapps.net/coding
+            licence: CC-BY-4.0
+        options:
+          - text:
+              de: "Rechts vom Balken, zwischen den Schleifenbegrenzungen, zwischen WIEDERHOLE und ENDE WIEDERHOLE."
+              en: "Right of the bar, between the loop limits, between REPEAT and END REPEAT."
+            correct: true
+            info:
+              de: In allen drei Formen ist es die Verzweigung „Wand voraus?“.
+              en: In all three forms it is the selection “wall ahead?”.
+          - text:
+              de: In allen drei Formen steht es ganz unten.
+              en: In all three forms it is at the very bottom.
+            correct: false
+            info:
+              de: Ganz unten steht das Ende der Wiederholung, nicht das, was wiederholt wird.
+              en: At the very bottom is the end of the loop, not what is repeated.
+          - text:
+              de: Nur das Struktogramm zeigt das, die anderen nicht.
+              en: Only the structogram shows it, the others don't.
+            correct: false
+            info:
+              de: Der Plan zeigt es mit Schleifenbegrenzungen, der Pseudocode mit WIEDERHOLE und ENDE WIEDERHOLE.
+              en: The chart shows it with loop limits, the pseudocode with REPEAT and END REPEAT.
+          - text:
+              de: Was nach dem Wort „Ende“ steht.
+              en: What comes after the word “End”.
+            correct: false
+            info:
+              de: Nach dem Ende der Wiederholung geht es weiter, aber nur einmal.
+              en: After the end of the loop the program goes on, but only once.
+        explanation:
+          de: Jede Form hat ihr eigenes Zeichen für den Anfang und das Ende einer Wiederholung.
+          en: Each form has its own sign for the start and the end of a loop.
+  - type: section
+    id: idee
+    title:
+      de: Dieselben Bausteine, andere Zeichen
+      en: The same building blocks, different signs
+    blocks:
+      - type: definition
+        term:
+          de: Darstellungsform
+          en: representation
+        explanation:
+          de: "Eine Darstellungsform ist eine Art, einen Algorithmus aufzuschreiben, zum Beispiel als Struktogramm. Überführen heißt: in eine andere Form bringen, ohne Reihenfolge, Schachtelung oder Bedingungen zu ändern."
+          en: "A representation is one way of writing down an algorithm, for example as a structogram. Converting means putting it into another form without changing the order, the nesting or the conditions."
+      - type: table
+        caption:
+          de: Jeder Baustein in jeder Darstellungsform
+          en: Each building block in each representation
+        header:
+          - { de: Baustein, en: Building block }
+          - { de: Struktogramm, en: Structogram }
+          - { de: Programmablaufplan, en: Flowchart }
+          - { de: Pseudocode, en: Pseudocode }
+        rows:
+          - - { de: Anweisung, en: instruction }
+            - { de: Kasten, en: box }
+            - { de: Rechteck, en: rectangle }
+            - { de: eine Zeile, en: one line }
+          - - { de: Zählschleife, en: count-controlled loop }
+            - { de: "Balken, oben „wiederhole 3 mal“", en: "bar, “repeat 3 times” at the top" }
+            - { de: zwei Schleifenbegrenzungen, en: two loop limits }
+            - { de: "WIEDERHOLE 3 MAL … ENDE WIEDERHOLE", en: "REPEAT 3 TIMES … END REPEAT" }
+          - - { de: bedingte Wiederholung, en: condition-controlled loop }
+            - { de: "Balken, oben „solange …“", en: "bar, “while …” at the top" }
+            - { de: Raute mit Pfeil zurück, en: diamond with an arrow back }
+            - { de: "SOLANGE … TUE … ENDE SOLANGE", en: "WHILE … DO … END WHILE" }
+          - - { de: Verzweigung, en: selection }
+            - { de: Kasten mit zwei Dreiecken, en: box with two triangles }
+            - { de: "Raute, Wege für ja und nein", en: "diamond, paths for yes and no" }
+            - { de: "WENN … DANN … SONST … ENDE WENN", en: "IF … THEN … ELSE … END IF" }
+      - type: note
+        title:
+          de: Merke
+          en: Remember
+        blocks:
+          - type: text
+            text:
+              de: >-
+                Überführe Baustein für Baustein, von oben nach unten. Was in einer Form innen steht, steht in der anderen
+                auch innen. Ein Programmablaufplan, dessen Pfeile kreuz und quer springen, passt in keine andere Form:
+                Zeichne Pläne nur aus diesen Bausteinen.
+              en: >-
+                Convert block by block, from top to bottom. What is inside in one form is inside in the other too. A
+                flowchart whose arrows jump all over the place fits no other form: draw charts only from these building
+                blocks.
+  - type: section
+    id: ausprobieren
+    title:
+      de: Selbst ausprobieren
+      en: Try it yourself
+    blocks:
+      - type: text
+        text:
+          de: |-
+            **In der Werkstatt, Challenge 1:**
+
+            1. Öffne die [Challenge „Vom Struktogramm zum Programmablaufplan“](https://lernapps.net/coding/app/?c=5VbNbtw4DH4Vgrk605-9-RJ0GxQo9lI0iwZokQNt05ZgmZqV5LhJMcA8SNrTPkZueZN5kgXl-UvQBbqHHor1xZJFUuRH8jO_YOvDQAnLFwXaBkvsbe9PR644tCObwHL6AgtMNjnG8gs2jCV-8ANcpDD2yXeBhgFuxwHehXlDlaOxXToSLJAFS3wT_AAxhbGe5SF5aJ2fakMh4arARLHfGz-nGNlVvDcIPYnAQALXHGJtLDcs0FCIiZ1jWcC5Zfjgg6OOwcYEbOWRfwu4ZFcbDt9xEiJ1CToWGqHZXn0G5yy9XkFSwqsxwmb9bdJ7g_GON-s7mDioF3aAd2rkdmILF7VxbFuWirvAcjtKx1IAzfrRO5IuK7MVhvc0JobBZnd5gEvu4HYMD_d1v4DLh7-NA2tEtQtoFIEmn6mpi0QhbdZ3Jfxhew_tw70JSb0_YNZw2ENCY1zscvGnYYg0MCxnSahJoGKIxk8CVqCxbcuBJcFEN3EBqpB4WDpKCi7QcSYXcGlsbQ7ZhEg3Efgz1cndQNpedgbveeCh4lDqFfo5SxewWd8FXjKlzforVFz7gSOkyYPzfgnODjbFAkgalZyMVfAPggSNpcFLA5NNBkhdhooUwNfG-8hgU6HXCSwDR03D3ftRNuuvW-TCKDG7s0PDt3m7C3ih1Tn54Botz3Sz1AJ1VN0EK8lggVqR1ktun9pLazsVHGiJ5Sc8mR8s8ORisVgs8kqfw-rjfnVyglcFtlRb6bBEpphwpb3hvav8Z7V37cNEHFLEAp2VXt-Ba5M_HMoTC9zWGhYotjZJj0ma02sfaIx6T9QKml21guWnLxixxDkVud0Hjnqs8co4aKTkRsby5arAyjc3e52cFMzRN3sNr0Zot40sMftCg26PXSmQQhex_HS1emq4HpqDznHoe42rVfEd0T0iR3JXK0VMi0l9iomXEcuXz58rvhxTFiuwNlz3cYu04RCpYwXLWMkiW4J6-4T8YmIzNzFscT_dMUFuKA5wSM7-aAFvt9wx6zd2RwkNR0OugtvJxlprV4mmYquv71LMvrnfzr11TLUEOUFzP8VE0kSwEm3DWXTOeD5dwIV_1J15tWuwrWrFaWKehZ60qfbKFqF34eG-BRprU8DklbGawNlYbUCoNjAnSbkwR1_ugNoDp7yoH94EZTCvy4ZU9WwX7CsXPeSUwWQ4sDZ3GoNAsJ3JfGJjeRxr9jUThe7-Gjkm66UAH4DaxAFsOsPVVYHXlicssXKe614L93omUq0dkpg7qsR4VANY4JZBhv9TU62K4055hM6SlkegcHbgV4blx0HJsv811N9-VVr9SVn9sdh-amjZPNV5MB2D28-nz6zMM7PtT8l1PthkBpZnh4F0v8zs_GiYfrZjr3-z8uOG9JdGFR8c-zgPjzpEwgXbpIz47fzYAjzcqwUdF1k267udM79T3etQnich5dvN-u61l2sOyUqnP4nAkSWREmbcrL_iarX6Bw).
+            2. Such im Struktogramm jede Wiederholung. Aus „wiederhole“ werden zwei Schleifenbegrenzungen, aus „solange“ eine Raute mit Pfeil zurück.
+            3. Prüf in jedem Plan, ob „drehe dich nach rechts“ innen oder außen steht.
+            4. Wähl einen Plan und drück „Start“.
+
+            **Challenge 2:**
+
+            1. Öffne die [Challenge „Vom Pseudocode zum Struktogramm“](https://lernapps.net/coding/app/?c=1VbNaiNHEH6Vos5tWTa7ZJlLYL1JMLmEOKxhFx9a06XpZnq6RXeNZNkM6EG8OeUxfPOb6EmWmpHkceyEhCwEo4OKmeqvfrq-b-oW5zE1mrE4UegMFli7Oh61NKM0b8kmCkenqJAde8LiFg1hgR9jA79kak0soyG4aRu44NTWHKukmwYVUsACf0yxgcWjH0fInNpycMNOIetcH1A_OIKPMXldEbjMowgTuCRfWspPwkDWFUNFQbdgdM7kZ_Q9nDd_cmKyrGClM6wcGUo2eoaVS0YBuVBRergva4ZEpeUMy9jAe-1rCmAoweX-SBuqCVw-_GE9UAbdZgVGhwCmPw7bze8XrBNvN3cF_OzqCI32u7BmVJekPNn35zdLwNQsvGapeNSqCVxaV9pxuyDrdQa61iX7NbAVrEbqDaDHfgpWVrPAJVqQZjJiu2AoiJ1cZRnivEeY6bQ3fYyLCZzZGDOBYyUPAywS5Qzbzd2vbdhuvuxKM0mv8hCGxyVIhhO51lVM3si98nohN8ttkvFRuKSUXQz9tJUxzF0lXjeOvPw32gUsPt9ixgKH7PvRayjLa0EKrUzXUvuWsHjbKZxFsz6cKRuDCoNuxLUiKyF1qnLv8Oz4yXTaXXXqhaMmkaWjYSKO-iN_g_LmTXfV_xRmGQFJ9RqLd-8UrrE4eTtVuHKhlhKnXSdDH6OfxWssPu9zHOJ5F-pduOcJHGaX8GoU6NW3zLvGcZ9rZlpkLE6nU-kRZXn6-UphaamsxcZlTJZS1lXfA-sCDwF69Th_Ikk960F7Txl-eGQ5gXuJ1y9qhvD8mSgcuHse-tkfqRstKa3ZulA9sq1nXnaifZZ2hJzA7uyY3I4hsw4mPyOoEGovu5QqT6ILIimftPUUBv0rRNsgzkVxHMGK3M5aOvLwU9LmkPhZbBY6DQmFtplRylD6mMmvC7BxJSgUVG_OdRqMRoc1GKoSkTD8SuHS0QoLnPlIZd1Te1A4uUkdsistY4GP7UGFi7T7PLz-ue3UeBiflJyffgj3RVMP-SrL_u50z9b_qYBvd3PfvIJ_n4T6L30YNHOmy35rapM_LE_HLgybnKuPtK9icmwbCsdGp8zk_chsQ0XhyYp3vBeHv0L550Ai6XpGj4l9aocN6aZNcEGOSXalD2MEeLgXhId7Qdhu7vbJvNdlLTtjr7OyPG03d2cxLCmxiGwi2U4osGYXQ95uvmDXdV8B).
+            2. Hier zeichnet Kiko Linien. Lies die Zahlen im Pseudocode genau: Sie müssen im Struktogramm gleich sein.
+            3. Was eingerückt unter WIEDERHOLE steht, gehört rechts neben den Balken.
+            4. Wähl ein Struktogramm und drück „Start“.
+
+            **Ohne Computer:** Nimm ein Programm aus Kapitel 2. Eine zeichnet das Struktogramm, einer den Programmablaufplan, eine schreibt Pseudocode. Vergleicht dann Baustein für Baustein.
+          en: |-
+            **In the workshop, challenge 1:**
+
+            1. Open the [challenge “From structogram to flowchart”](https://lernapps.net/coding/en/app/?c=5VbNbtw4DH4Vgrk605-9-RJ0GxQo9lI0iwZokQNt05ZgmZqV5LhJMcA8SNrTPkZueZN5kgXl-UvQBbqHHor1xZJFUuRH8jO_YOvDQAnLFwXaBkvsbe9PR644tCObwHL6AgtMNjnG8gs2jCV-8ANcpDD2yXeBhgFuxwHehXlDlaOxXToSLJAFS3wT_AAxhbGe5SF5aJ2fakMh4arARLHfGz-nGNlVvDcIPYnAQALXHGJtLDcs0FCIiZ1jWcC5Zfjgg6OOwcYEbOWRfwu4ZFcbDt9xEiJ1CToWGqHZXn0G5yy9XkFSwqsxwmb9bdJ7g_GON-s7mDioF3aAd2rkdmILF7VxbFuWirvAcjtKx1IAzfrRO5IuK7MVhvc0JobBZnd5gEvu4HYMD_d1v4DLh7-NA2tEtQtoFIEmn6mpi0QhbdZ3Jfxhew_tw70JSb0_YNZw2ENCY1zscvGnYYg0MCxnSahJoGKIxk8CVqCxbcuBJcFEN3EBqpB4WDpKCi7QcSYXcGlsbQ7ZhEg3Efgz1cndQNpedgbveeCh4lDqFfo5SxewWd8FXjKlzforVFz7gSOkyYPzfgnODjbFAkgalZyMVfAPggSNpcFLA5NNBkhdhooUwNfG-8hgU6HXCSwDR03D3ftRNuuvW-TCKDG7s0PDt3m7C3ih1Tn54Botz3Sz1AJ1VN0EK8lggVqR1ktun9pLazsVHGiJ5Sc8mR8s8ORisVgs8kqfw-rjfnVyglcFtlRb6bBEpphwpb3hvav8Z7V37cNEHFLEAp2VXt-Ba5M_HMoTC9zWGhYotjZJj0ma02sfaIx6T9QKml21guWnLxixxDkVud0Hjnqs8co4aKTkRsby5arAyjc3e52cFMzRN3sNr0Zot40sMftCg26PXSmQQhex_HS1emq4HpqDznHoe42rVfEd0T0iR3JXK0VMi0l9iomXEcuXz58rvhxTFiuwNlz3cYu04RCpYwXLWMkiW4J6-4T8YmIzNzFscT_dMUFuKA5wSM7-aAFvt9wx6zd2RwkNR0OugtvJxlprV4mmYquv71LMvrnfzr11TLUEOUFzP8VE0kSwEm3DWXTOeD5dwIV_1J15tWuwrWrFaWKehZ60qfbKFqF34eG-BRprU8DklbGawNlYbUCoNjAnSbkwR1_ugNoDp7yoH94EZTCvy4ZU9WwX7CsXPeSUwWQ4sDZ3GoNAsJ3JfGJjeRxr9jUThe7-Gjkm66UAH4DaxAFsOsPVVYHXlicssXKe614L93omUq0dkpg7qsR4VANY4JZBhv9TU62K4055hM6SlkegcHbgV4blx0HJsv811N9-VVr9SVn9sdh-amjZPNV5MB2D28-nz6zMM7PtT8l1PthkBpZnh4F0v8zs_GiYfrZjr3-z8uOG9JdGFR8c-zgPjzpEwgXbpIz47fzYAjzcqwUdF1k267udM79T3etQnich5dvN-u61l2sOyUqnP4nAkSWREmbcrL_iarX6Bw).
+            2. Find each loop in the structogram. “repeat” becomes two loop limits, “while” a diamond with an arrow back.
+            3. Check in each chart whether “turn right” is inside or outside.
+            4. Choose a chart and press “Run”.
+
+            **Challenge 2:**
+
+            1. Open the [challenge “From pseudocode to structogram”](https://lernapps.net/coding/en/app/?c=1VbNaiNHEH6Vos5tWTa7ZJlLYL1JMLmEOKxhFx9a06XpZnq6RXeNZNkM6EG8OeUxfPOb6EmWmpHkceyEhCwEo4OKmeqvfrq-b-oW5zE1mrE4UegMFli7Oh61NKM0b8kmCkenqJAde8LiFg1hgR9jA79kak0soyG4aRu44NTWHKukmwYVUsACf0yxgcWjH0fInNpycMNOIetcH1A_OIKPMXldEbjMowgTuCRfWspPwkDWFUNFQbdgdM7kZ_Q9nDd_cmKyrGClM6wcGUo2eoaVS0YBuVBRergva4ZEpeUMy9jAe-1rCmAoweX-SBuqCVw-_GE9UAbdZgVGhwCmPw7bze8XrBNvN3cF_OzqCI32u7BmVJekPNn35zdLwNQsvGapeNSqCVxaV9pxuyDrdQa61iX7NbAVrEbqDaDHfgpWVrPAJVqQZjJiu2AoiJ1cZRnivEeY6bQ3fYyLCZzZGDOBYyUPAywS5Qzbzd2vbdhuvuxKM0mv8hCGxyVIhhO51lVM3si98nohN8ttkvFRuKSUXQz9tJUxzF0lXjeOvPw32gUsPt9ixgKH7PvRayjLa0EKrUzXUvuWsHjbKZxFsz6cKRuDCoNuxLUiKyF1qnLv8Oz4yXTaXXXqhaMmkaWjYSKO-iN_g_LmTXfV_xRmGQFJ9RqLd-8UrrE4eTtVuHKhlhKnXSdDH6OfxWssPu9zHOJ5F-pduOcJHGaX8GoU6NW3zLvGcZ9rZlpkLE6nU-kRZXn6-UphaamsxcZlTJZS1lXfA-sCDwF69Th_Ikk960F7Txl-eGQ5gXuJ1y9qhvD8mSgcuHse-tkfqRstKa3ZulA9sq1nXnaifZZ2hJzA7uyY3I4hsw4mPyOoEGovu5QqT6ILIimftPUUBv0rRNsgzkVxHMGK3M5aOvLwU9LmkPhZbBY6DQmFtplRylD6mMmvC7BxJSgUVG_OdRqMRoc1GKoSkTD8SuHS0QoLnPlIZd1Te1A4uUkdsistY4GP7UGFi7T7PLz-ue3UeBiflJyffgj3RVMP-SrL_u50z9b_qYBvd3PfvIJ_n4T6L30YNHOmy35rapM_LE_HLgybnKuPtK9icmwbCsdGp8zk_chsQ0XhyYp3vBeHv0L550Ai6XpGj4l9aocN6aZNcEGOSXalD2MEeLgXhId7Qdhu7vbJvNdlLTtjr7OyPG03d2cxLCmxiGwi2U4osGYXQ95uvmDXdV8B).
+            2. Here Kiko draws lines. Read the numbers in the pseudocode closely: they must be the same in the structogram.
+            3. What is indented under REPEAT belongs to the right of the bar.
+            4. Choose a structogram and press “Run”.
+
+            **Without a computer:** take a program from chapter 2. One person draws the structogram, one the flowchart, one writes pseudocode. Then compare block by block.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: single-choice
+        id: pap-zu-struktogramm
+        text:
+          de: Welches Struktogramm sagt genau dasselbe wie der Programmablaufplan?
+          en: Which structogram says exactly the same as the flowchart?
+        material:
+          - type: figure
+            image:
+              de: images/kiko-pap-wo-de.svg
+              en: images/kiko-pap-wo-en.svg
+            alt:
+              de: "Ein Programmablaufplan: Start, Raute „nicht Wand voraus?“, bei „ja“ gehe vorwärts und Pfeil zurück vor die Raute. Bei „nein“ weiter zu drehe dich nach links, gehe vorwärts, gehe vorwärts, Ende."
+              en: "A flowchart: Start, diamond “not wall ahead?”, for “yes” move forward and an arrow back to just before the diamond. For “no” on to turn left, move forward, move forward, End."
+            caption:
+              de: Der Programmablaufplan
+              en: The flowchart
+            source:
+              de: eigene Zeichnung nach lernapps.net/coding
+              en: own drawing after lernapps.net/coding
+            licence: CC-BY-4.0
+          - type: figure
+            image:
+              de: images/kiko-ueberfuehren-a-de.svg
+              en: images/kiko-ueberfuehren-a-en.svg
+            alt:
+              de: "Struktogramm A: solange nicht Wand voraus, rechts vom Balken gehe vorwärts. Darunter drehe dich nach links, gehe vorwärts, gehe vorwärts."
+              en: "Structogram A: while not wall ahead, right of the bar move forward. Below it turn left, move forward, move forward."
+            caption:
+              de: Struktogramm A
+              en: Structogram A
+            source:
+              de: eigene Zeichnung nach lernapps.net/coding
+              en: own drawing after lernapps.net/coding
+            licence: CC-BY-4.0
+          - type: figure
+            image:
+              de: images/kiko-ueberfuehren-b-de.svg
+              en: images/kiko-ueberfuehren-b-en.svg
+            alt:
+              de: "Struktogramm B: solange nicht Wand voraus, rechts vom Balken gehe vorwärts und drehe dich nach links. Darunter gehe vorwärts, gehe vorwärts."
+              en: "Structogram B: while not wall ahead, right of the bar move forward and turn left. Below it move forward, move forward."
+            caption:
+              de: Struktogramm B
+              en: Structogram B
+            source:
+              de: eigene Zeichnung nach lernapps.net/coding
+              en: own drawing after lernapps.net/coding
+            licence: CC-BY-4.0
+          - type: figure
+            image:
+              de: images/kiko-ueberfuehren-c-de.svg
+              en: images/kiko-ueberfuehren-c-en.svg
+            alt:
+              de: "Struktogramm C: solange Wand voraus, rechts vom Balken gehe vorwärts. Darunter drehe dich nach links, gehe vorwärts, gehe vorwärts."
+              en: "Structogram C: while wall ahead, right of the bar move forward. Below it turn left, move forward, move forward."
+            caption:
+              de: Struktogramm C
+              en: Structogram C
+            source:
+              de: eigene Zeichnung nach lernapps.net/coding
+              en: own drawing after lernapps.net/coding
+            licence: CC-BY-4.0
+        options:
+          - text: { de: Struktogramm A, en: Structogram A }
+            correct: true
+            info:
+              de: Die Raute mit Pfeil zurück wird „solange nicht Wand voraus“, mit „gehe vorwärts“ rechts vom Balken.
+              en: The diamond with an arrow back becomes “while not wall ahead”, with “move forward” right of the bar.
+          - text: { de: Struktogramm B, en: Structogram B }
+            correct: false
+            info:
+              de: Hier steht „drehe dich nach links“ in der Schleife. Im Plan kommt es erst bei „nein“, nach der Schleife.
+              en: Here “turn left” is inside the loop. In the chart it only comes for “no”, after the loop.
+          - text: { de: Struktogramm C, en: Structogram C }
+            correct: false
+            info:
+              de: Die Bedingung ist umgedreht. Im Plan wird gegangen, solange keine Wand voraus ist.
+              en: The condition is reversed. In the chart Kiko moves as long as there is no wall ahead.
+        explanation:
+          de: Beim Überführen bleiben Reihenfolge, Schachtelung und Bedingung gleich.
+          en: When converting, the order, the nesting and the condition stay the same.
+      - type: ordering
+        id: struktogramm-zu-pseudocode
+        text:
+          de: Ben überführt das Struktogramm in Pseudocode. Bring seine Zeilen in die richtige Reihenfolge.
+          en: Ben converts the structogram into pseudocode. Put his lines in the right order.
+        material:
+          - type: figure
+            image:
+              de: images/kiko-ueberfuehren-ordnen-de.svg
+              en: images/kiko-ueberfuehren-ordnen-en.svg
+            alt:
+              de: "Struktogramm: wiederhole 2 mal. Rechts vom Balken: solange nicht Wand voraus mit gehe vorwärts rechts von seinem Balken, darunter drehe dich nach rechts."
+              en: "Structogram: repeat 2 times. Right of the bar: while not wall ahead with move forward right of its bar, below that turn right."
+            caption:
+              de: Das Struktogramm
+              en: The structogram
+            source:
+              de: eigene Zeichnung nach lernapps.net/coding
+              en: own drawing after lernapps.net/coding
+            licence: CC-BY-4.0
+        items:
+          - { de: WIEDERHOLE 2 MAL, en: REPEAT 2 TIMES }
+          - { de: SOLANGE nicht Wand voraus TUE, en: WHILE not wall ahead DO }
+          - { de: gehe vorwärts, en: move forward }
+          - { de: ENDE SOLANGE, en: END WHILE }
+          - { de: drehe dich nach rechts, en: turn right }
+          - { de: ENDE WIEDERHOLE, en: END REPEAT }
+        explanation:
+          de: Die solange-Schleife und „drehe dich nach rechts“ stehen beide in der Wiederholung. Deshalb kommt ENDE WIEDERHOLE ganz zum Schluss.
+          en: The while loop and “turn right” are both inside the repeat loop. That is why END REPEAT comes last.
+      - type: number
+        id: ende-zeilen
+        text:
+          de: Ben überführt dieses Struktogramm in Pseudocode. Wie viele Zeilen beginnen mit ENDE?
+          en: Ben converts this structogram into pseudocode. How many lines start with END?
+        material:
+          - type: figure
+            image:
+              de: images/kiko-ueberfuehren-ende-de.svg
+              en: images/kiko-ueberfuehren-ende-en.svg
+            alt:
+              de: "Struktogramm: solange nicht am Ziel, rechts vom Balken die Verzweigung „Wand voraus?“ mit drehe dich nach rechts bei ja und gehe vorwärts bei nein. Darunter wiederhole 2 mal mit drehe dich nach links."
+              en: "Structogram: while not at the goal, right of the bar the selection “wall ahead?” with turn right for yes and move forward for no. Below it repeat 2 times with turn left."
+            caption:
+              de: Das Struktogramm
+              en: The structogram
+            source:
+              de: eigene Zeichnung nach lernapps.net/coding
+              en: own drawing after lernapps.net/coding
+            licence: CC-BY-4.0
+        answer: 3
+        tolerance: 0
+        mistakes:
+          - answer: 2
+            message:
+              de: Auch die Verzweigung bekommt ein ENDE, nicht nur die zwei Schleifen.
+              en: The selection gets an END too, not just the two loops.
+          - answer: 4
+            message:
+              de: SONST hat kein eigenes ENDE. Eine Verzweigung endet einmal, mit ENDE WENN.
+              en: ELSE has no END of its own. A selection ends once, with END IF.
+        explanation:
+          de: "ENDE WENN, ENDE SOLANGE und ENDE WIEDERHOLE: Jeder Baustein mit Innenteil bekommt genau ein ENDE."
+          en: "END IF, END WHILE and END REPEAT: each building block with an inside gets exactly one END."
+      - type: true-false
+        id: verbessern-ist-nicht-ueberfuehren
+        text:
+          de: "Im Struktogramm steht dreimal „gehe vorwärts“ untereinander. Lea zeichnet dafür im Plan eine Zählschleife „wiederhole 3 mal“. Ben sagt: „Das ist eine Überführung.“ Stimmt das?"
+          en: "The structogram has “move forward” three times, one below the other. In the chart Lea draws a count-controlled loop “repeat 3 times” for it. Ben says: “That is a conversion.” Is that true?"
+        answer: false
+        explanation:
+          de: Kiko tut zwar dasselbe, aber der Aufbau ist anders. Beim Überführen bleiben die Bausteine gleich.
+          en: Kiko does the same, but the structure is different. When converting, the building blocks stay the same.
+  - type: section
+    id: weiter
+    title:
+      de: Wie es weitergeht
+      en: What comes next
+    blocks:
+      - type: text
+        text:
+          de: >-
+            Du kannst jetzt ein Programm von einer Darstellungsform in eine andere bringen. **Ben** schreibt: „Pseudocode ist
+            fast schon ein Programm. Kann Kiko so etwas direkt lesen?“ Fast: Im nächsten Kapitel schreibst du Programme als
+            Text.
+          en: >-
+            You can now bring a program from one representation into another. **Ben** writes: “Pseudocode is almost a
+            program. Can Kiko read something like that directly?” Almost: in the next chapter you write programs as text.

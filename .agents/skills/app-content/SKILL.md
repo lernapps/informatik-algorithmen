@@ -61,7 +61,10 @@ Kapitel 3 `darstellen` · Algorithmen aufschreiben (9-10, Klasse 9b)
 - `pseudocode` · „Ich kann einen Algorithmus in Pseudocode aufschreiben und Pseudocode lesen.“ ·
   `src/darstellen/pseudocode.yaml` · Übungen `ende-wiederhole`, `zeilen-ordnen`, `welcher-pseudocode`,
   `zeilen-zaehlen`, `klein-schreiben` · Challenges `kiko-pseudocode-1` (Vorhersage), `kiko-pseudocode-2` (Turtle-Welt)
-- `darstellungen-ueberfuehren`: folgt (Plan 02).
+- `darstellungen-ueberfuehren` · „Ich kann einen Algorithmus von einer Darstellungsform in eine andere überführen.“ ·
+  `src/darstellen/darstellungen-ueberfuehren.yaml` · Tabelle Baustein × Darstellungsform · Übungen
+  `wo-steht-die-schleife`, `pap-zu-struktogramm`, `struktogramm-zu-pseudocode`, `ende-zeilen`,
+  `verbessern-ist-nicht-ueberfuehren` · Challenges `kiko-ueberfuehren-1`, `kiko-ueberfuehren-2` (beide Vorhersage)
 
 Kapitel 4 `text` und Kapitel 5 `variablen` (9-10): folgen (Plan 02); Kapitel 5 beginnt mit der Recap-Seite
 `das-brauchst-du` für `informatik/datentypen`, `informatik/rechnen-und-vergleichen`, `informatik/logische-verknuepfungen`

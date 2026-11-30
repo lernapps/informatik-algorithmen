@@ -1299,6 +1299,238 @@
           }
         ]
       }
+    },
+    "ueberfuehren-a": {
+      "als": "struktogramm",
+      "title": {
+        "de": "Struktogramm A",
+        "en": "Structogram A"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "while",
+            "cond": {
+              "e": "not",
+              "a": {
+                "e": "sense",
+                "name": "wand-voraus",
+                "args": []
+              }
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              }
+            ]
+          },
+          {
+            "s": "cmd",
+            "name": "links",
+            "args": []
+          },
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          },
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          }
+        ]
+      }
+    },
+    "ueberfuehren-b": {
+      "als": "struktogramm",
+      "title": {
+        "de": "Struktogramm B",
+        "en": "Structogram B"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "while",
+            "cond": {
+              "e": "not",
+              "a": {
+                "e": "sense",
+                "name": "wand-voraus",
+                "args": []
+              }
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              },
+              {
+                "s": "cmd",
+                "name": "links",
+                "args": []
+              }
+            ]
+          },
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          },
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          }
+        ]
+      }
+    },
+    "ueberfuehren-c": {
+      "als": "struktogramm",
+      "title": {
+        "de": "Struktogramm C",
+        "en": "Structogram C"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "while",
+            "cond": {
+              "e": "sense",
+              "name": "wand-voraus",
+              "args": []
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              }
+            ]
+          },
+          {
+            "s": "cmd",
+            "name": "links",
+            "args": []
+          },
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          },
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          }
+        ]
+      }
+    },
+    "ueberfuehren-ordnen": {
+      "als": "struktogramm",
+      "title": {
+        "de": "Ein Struktogramm mit Schachtelung",
+        "en": "A structogram with nesting"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 2
+            },
+            "body": [
+              {
+                "s": "while",
+                "cond": {
+                  "e": "not",
+                  "a": {
+                    "e": "sense",
+                    "name": "wand-voraus",
+                    "args": []
+                  }
+                },
+                "body": [
+                  {
+                    "s": "cmd",
+                    "name": "vorwaerts",
+                    "args": []
+                  }
+                ]
+              },
+              {
+                "s": "cmd",
+                "name": "rechts",
+                "args": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ueberfuehren-ende": {
+      "als": "struktogramm",
+      "title": {
+        "de": "Ein Struktogramm mit drei Strukturblöcken",
+        "en": "A structogram with three kinds of block"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "while",
+            "cond": {
+              "e": "not",
+              "a": {
+                "e": "sense",
+                "name": "am-ziel",
+                "args": []
+              }
+            },
+            "body": [
+              {
+                "s": "if",
+                "cond": {
+                  "e": "sense",
+                  "name": "wand-voraus",
+                  "args": []
+                },
+                "then": [
+                  {
+                    "s": "cmd",
+                    "name": "rechts",
+                    "args": []
+                  }
+                ],
+                "else": [
+                  {
+                    "s": "cmd",
+                    "name": "vorwaerts",
+                    "args": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 2
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "links",
+                "args": []
+              }
+            ]
+          }
+        ]
+      }
     }
   }
 }
