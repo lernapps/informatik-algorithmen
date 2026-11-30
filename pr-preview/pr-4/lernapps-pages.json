@@ -111,6 +111,26 @@
       "competencies": [
         "darstellungen-ueberfuehren"
       ]
+    },
+    {
+      "path": "text/textbasierte-programmierung/",
+      "title": {
+        "de": "Textbasierte Programmierung",
+        "en": "Text-based programming"
+      },
+      "competencies": [
+        "textbasierte-programmierung"
+      ]
+    },
+    {
+      "path": "text/algorithmus-ausfuehren/",
+      "title": {
+        "de": "Algorithmus ausführen",
+        "en": "Running an algorithm"
+      },
+      "competencies": [
+        "algorithmus-ausfuehren"
+      ]
     }
   ]
 }

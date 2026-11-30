@@ -61,6 +61,12 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - „Pseudocode“
 - „Darstellungen überführen“
 
+### Kapitel „Von Blöcken zu Text“
+
+- keine Selbsteinschätzung
+- „Textbasierte Programmierung“
+- „Algorithmus ausführen“
+
 ## Die Aufgaben dieser Selbsteinschätzung
 
 - A1: Aufgabe welche-sind-algorithmen der Seite „Was ist ein Algorithmus?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

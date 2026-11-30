@@ -61,6 +61,12 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 - “Pseudocode”
 - “Converting representations”
 
+### Chapter “From blocks to text”
+
+- no self-assessment
+- “Text-based programming”
+- “Running an algorithm”
+
 ## The tasks of this self-assessment
 
 - A1: exercise welche-sind-algorithmen of the page “What is an algorithm?” (always the same task, on its page too: right may be remembered)
