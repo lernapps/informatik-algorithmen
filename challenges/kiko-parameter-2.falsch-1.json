@@ -1,0 +1,27 @@
+{
+  "main": [
+    {
+      "s": "call",
+      "name": "gang",
+      "args": [
+        {
+          "e": "num",
+          "value": 4
+        }
+      ]
+    }
+  ],
+  "procs": [
+    {
+      "name": "gang",
+      "params": ["laenge"],
+      "body": [
+        {
+          "s": "cmd",
+          "name": "vorwaerts",
+          "args": []
+        }
+      ]
+    }
+  ]
+}

@@ -101,7 +101,10 @@ Kapitel 5 `variablen` · Variablen und Unterprogramme (9-10, Klasse 9b)
   aufrufen.“ · `src/variablen/unterprogramme.yaml` · Unterprogramm = „neuer Befehl, den du Kiko beibringst“, definieren
   vs. aufrufen, Aufruf im Struktogramm mit doppelten Seitenlinien · Übungen `was-macht-aufruf`, `definition-ohne-aufruf`,
   `befehle-durch-aufrufe`, `teil-finden`, `schleife-im-unterprogramm` · Challenge `kiko-unterprogramm-1` (Turtle)
-- `parameter`: folgt (Plan 02).
+- `parameter` · „Ich kann einem Unterprogramm über Parameter Werte übergeben.“ · `src/variablen/parameter.yaml` ·
+  Parameter und „Wert beim Aufruf (Argument)“ · Übungen `was-heisst-gang-drei`, `felder-insgesamt`, `pixel-insgesamt`,
+  `parameter-oder-argument`, `aufruf-ohne-wert` · Challenges `kiko-parameter-1` (Turtle), `kiko-parameter-2` · Abschnitt
+  `weiter` „Rückblick“: Frau Berg fasst die ganze App zusammen, die Kiko-Station für den Tag der offenen Tür steht.
 
 Kapitel 1–4: keine Recap-Seite und kein `ahead`; jede Voraussetzung liegt im Strang und kommt auf einer früheren Seite.
 
