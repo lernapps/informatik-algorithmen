@@ -55,7 +55,13 @@ Kapitel 3 `darstellen` · Algorithmen aufschreiben (9-10, Klasse 9b)
 - `struktogramm` · „Ich kann einen Algorithmus als Struktogramm darstellen und ein Struktogramm lesen.“ ·
   `src/darstellen/struktogramm.yaml` · Übungen `balken-links`, `wo-nach-struktogramm`, `strukturbloecke`,
   `welches-struktogramm`, `verschachtelt-zaehlen`, `beide-seiten` · Challenges `kiko-struktogramm-1`, `kiko-struktogramm-2`
-- `programmablaufplan`, `pseudocode`, `darstellungen-ueberfuehren`: folgen (Plan 02).
+- `programmablaufplan` · „Ich kann einen Algorithmus als Programmablaufplan darstellen und einen lesen.“ ·
+  `src/darstellen/programmablaufplan.yaml` · Übungen `pfeil-zurueck`, `wo-nach-pap`, `pap-symbole`, `welcher-pap`,
+  `raute-zaehlen`, `ohne-rueckpfeil` · Challenges `kiko-pap-1` (Vorhersage, Turtle-Welt), `kiko-pap-2`
+- `pseudocode` · „Ich kann einen Algorithmus in Pseudocode aufschreiben und Pseudocode lesen.“ ·
+  `src/darstellen/pseudocode.yaml` · Übungen `ende-wiederhole`, `zeilen-ordnen`, `welcher-pseudocode`,
+  `zeilen-zaehlen`, `klein-schreiben` · Challenges `kiko-pseudocode-1` (Vorhersage), `kiko-pseudocode-2` (Turtle-Welt)
+- `darstellungen-ueberfuehren`: folgt (Plan 02).
 
 Kapitel 4 `text` und Kapitel 5 `variablen` (9-10): folgen (Plan 02); Kapitel 5 beginnt mit der Recap-Seite
 `das-brauchst-du` für `informatik/datentypen`, `informatik/rechnen-und-vergleichen`, `informatik/logische-verknuepfungen`
@@ -200,8 +206,10 @@ Kapitel 1–4: keine Recap-Seite und kein `ahead`; jede Voraussetzung liegt im S
   `scripts/diagramme.ts`, dem Layout aus coding (`src/ui/views/struktogramm.ts`, `pap.ts`, MIT). Je Sprache eine
   Datei, weil die Kästen Wörter enthalten. Der Balken einer Wiederholung ist hellblau getönt (Abweichung von coding,
   damit Lernende „den blauen Balken“ finden); „ja“/„nein“ fett in 13 px. Optionen einer Auswahl haben ihren Buchstaben in der Bildunterschrift.
-  Pseudocode und Python kommen als `code`-Block (`pseudocode()`, `python()` in `scripts/diagramme.ts` liefern den Text
-  wie in der Werkstatt).
+  Pseudocode und Python kommen als Bild: `als: pseudocode` oder `als: python` (Text aus `pseudocode()`/`python()` in
+  `scripts/diagramme.ts`, wie in der Werkstatt; eigene Zeilen, z. B. mit Fehler oder Kommentar, in `texte`), mit
+  Zeilennummern. Der Block `code` geht nicht: Er kennt nur einen Text für alle Sprachen. Das `alt` nennt jede Zeile mit
+  Nummer und Einrückstufe („3 eingerückt WENN Wand voraus DANN“).
 - Kiko, Farben und Wörter: Programmierwerkstatt lernapps.net/coding, © 2026 Oliver Jägle, CC BY 4.0.
 
 ## Sources

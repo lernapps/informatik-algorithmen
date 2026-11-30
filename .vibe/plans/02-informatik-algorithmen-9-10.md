@@ -8,7 +8,7 @@ phase: code
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: { checks-pass: 2 }
+failedChecks: { checks-pass: 3 }
 ---
 
 # Increment: informatik-algorithmen-9-10
@@ -35,6 +35,8 @@ Lernende der Klassen 9 und 10 schreiben Kikos Programme als Struktogramm, Progra
 - app-templates ^0.33.0 direkt installiert (Orchestrator, Nachtrag 6); tooling 0.20.7 bringt intern noch 0.32.3 mit.
 - Kein `scope`, wie in Version 1: kein `open-task`, keine Vorlage der Lehrkraft.
 - Diagramme (Struktogramm DIN 66261, PAP DIN 66001) als statische SVGs aus `scripts/kiko-bilder.json`, Layout nach `coding` (`src/ui/views/struktogramm.ts`, `pap.ts`); Pseudocode und Python als `code`-Block je Sprache.
+- Geändert in Code: Pseudocode und Python als Bild (`als: pseudocode` / `als: python` in `scripts/kiko-bilder.json`, Zeilen mit Nummern wie in der Werkstatt, alt mit allen Zeilen und Einrückstufen), weil der Block `code` nur einen Text für alle Sprachen kennt (an den Orchestrator gemeldet).
+- Musterseite `struktogramm` angenommen (Orchestrator, 2026-11-30): „Musterseite `struktogramm` ist angenommen; die übrigen 11 Seiten folgen diesem Muster.“
 
 ## Notes
 
@@ -214,7 +216,7 @@ links↔rechts, Schleife falsch geschachtelt, Parameter fest statt variabel), Vo
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [x] Musterseite darstellen/struktogramm (struktogramm) de/en: Struktogramm-Bilder (Layout nach coding), Challenges struktogramm-1/2 als Kopien mit back.url, Prüfskript-Kopie 5fe1448f; Übungen; Kapitel 3 und Einleitung in app.yaml (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)
 - [x] Seite darstellen/programmablaufplan (programmablaufplan): PAP-Bilder nach DIN 66001, Challenges pap-1/2 (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)
-- [ ] Seite darstellen/pseudocode (pseudocode): Pseudocode als code-Block de/en, Hinweis klein schreiben erlaubt, Challenges pseudocode-1/2 (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)
+- [x] Seite darstellen/pseudocode (pseudocode): Pseudocode als code-Block de/en, Hinweis klein schreiben erlaubt, Challenges pseudocode-1/2 (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)
 - [ ] Seite darstellen/darstellungen-ueberfuehren (darstellungen-ueberfuehren): dieselbe Aufgabe in vier Ansichten, Challenges ueberfuehren-1/2 (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)
 - [ ] Seite text/textbasierte-programmierung (textbasierte-programmierung): Python-Teilmenge, Challenges text-1/2, ueberfuehren-3 (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)
 - [ ] Seite text/algorithmus-ausfuehren (algorithmus-ausfuehren): Spur von Kikos Zustand, Challenges vorhersage-1/2/3 (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)

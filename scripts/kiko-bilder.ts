@@ -4,7 +4,9 @@
 // - Spielfelder ("felder"): Wände, Boden, Ziel mit Fahne, Kiko mit Blickrichtung, Spalten- und Zeilennummern und
 //   Marker (A–D) auf Feldern. Ohne Wörter: eine Datei für beide Sprachen (kiko-<name>.svg).
 // - Programme ("programme"): ein Programm (dieselbe Form wie in den Challenges, Programm-IR v1 der Werkstatt) als
-//   Blöcke oder als Befehlskarten, je Sprache eine Datei (kiko-<name>-de.svg, kiko-<name>-en.svg).
+//   Blöcke oder als Befehlskarten, je Sprache eine Datei (kiko-<name>-de.svg, kiko-<name>-en.svg). Mit `als`
+//   auch als Struktogramm, Programmablaufplan, Pseudocode oder Python-Text (Zeilen mit Nummern; eigene Zeilen in
+//   `texte`). Code als Bild, weil der Block `code` keinen Text je Sprache kennt.
 //
 // Aussehen, Farben und Wörter wie in der Programmierwerkstatt (https://lernapps.net/coding/, Quellcode
 // https://github.com/lernapps/coding: src/ui/worlds/labyrinth/View.vue, src/ui/worlds/Robot.vue,
@@ -15,7 +17,7 @@
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { papSvg, struktogrammSvg, type Program as DiagramProgram } from "./diagramme.ts";
+import { papSvg, pseudocode, python, struktogrammSvg, type Program as DiagramProgram } from "./diagramme.ts";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const OUT = join(ROOT, "src/images");
@@ -39,7 +41,7 @@ type Programm = {
   title: Record<Lang, string>;
   program?: Program;
   texte?: Record<Lang, string[]>;
-  als?: "karten" | "bloecke" | "struktogramm" | "pap";
+  als?: "karten" | "bloecke" | "struktogramm" | "pap" | "pseudocode" | "python";
   numbers?: boolean;
 };
 type Source = { felder?: Record<string, Feld>; programme?: Record<string, Programm> };
@@ -294,9 +296,38 @@ function diagram(kind: "struktogramm" | "pap", program: DiagramProgram, lang: La
   );
 }
 
+/** Zeilen Code mit Zeilennummern, wie die Textansicht der Werkstatt. */
+export function codeSvg(lines: readonly string[], title: string): string {
+  const LINE = 22;
+  const CHAR = 8.4;
+  const GUTTER = 36;
+  const longest = Math.max(10, ...lines.map((l) => l.length));
+  const w = Math.ceil(GUTTER + 14 + longest * CHAR + 24);
+  const h = 12 + lines.length * LINE + 8 + FOOT;
+  const body = [
+    `<rect width="${w}" height="${h}" fill="#ffffff"/>`,
+    `<rect x="1" y="1" width="${w - 2}" height="${h - FOOT - 2}" rx="6" class="code"/>`,
+    `<rect x="1" y="1" width="${GUTTER}" height="${h - FOOT - 2}" rx="6" class="gutter"/>`,
+    ...lines.map(
+      (line, i) =>
+        `<text x="${GUTTER - 8}" y="${12 + (i + 1) * LINE - 7}" class="nr">${i + 1}</text>` +
+        `<text x="${GUTTER + 14}" y="${12 + (i + 1) * LINE - 7}" class="line" xml:space="preserve">${esc(line)}</text>`,
+    ),
+  ].join("");
+  const style =
+    ".code{fill:#f6f8fb;stroke:#c9d4e8}.gutter{fill:#e6ebf4}" +
+    "text{font:14px ui-monospace,Menlo,Consolas,monospace;fill:#111827}.nr{text-anchor:end;fill:#4b5563}";
+  return svg(w, h, title, body, style);
+}
+
 function need(program: Program | undefined, name: string): Program {
   if (program === undefined) throw new Error(`${name}: Es fehlt "program".`);
   return program;
+}
+
+function codeLines(als: "pseudocode" | "python", program: Program, lang: Lang): string[] {
+  const p = program as unknown as DiagramProgram;
+  return (als === "pseudocode" ? pseudocode(p, lang) : python(p, lang)).replace(/\n+$/, "").split("\n");
 }
 
 /** Dateiname → Inhalt, für jedes Bild der Quelle. */
@@ -311,7 +342,9 @@ export function render(source: Source): Map<string, string> {
           ? karten(p.texte?.[lang] ?? cardWords(need(p.program, name), lang), p.title[lang])
           : p.als === "struktogramm" || p.als === "pap"
             ? diagram(p.als, need(p.program, name) as unknown as DiagramProgram, lang, p.title[lang])
-            : bloecke(need(p.program, name), lang, p.title[lang], p.numbers ?? false),
+            : p.als === "pseudocode" || p.als === "python"
+              ? codeSvg(p.texte?.[lang] ?? codeLines(p.als, need(p.program, name), lang), p.title[lang])
+              : bloecke(need(p.program, name), lang, p.title[lang], p.numbers ?? false),
       );
   return files;
 }

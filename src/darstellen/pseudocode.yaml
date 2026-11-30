@@ -1,0 +1,325 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Pseudocode
+  en: Pseudocode
+description:
+  de: "Ein Programm als Zeilen mit festen Wörtern: Pseudocode lesen, mit WIEDERHOLE, SOLANGE und WENN."
+  en: "A program as lines with fixed words: reading pseudocode, with REPEAT, WHILE and IF."
+competencies: [pseudocode]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Tippen statt zeichnen
+      en: Typing instead of drawing
+    blocks:
+      - type: text
+        text:
+          de: |-
+            **Ben:** Zeichnen dauert ewig. Ich tippe Selins Struktogramm einfach ab.
+
+            **Jona:** Wie willst du Kästen tippen?
+
+            **Ben:** Mit Wörtern, die Anfang und Ende zeigen.
+          en: |-
+            **Ben:** Drawing takes ages. I'll just type up Selin's structogram.
+
+            **Jona:** How are you going to type boxes?
+
+            **Ben:** With words that show the start and the end.
+      - type: single-choice
+        id: ende-wiederhole
+        text:
+          de: Ben hat das Struktogramm als Pseudocode getippt. Wozu steht unten „ENDE WIEDERHOLE“?
+          en: Ben has typed the structogram as pseudocode. What is “END REPEAT” at the bottom for?
+        material:
+          - type: figure
+            image:
+              de: images/kiko-struktogramm-bausteine-de.svg
+              en: images/kiko-struktogramm-bausteine-en.svg
+            alt:
+              de: "Selins Struktogramm: oben „gehe vorwärts“. Darunter „wiederhole 3 mal“ mit blauem Balken, rechts davon die Verzweigung „Wand voraus?“ mit „drehe dich nach links“ bei ja und „gehe vorwärts“ bei nein."
+              en: "Selin's structogram: at the top “move forward”. Below it “repeat 3 times” with a blue bar, to its right the selection “wall ahead?” with “turn left” for yes and “move forward” for no."
+            caption:
+              de: Selins Struktogramm
+              en: Selin's structogram
+            source:
+              de: eigene Zeichnung nach lernapps.net/coding
+              en: own drawing after lernapps.net/coding
+            licence: CC-BY-4.0
+          - type: figure
+            image:
+              de: images/kiko-pseudocode-einstieg-de.svg
+              en: images/kiko-pseudocode-einstieg-en.svg
+            alt:
+              de: "Pseudocode mit Zeilennummern: 1 gehe vorwärts; 2 WIEDERHOLE 3 MAL; 3 eingerückt WENN Wand voraus DANN; 4 doppelt eingerückt drehe dich nach links; 5 eingerückt SONST; 6 doppelt eingerückt gehe vorwärts; 7 eingerückt ENDE WENN; 8 ENDE WIEDERHOLE"
+              en: "Pseudocode with line numbers: 1 move forward; 2 REPEAT 3 TIMES; 3 indented IF wall ahead THEN; 4 indented twice turn left; 5 indented ELSE; 6 indented twice move forward; 7 indented END IF; 8 END REPEAT"
+            caption:
+              de: Bens Pseudocode
+              en: Ben's pseudocode
+            source:
+              de: eigene Darstellung nach lernapps.net/coding
+              en: own rendering after lernapps.net/coding
+            licence: CC-BY-4.0
+        options:
+          - text:
+              de: Es zeigt, wo die Wiederholung aufhört.
+              en: It shows where the loop stops.
+            correct: true
+            info:
+              de: Es ist das untere Ende des blauen Balkens im Struktogramm.
+              en: It is the bottom end of the blue bar in the structogram.
+          - text:
+              de: Kiko bleibt hier stehen.
+              en: Kiko stops here.
+            correct: false
+            info:
+              de: Die Zeile ist kein Befehl für Kiko. Sie zeigt nur ein Ende.
+              en: The line is not a command for Kiko. It only shows an end.
+          - text:
+              de: Ab hier wird alles noch einmal gemacht.
+              en: From here everything is done once more.
+            correct: false
+            info:
+              de: Wie oft wiederholt wird, steht oben bei „WIEDERHOLE 3 MAL“.
+              en: How often it repeats is at the top, in “REPEAT 3 TIMES”.
+          - text:
+              de: Hier endet die Frage „Wand voraus“.
+              en: The question “wall ahead” ends here.
+            correct: false
+            info:
+              de: Die Verzweigung endet schon eine Zeile davor, bei „ENDE WENN“.
+              en: The selection already ends one line before, at “END IF”.
+        explanation:
+          de: Jede Wiederholung und jede Verzweigung hat eine Zeile mit ENDE. Was dazwischen steht und eingerückt ist, gehört dazu.
+          en: Every loop and every selection has a line with END. What stands between and is indented belongs to it.
+  - type: section
+    id: idee
+    title:
+      de: Zeilen mit festen Wörtern
+      en: Lines with fixed words
+    blocks:
+      - type: definition
+        term:
+          de: Pseudocode
+          en: pseudocode
+        explanation:
+          de: "Pseudocode schreibt einen Algorithmus in Zeilen, fast wie Sätze, mit festen Schlüsselwörtern. Er ist für Menschen zum Lesen da; kein Computer führt ihn aus."
+          en: "Pseudocode writes an algorithm in lines, almost like sentences, with fixed keywords. It is for people to read; no computer runs it."
+      - type: text
+        text:
+          de: |-
+            - **WIEDERHOLE 3 MAL … ENDE WIEDERHOLE:** Zählschleife.
+            - **SOLANGE nicht Wand voraus TUE … ENDE SOLANGE:** bedingte Wiederholung.
+            - **WENN Wand voraus DANN … SONST … ENDE WENN:** Verzweigung. Ohne „nein“-Fall fehlt SONST.
+            - **Einrücken:** Die Zeilen in einer Schleife oder Verzweigung stehen weiter rechts, wie der Schleifenrumpf.
+          en: |-
+            - **REPEAT 3 TIMES … END REPEAT:** count-controlled loop.
+            - **WHILE not wall ahead DO … END WHILE:** condition-controlled loop.
+            - **IF wall ahead THEN … ELSE … END IF:** selection. Without a “no” case there is no ELSE.
+            - **Indenting:** the lines inside a loop or selection stand further right, like the loop body.
+      - type: note
+        title:
+          de: Merke
+          en: Remember
+        blocks:
+          - type: text
+            text:
+              de: >-
+                Für Pseudocode gibt es keine Norm. Wichtig ist, dass du dieselben Wörter durchhältst. Hier und in der
+                Werkstatt stehen sie groß; klein schreiben ist auch erlaubt.
+              en: >-
+                There is no standard for pseudocode. What matters is that you keep to the same words. Here and in the
+                workshop they are in capitals; lower case is fine too.
+  - type: section
+    id: ausprobieren
+    title:
+      de: Selbst ausprobieren
+      en: Try it yourself
+    blocks:
+      - type: text
+        text:
+          de: |-
+            **In der Werkstatt, Challenge 1:**
+
+            1. Öffne die [Challenge „Welcher Pseudocode passt?“](https://lernapps.net/coding/app/?c=1VbNcts2EH6VHfgK0UmPzMGT1kriqSunUTqaSSaHJbkiUIKAioWsyh7P6EGcnjp9hJxy85voSTpLipLqSXrppaEOBJaLb3-w-2lv1TzEFpPKn2plK5WrxjZhtGBaVqEMFY2eKq2STY5UfqsqUrmakSsNRXi9V4IFMqczpRV5UTC2NHDAgBZTaYjP1J1WCbnZQx1BcGki2SIBWQ-vY6gjti1YD37ZthQtxUQe3pF15DOYXl0-n7wcw3bzF7z9ZQwrSxVFE1x6BrPxZNJ9OH8-mUBtXYKCLGw3f_yK2829hunVZPp2kHmyfru5z2CGLLZrig-fyyaB5aShJvPwKSa4WcbeNlQYHz4XFKG1aXBD9zZDRbEH11BYhvHkfAxNaNuUwYuINXngRIY8BOOpF92QLUVSYQazhz-Ng4r8UWo1CGiFzOQKAsY6SbBQWYLv3cOnsqEMztF7qDq_JaRpwpgkpuFCjtK8ijYRA8KiT_EuwwVFqsBZT5zB7NXFZZ_a8yuItCBM_AwuXvTZfjWegAmuYpiHCNvN_Zp4u_moYXw5HQ8yH7abjxnMDEoiwfqKfKIKCnLB1wwpQDLUGQQswjXByibTW9ZiKsQOT8PSJ-sklVCGVrz7eUmcbPAMBq8JfIDfdhJoMTYZ_GBCYOrwj2owiSuMa-4-MLYE2K8LF8qGM3gr97CIxCwRvFl6CUFKdhWiq6Rm03ohVeuwWEfrk1FaXVNkG3zXP2Xwc1uLYosLlb9XJ_2jtDqZZlmWdSt5-tW7f8hOTtQHreZYWl-rXBFyUnfSMCG4IvwueNchrpBiYqWVs76Rd6TSdAIODn1NSqsVeT_i4DkprbwtjbxX6KvRdYi4FGVsRzeWnFhkqZbeaetV_v5WscrVylgnWGXwXegStw8ChMOWybOoeGxlO0BqhbFmlb__IN4XoVrvQe38EeIjiEc-DjBaJUMH18q2OhzZh7_X_qAVOaYvqx9n8HCi-0lKW5tYfONEC1b5d0-eiHHi1ClqVRoqG95dhaHIWJPk0Fjfqexo7dIS7-hi_vB5YI7Wpp5lhAQSVDZSk8BjaTr60LBC7rcdh-zp9A1hBSh90_dLse7eu-7qugKirU0CnCeKcPFCw0o-9VtpI2HenW8vO47tqI4G_hp1Dp7BldDStDSO7JxgHoVsfrRNAL-MHS-T9Te2Joaf0O3Z5aJro0iAO-YQ785gZpMJywQILoRFj4PcMATv1hB8SZmSy7q2tFK5KlygspFiOEptfqvQc1fBuTo0s9JqR19tf8_fZOl-uRb_rXq_UOx96X6jGRg47L_37qME_M-JpsCym4GW0e1HoVPr-1HMNiN0dYg2mZb8aYWREzlH_vTQAKdD733t1NcPCs9hQQfD75b94CAjzpRsIhkhDhPDdnM_GPsey2b4515gLYr3x4of1d3d3d8).
+            2. Lies jeden Pseudocode Zeile für Zeile und vergleiche ihn mit den Blöcken.
+            3. Wähl einen und drück „Start“.
+
+            **Challenge 2:**
+
+            1. Öffne die [Challenge „Bau nach dem Pseudocode“](https://lernapps.net/coding/app/?c=7VbNbhs3EH6VwZxXsuxDiu4liGsBCRC0hp02gA0dqOVoOVjuUCC5kmVjAT2Ik1Oeoafc_CZ6koK7-gtso4f0WOgg7ZLzfd8M5-PoAWfO1ypifpoha8yx4soN5oEa7QqnaXCGGUaOljB_QE2Y47lqQFRhQFMNl_udmCFJWm7Yaph5V0M0BAcobDOMKlR7oAsm-Mt5q0oCDvEIawiJpOYImgTO7dPfRUUCJYlqQDMFCnDpXelVXQ_hnbUU4H7JoTAk8PnD-GJ89f6Pj2NoRMP494vx8bvK1XUEli20KyrYrL8umTR54yxt1o9D-FMi-R_JA5MJEXQDmlj29KCawoCy4Vj-rhafDEGkem5VTCkeFWMIfZ3oThXRriCatNxjwpKj6Yo3TfLCEMYL8qtoWEqYUlwSCVyNL8fvPoHqM9w9lo4CsETXhW_Wj57mpOJm_aXHGsI5Wbc8AoeVa5J8B4EoPfi9DPWD4HR8S-etTucXV_N0grHxqTMyXJAP7KRro8LJjMu0657Jpu9asWB--4ABc-wVdV1VU0jLCUmaOsEo2xDmZ22GU6dX-5ii1pihqDptLckkSuXL0G14Fn56NmonbfZCqPZkaOCpMDEMupDXUX59DeRf-d_8Z_Tpk2GIysdUqDvMfxlluML89M0owyVLlQo8attkLefs1N1hfrtT2NNZlmrL9pz_0PY42RNJY22GlmuO3fmESPOA-dlolGgopLe3kwwLQ0WVfuOUrR6UlrgwPehg0fs6oRqW2CfZuf7m6ZuxycRALCX5p-9FFUnghtiS5HDtYMFkaee8zrAkybHPfLrz2W-ukdg1NYsmiaTBslDIIRoVoVay2rV76Xp_HHsj9fZW3Uem0Im7Ucb2rOkWeElqfx0N4TpyulFS0BWxIZk5WxJo8vsUOhQW8vB5p7-Rcn_BbfGevk_JE8vbXVpXpHSXlTT1lHxy9gtJQmFdILsawofQLTufuN3s2OUsvbf7nLuVoGpKHn8W0qG-xXaS4YJpiTlOraOi6oy-Pdf8AZUELkzEHOfHQ2B7e9T_G_8njd9muxKnZrg9rvIkw6kquknaeLsfqCcs_TjnaqBs6TxHU5OcaOVDJGtJTg4gJ7suey3q9cA2Q6umdCC-aTpvwH3j4Zo4ptHz9TAPN-vH_b8DVVSwHU_zNPg368fjjV-wbdt_AA).
+            2. Hier zeichnet Kiko Linien: „gehe 120 Pixel“ ist ein Strich nach vorn, „drehe dich um 90 Grad nach rechts“ eine Vierteldrehung.
+            3. Alles zwischen WIEDERHOLE und ENDE WIEDERHOLE kommt in den Block „wiederhole“, in derselben Reihenfolge.
+            4. Drück „Start“. Stimmt Kikos Bild mit der Vorlage überein, ist die Challenge geschafft.
+
+            **Ohne Computer:** Schreib deinen Morgen als Pseudocode, mit einer Zeile WENN … DANN … SONST.
+          en: |-
+            **In the workshop, challenge 1:**
+
+            1. Open the [challenge “Which pseudocode matches?”](https://lernapps.net/coding/en/app/?c=1VbNcts2EH6VHfgK0UmPzMGT1kriqSunUTqaSSaHJbkiUIKAioWsyh7P6EGcnjp9hJxy85voSTpLipLqSXrppaEOBJaLb3-w-2lv1TzEFpPKn2plK5WrxjZhtGBaVqEMFY2eKq2STY5UfqsqUrmakSsNRXi9V4IFMqczpRV5UTC2NHDAgBZTaYjP1J1WCbnZQx1BcGki2SIBWQ-vY6gjti1YD37ZthQtxUQe3pF15DOYXl0-n7wcw3bzF7z9ZQwrSxVFE1x6BrPxZNJ9OH8-mUBtXYKCLGw3f_yK2829hunVZPp2kHmyfru5z2CGLLZrig-fyyaB5aShJvPwKSa4WcbeNlQYHz4XFKG1aXBD9zZDRbEH11BYhvHkfAxNaNuUwYuINXngRIY8BOOpF92QLUVSYQazhz-Ng4r8UWo1CGiFzOQKAsY6SbBQWYLv3cOnsqEMztF7qDq_JaRpwpgkpuFCjtK8ijYRA8KiT_EuwwVFqsBZT5zB7NXFZZ_a8yuItCBM_AwuXvTZfjWegAmuYpiHCNvN_Zp4u_moYXw5HQ8yH7abjxnMDEoiwfqKfKIKCnLB1wwpQDLUGQQswjXByibTW9ZiKsQOT8PSJ-sklVCGVrz7eUmcbPAMBq8JfIDfdhJoMTYZ_GBCYOrwj2owiSuMa-4-MLYE2K8LF8qGM3gr97CIxCwRvFl6CUFKdhWiq6Rm03ohVeuwWEfrk1FaXVNkG3zXP2Xwc1uLYosLlb9XJ_2jtDqZZlmWdSt5-tW7f8hOTtQHreZYWl-rXBFyUnfSMCG4IvwueNchrpBiYqWVs76Rd6TSdAIODn1NSqsVeT_i4DkprbwtjbxX6KvRdYi4FGVsRzeWnFhkqZbeaetV_v5WscrVylgnWGXwXegStw8ChMOWybOoeGxlO0BqhbFmlb__IN4XoVrvQe38EeIjiEc-DjBaJUMH18q2OhzZh7_X_qAVOaYvqx9n8HCi-0lKW5tYfONEC1b5d0-eiHHi1ClqVRoqG95dhaHIWJPk0Fjfqexo7dIS7-hi_vB5YI7Wpp5lhAQSVDZSk8BjaTr60LBC7rcdh-zp9A1hBSh90_dLse7eu-7qugKirU0CnCeKcPFCw0o-9VtpI2HenW8vO47tqI4G_hp1Dp7BldDStDSO7JxgHoVsfrRNAL-MHS-T9Te2Joaf0O3Z5aJro0iAO-YQ785gZpMJywQILoRFj4PcMATv1hB8SZmSy7q2tFK5KlygspFiOEptfqvQc1fBuTo0s9JqR19tf8_fZOl-uRb_rXq_UOx96X6jGRg47L_37qME_M-JpsCym4GW0e1HoVPr-1HMNiN0dYg2mZb8aYWREzlH_vTQAKdD733t1NcPCs9hQQfD75b94CAjzpRsIhkhDhPDdnM_GPsey2b4515gLYr3x4of1d3d3d8).
+            2. Read each pseudocode line by line and compare it with the blocks.
+            3. Choose one and press “Run”.
+
+            **Challenge 2:**
+
+            1. Open the [challenge “Build from the pseudocode”](https://lernapps.net/coding/en/app/?c=7VbNbhs3EH6VwZxXsuxDiu4liGsBCRC0hp02gA0dqOVoOVjuUCC5kmVjAT2Ik1Oeoafc_CZ6koK7-gtso4f0WOgg7ZLzfd8M5-PoAWfO1ypifpoha8yx4soN5oEa7QqnaXCGGUaOljB_QE2Y47lqQFRhQFMNl_udmCFJWm7Yaph5V0M0BAcobDOMKlR7oAsm-Mt5q0oCDvEIawiJpOYImgTO7dPfRUUCJYlqQDMFCnDpXelVXQ_hnbUU4H7JoTAk8PnD-GJ89f6Pj2NoRMP494vx8bvK1XUEli20KyrYrL8umTR54yxt1o9D-FMi-R_JA5MJEXQDmlj29KCawoCy4Vj-rhafDEGkem5VTCkeFWMIfZ3oThXRriCatNxjwpKj6Yo3TfLCEMYL8qtoWEqYUlwSCVyNL8fvPoHqM9w9lo4CsETXhW_Wj57mpOJm_aXHGsI5Wbc8AoeVa5J8B4EoPfi9DPWD4HR8S-etTucXV_N0grHxqTMyXJAP7KRro8LJjMu0657Jpu9asWB--4ABc-wVdV1VU0jLCUmaOsEo2xDmZ22GU6dX-5ii1pihqDptLckkSuXL0G14Fn56NmonbfZCqPZkaOCpMDEMupDXUX59DeRf-d_8Z_Tpk2GIysdUqDvMfxlluML89M0owyVLlQo8attkLefs1N1hfrtT2NNZlmrL9pz_0PY42RNJY22GlmuO3fmESPOA-dlolGgopLe3kwwLQ0WVfuOUrR6UlrgwPehg0fs6oRqW2CfZuf7m6ZuxycRALCX5p-9FFUnghtiS5HDtYMFkaee8zrAkybHPfLrz2W-ukdg1NYsmiaTBslDIIRoVoVay2rV76Xp_HHsj9fZW3Uem0Im7Ucb2rOkWeElqfx0N4TpyulFS0BWxIZk5WxJo8vsUOhQW8vB5p7-Rcn_BbfGevk_JE8vbXVpXpHSXlTT1lHxy9gtJQmFdILsawofQLTufuN3s2OUsvbf7nLuVoGpKHn8W0qG-xXaS4YJpiTlOraOi6oy-Pdf8AZUELkzEHOfHQ2B7e9T_G_8njd9muxKnZrg9rvIkw6kquknaeLsfqCcs_TjnaqBs6TxHU5OcaOVDJGtJTg4gJ7suey3q9cA2Q6umdCC-aTpvwH3j4Zo4ptHz9TAPN-vH_b8DVVSwHU_zNPg368fjjV-wbdt_AA).
+            2. Here Kiko draws lines: “move 120 pixels” is a line forward, “turn right by 90 degrees” is a quarter turn.
+            3. Everything between REPEAT and END REPEAT goes into the “repeat” block, in the same order.
+            4. Press “Run”. If Kiko's drawing matches the template, the challenge is done.
+
+            **Without a computer:** write your morning as pseudocode, with one line IF … THEN … ELSE.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: ordering
+        id: zeilen-ordnen
+        text:
+          de: "Kiko soll sich nach links drehen, dann bis zur Wand gehen und sich dort nach rechts drehen. Bring die Zeilen in die richtige Reihenfolge."
+          en: "Kiko should turn left, then move up to the wall and turn right there. Put the lines in the right order."
+        items:
+          - { de: drehe dich nach links, en: turn left }
+          - { de: SOLANGE nicht Wand voraus TUE, en: WHILE not wall ahead DO }
+          - { de: gehe vorwärts, en: move forward }
+          - { de: ENDE SOLANGE, en: END WHILE }
+          - { de: drehe dich nach rechts, en: turn right }
+        explanation:
+          de: "„gehe vorwärts“ steht zwischen SOLANGE und ENDE SOLANGE, die Drehungen davor und danach."
+          en: "“move forward” is between WHILE and END WHILE, the turns before and after."
+      - type: single-choice
+        id: welcher-pseudocode
+        text:
+          de: Welcher Pseudocode sagt genau dasselbe wie die Blöcke?
+          en: Which pseudocode says exactly the same as the blocks?
+        material:
+          - type: figure
+            image:
+              de: images/kiko-pseudocode-passt-bloecke-de.svg
+              en: images/kiko-pseudocode-passt-bloecke-en.svg
+            alt:
+              de: "Blöcke: wiederhole 4 mal, darin wenn Wand voraus dann drehe dich nach rechts, sonst gehe vorwärts."
+              en: "Blocks: repeat 4 times, inside it if wall ahead then turn right, else move forward."
+            caption:
+              de: Die Blöcke
+              en: The blocks
+            source:
+              de: eigene Zeichnung nach lernapps.net/coding
+              en: own drawing after lernapps.net/coding
+            licence: CC-BY-4.0
+          - type: figure
+            image:
+              de: images/kiko-pseudocode-passt-a-de.svg
+              en: images/kiko-pseudocode-passt-a-en.svg
+            alt:
+              de: "Pseudocode mit Zeilennummern: 1 WIEDERHOLE 4 MAL; 2 eingerückt WENN Wand voraus DANN; 3 doppelt eingerückt gehe vorwärts; 4 eingerückt SONST; 5 doppelt eingerückt drehe dich nach rechts; 6 eingerückt ENDE WENN; 7 ENDE WIEDERHOLE"
+              en: "Pseudocode with line numbers: 1 REPEAT 4 TIMES; 2 indented IF wall ahead THEN; 3 indented twice move forward; 4 indented ELSE; 5 indented twice turn right; 6 indented END IF; 7 END REPEAT"
+            caption:
+              de: Pseudocode A
+              en: Pseudocode A
+            source:
+              de: eigene Darstellung nach lernapps.net/coding
+              en: own rendering after lernapps.net/coding
+            licence: CC-BY-4.0
+          - type: figure
+            image:
+              de: images/kiko-pseudocode-passt-b-de.svg
+              en: images/kiko-pseudocode-passt-b-en.svg
+            alt:
+              de: "Pseudocode mit Zeilennummern: 1 WIEDERHOLE 4 MAL; 2 eingerückt WENN Wand voraus DANN; 3 doppelt eingerückt drehe dich nach rechts; 4 eingerückt ENDE WENN; 5 eingerückt gehe vorwärts; 6 ENDE WIEDERHOLE"
+              en: "Pseudocode with line numbers: 1 REPEAT 4 TIMES; 2 indented IF wall ahead THEN; 3 indented twice turn right; 4 indented END IF; 5 indented move forward; 6 END REPEAT"
+            caption:
+              de: Pseudocode B
+              en: Pseudocode B
+            source:
+              de: eigene Darstellung nach lernapps.net/coding
+              en: own rendering after lernapps.net/coding
+            licence: CC-BY-4.0
+          - type: figure
+            image:
+              de: images/kiko-pseudocode-passt-c-de.svg
+              en: images/kiko-pseudocode-passt-c-en.svg
+            alt:
+              de: "Pseudocode mit Zeilennummern: 1 WIEDERHOLE 4 MAL; 2 eingerückt WENN Wand voraus DANN; 3 doppelt eingerückt drehe dich nach rechts; 4 eingerückt SONST; 5 doppelt eingerückt gehe vorwärts; 6 eingerückt ENDE WENN; 7 ENDE WIEDERHOLE"
+              en: "Pseudocode with line numbers: 1 REPEAT 4 TIMES; 2 indented IF wall ahead THEN; 3 indented twice turn right; 4 indented ELSE; 5 indented twice move forward; 6 indented END IF; 7 END REPEAT"
+            caption:
+              de: Pseudocode C
+              en: Pseudocode C
+            source:
+              de: eigene Darstellung nach lernapps.net/coding
+              en: own rendering after lernapps.net/coding
+            licence: CC-BY-4.0
+        options:
+          - text: { de: Pseudocode A, en: Pseudocode A }
+            correct: false
+            info:
+              de: Hier sind DANN und SONST vertauscht. Kiko liefe gegen die Wand.
+              en: Here THEN and ELSE are swapped. Kiko would walk into the wall.
+          - text: { de: Pseudocode B, en: Pseudocode B }
+            correct: false
+            info:
+              de: Hier fehlt SONST. „gehe vorwärts“ steht nach ENDE WENN und liefe jedes Mal, auch nach der Drehung.
+              en: ELSE is missing here. “move forward” is after END IF and would run every time, even after the turn.
+          - text: { de: Pseudocode C, en: Pseudocode C }
+            correct: true
+            info:
+              de: Bei „ja“ dreht Kiko sich, bei „nein“ geht er vorwärts, und das 4-mal.
+              en: For “yes” Kiko turns, for “no” it moves forward, and that 4 times.
+        explanation:
+          de: Prüf bei jeder Verzweigung, was nach DANN steht und was nach SONST.
+          en: For each selection, check what comes after THEN and what after ELSE.
+      - type: generated
+        id: zeilen-zaehlen
+        given:
+          a: { int: [3, 9] }
+        task:
+          text:
+            de: "Zwischen „WIEDERHOLE {{a}} MAL“ und „ENDE WIEDERHOLE“ stehen zwei Zeilen: „gehe vorwärts“ und „drehe dich nach links“. Nach „ENDE WIEDERHOLE“ steht noch „gehe vorwärts“. Wie viele Befehle führt Kiko insgesamt aus?"
+            en: "Between “REPEAT {{a}} TIMES” and “END REPEAT” there are two lines: “move forward” and “turn left”. After “END REPEAT” there is one more “move forward”. How many commands does Kiko carry out in total?"
+        answer: { value: "2 * a + 1", compare: { number: { format: integer } } }
+        mistakes:
+          - value: "3"
+            message:
+              de: Du hast jede Zeile nur einmal gezählt. Die zwei eingerückten Zeilen laufen {{a}}-mal.
+              en: You counted each line only once. The two indented lines run {{a}} times.
+          - value: "2 * a"
+            message:
+              de: Fast. Die Zeile nach ENDE WIEDERHOLE läuft auch noch, einmal.
+              en: Nearly. The line after END REPEAT runs too, once.
+          - value: "a + 1"
+            message:
+              de: In jedem Durchlauf laufen zwei Zeilen, nicht eine.
+              en: Two lines run in each pass, not one.
+        hint:
+          de: Zähl erst die Befehle in einem Durchlauf, dann die Zeile danach.
+          en: First count the commands in one pass, then the line after it.
+        steps:
+          - de: "Ein Durchlauf: 2 Befehle. {{a}} Durchläufe: 2 · {{a}} Befehle."
+            en: "One pass: 2 commands. {{a}} passes: 2 · {{a}} commands."
+          - de: "Dazu die Zeile nach ENDE WIEDERHOLE: 2 · {{a}} + 1 = {{answer}}."
+            en: "Plus the line after END REPEAT: 2 · {{a}} + 1 = {{answer}}."
+      - type: true-false
+        id: klein-schreiben
+        text:
+          de: "Ben schreibt „solange nicht Wand voraus tue … ende solange“ klein. Lea sagt: „Das ist falsch, Pseudocode muss groß sein.“ Stimmt das?"
+          en: "Ben writes “while not wall ahead do … end while” in lower case. Lea says: “That's wrong, pseudocode must be in capitals.” Is that true?"
+        answer: false
+        explanation:
+          de: Für Pseudocode gibt es keine Norm. Klein ist erlaubt, solange Ben immer dieselben Wörter benutzt.
+          en: There is no standard for pseudocode. Lower case is fine as long as Ben always uses the same words.
+  - type: section
+    id: weiter
+    title:
+      de: Wie es weitergeht
+      en: What comes next
+    blocks:
+      - type: text
+        text:
+          de: >-
+            Du kannst jetzt Pseudocode lesen. **Frau Berg** schreibt: „Für die Plakate brauchen wir jedes Programm in allen
+            Formen.“ Wie man von einer Form in die andere kommt, lernst du auf der nächsten Seite.
+          en: >-
+            You can now read pseudocode. **Frau Berg** writes: “For the posters we need every program in every form.” How
+            to get from one form to another you learn on the next page.

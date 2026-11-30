@@ -1086,6 +1086,219 @@
           }
         ]
       }
+    },
+    "pseudocode-passt-bloecke": {
+      "als": "bloecke",
+      "title": {
+        "de": "Die Blöcke",
+        "en": "The blocks"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 4
+            },
+            "body": [
+              {
+                "s": "if",
+                "cond": {
+                  "e": "sense",
+                  "name": "wand-voraus",
+                  "args": []
+                },
+                "then": [
+                  {
+                    "s": "cmd",
+                    "name": "rechts",
+                    "args": []
+                  }
+                ],
+                "else": [
+                  {
+                    "s": "cmd",
+                    "name": "vorwaerts",
+                    "args": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "pseudocode-einstieg": {
+      "als": "pseudocode",
+      "title": {
+        "de": "Bens Pseudocode",
+        "en": "Ben's pseudocode"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          },
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 3
+            },
+            "body": [
+              {
+                "s": "if",
+                "cond": {
+                  "e": "sense",
+                  "name": "wand-voraus",
+                  "args": []
+                },
+                "then": [
+                  {
+                    "s": "cmd",
+                    "name": "links",
+                    "args": []
+                  }
+                ],
+                "else": [
+                  {
+                    "s": "cmd",
+                    "name": "vorwaerts",
+                    "args": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "pseudocode-passt-a": {
+      "als": "pseudocode",
+      "title": {
+        "de": "Pseudocode A",
+        "en": "Pseudocode A"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 4
+            },
+            "body": [
+              {
+                "s": "if",
+                "cond": {
+                  "e": "sense",
+                  "name": "wand-voraus",
+                  "args": []
+                },
+                "then": [
+                  {
+                    "s": "cmd",
+                    "name": "vorwaerts",
+                    "args": []
+                  }
+                ],
+                "else": [
+                  {
+                    "s": "cmd",
+                    "name": "rechts",
+                    "args": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "pseudocode-passt-b": {
+      "als": "pseudocode",
+      "title": {
+        "de": "Pseudocode B",
+        "en": "Pseudocode B"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 4
+            },
+            "body": [
+              {
+                "s": "if",
+                "cond": {
+                  "e": "sense",
+                  "name": "wand-voraus",
+                  "args": []
+                },
+                "then": [
+                  {
+                    "s": "cmd",
+                    "name": "rechts",
+                    "args": []
+                  }
+                ]
+              },
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "pseudocode-passt-c": {
+      "als": "pseudocode",
+      "title": {
+        "de": "Pseudocode C",
+        "en": "Pseudocode C"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 4
+            },
+            "body": [
+              {
+                "s": "if",
+                "cond": {
+                  "e": "sense",
+                  "name": "wand-voraus",
+                  "args": []
+                },
+                "then": [
+                  {
+                    "s": "cmd",
+                    "name": "rechts",
+                    "args": []
+                  }
+                ],
+                "else": [
+                  {
+                    "s": "cmd",
+                    "name": "vorwaerts",
+                    "args": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
     }
   }
 }
