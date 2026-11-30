@@ -45,6 +45,28 @@ Lernende der Klassen 9 und 10 schreiben Kikos Programme als Struktogramm, Progra
 - Didaktik: dieselbe Kiko-Aufgabe in allen Ansichten nebeneinander (Blöcke, Struktogramm, PAP, Pseudocode, Python). Der Explainer übt Lesen und Deuten (Pflichtübung je Seite: Frage oder `generated` mit Diagramm/Code als `material`); Bauen und Übersetzen in der Werkstatt.
 - Werkstatt `coding` (Stand 28d1673): Aufgaben struktogramm-1/2, pap-1/2, pseudocode-1/2, ueberfuehren-1/2/3, text-1/2, aendern-1/2, vorhersage-1/2/3, tabelle-1/2, testen-1/2, variable-1/2/3, unterprogramm-1, parameter-1/2; Schema mit `vorlage` (struktogramm, pap, pseudocode, text), Prüfungen `wie-vorlage`, `hoechstens-geaendert:n`, `testfall-findet-fehler`, `zaehlt-felder`, `wert:`, `unterprogramm:`; Ansicht `text` (Python-Teilmenge, Befehle `vorwaerts()`/`forward()`, `wand_voraus()`/`wall_ahead()` …); Pseudocode-Schlüsselwörter groß (WIEDERHOLE n MAL … ENDE WIEDERHOLE, SOLANGE … TUE, WENN … DANN … SONST, BEFEHL name(…)).
 - Geschichte: Klasse 9b (alle 14), dieselben Kinder, Frau Berg Klassenlehrerin und Informatik (Nachtrag 7), Klassenchat als Text.
+- Kernbegriffe nach fachlicher Prüfung (Planphase, Nachtrag 5/6):
+  - Darstellungsform (EN representation); überführen behält Reihenfolge, Schachtelung, Bedingungen; nur strukturierte PAPs.
+  - Struktogramm „auch Nassi-Shneiderman-Diagramm, genormt in DIN 66261“; Strukturblock; keine Pfeile, von oben nach unten.
+    EN „structogram (Nassi-Shneiderman diagram)“, einmal ehrlich: in England wenig üblich.
+  - PAP (auch Flussdiagramm), DIN 66001: Grenzstelle (Start/Ende), Operation, Verzweigung (ja/nein beschriftet), Pfeile
+    immer mit Spitze, Schleifenbegrenzung, Unterprogramm (doppelte Seitenlinien). Rückpfeil vor die Raute. Raute fragt
+    genau die solange-Bedingung; umgedrehte Form in Übungen akzeptieren. „Beides ist richtig“ zur Zählschleife.
+  - Pseudocode: keine Norm, feste Wörter durchhalten; groß wie in coding, klein erlaubt; NICHT/UND/ODER; Zuweisung ←.
+  - Quelltext („auch Programmcode genannt“), Einrückung (4 Leerzeichen, in Python Teil des Programms), Kommentar (`#`,
+    sagt wozu; auskommentieren). Python-Fallen: `()` beim Aufruf, `if wand_voraus:` ohne `()` immer wahr, Doppelpunkt,
+    `True` groß, keine Umlaute in Namen.
+  - Von Hand ausführen; „Schreibtischtest“ einmal; Tabelle „Trace-Tabelle“ (EN trace table); Spalte „Programmzeile“
+    statt „Zeile“ (Konflikt mit Spielfeld-Zeile); Schleifenkopf wird einmal öfter geprüft als der Rumpf läuft.
+  - Testfall = Spielfeld + vorher aufgeschriebenes erwartetes Ergebnis; Grenzfall (auch Randfall) = gültig, aber am Rand
+    (Länge 0). EN test case, boundary data/test; normal vs. boundary.
+  - Variable = Kiste mit Name und genau einem Wert (Grenzen der Metapher als Merke); Wertzuweisung „bekommt den Wert“,
+    rechts zuerst; `=` ist keine Gleichung; ← und `=` bedeuten dasselbe; Vergleich `==`. Datentyp-Rückbezug (Sensoren
+    liefern Wahrheitswert).
+  - Unterprogramm (Python: Funktion; Java: Methode) = „neuer Befehl, den du Kiko beibringst“; definieren, aufrufen;
+    `def` allein tut nichts. EN subroutine (procedure/function), COMMAND der Werkstatt, in England PROCEDURE.
+  - Parameter = Platzhalter in der Definition; „der Wert beim Aufruf“, „(Argument)“ einmal; EN parameter und argument.
+  - Fußgesteuerte Schleife nur als Merke („in manchen Büchern unten“), ohne „until“ im Englischen.
 - Quellen: Lernlandkarte (gelesen 2026-11-30), GI-Bildungsstandards 2025 AL-5 bis AL-8, DIN 66261 und DIN 66001 nur über `coding` (Normtexte nicht frei lesbar, ungeprüft), Werkstatt-Quellcode lernapps/coding (MIT, Inhalte CC BY 4.0), Regeln des Epics mit Nachträgen 1–7.
 
 ## Explore
@@ -96,7 +118,7 @@ Lernende der Klassen 9 und 10 schreiben Kikos Programme als Struktogramm, Progra
 - [x] Write "Content method": the guide's patterns, figures and components per slice. Anything new: map it as skill
       `lernapps-explainer-design` says, and say why the guide's patterns do not fit.
 - [x] (skipped: Keine neue Komponente und keine interaktive Übung; die neuen Diagramme (Struktogramm, PAP) übernehmen das Aussehen der Werkstatt coding.) Draw a sketch of each new component or interactive exercise, in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, new competencies by chapter, slices; in plain words what learners see and do and
+- [x] Show the creator, short: goal, new competencies by chapter, slices; in plain words what learners see and do and
       what is new. At most 2 questions.
 - [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
