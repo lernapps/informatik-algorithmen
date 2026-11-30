@@ -2081,6 +2081,135 @@
           }
         ]
       }
+    },
+    "up-einstieg": {
+      "als": "python",
+      "title": {
+        "de": "Leas Programm",
+        "en": "Lea's program"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "call",
+            "name": "stufe",
+            "args": []
+          },
+          {
+            "s": "call",
+            "name": "stufe",
+            "args": []
+          }
+        ],
+        "procs": [
+          {
+            "name": "stufe",
+            "params": [],
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              },
+              {
+                "s": "cmd",
+                "name": "links",
+                "args": []
+              },
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              },
+              {
+                "s": "cmd",
+                "name": "rechts",
+                "args": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "up-struktogramm": {
+      "als": "struktogramm",
+      "title": {
+        "de": "Leas Programm als Struktogramm",
+        "en": "Lea's program as a structogram"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "call",
+            "name": "stufe",
+            "args": []
+          },
+          {
+            "s": "call",
+            "name": "stufe",
+            "args": []
+          }
+        ],
+        "procs": [
+          {
+            "name": "stufe",
+            "params": [],
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              },
+              {
+                "s": "cmd",
+                "name": "links",
+                "args": []
+              },
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              },
+              {
+                "s": "cmd",
+                "name": "rechts",
+                "args": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "up-ohne-aufruf": {
+      "als": "python",
+      "title": {
+        "de": "Bens Programm",
+        "en": "Ben's program"
+      },
+      "texte": {
+        "de": ["def zwei():", "    vorwaerts()", "    vorwaerts()", "", "vorwaerts()"],
+        "en": ["def zwei():", "    forward()", "    forward()", "", "forward()"]
+      }
+    },
+    "up-teil": {
+      "als": "python",
+      "title": {
+        "de": "Ein langes Programm",
+        "en": "A long program"
+      },
+      "texte": {
+        "de": [
+          "vorwaerts()",
+          "links()",
+          "vorwaerts()",
+          "rechts()",
+          "vorwaerts()",
+          "links()",
+          "vorwaerts()",
+          "rechts()"
+        ],
+        "en": ["forward()", "left()", "forward()", "right()", "forward()", "left()", "forward()", "right()"]
+      }
     }
   }
 }

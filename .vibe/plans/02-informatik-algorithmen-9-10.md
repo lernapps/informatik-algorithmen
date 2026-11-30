@@ -8,7 +8,7 @@ phase: code
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: { checks-pass: 6 }
+failedChecks: { checks-pass: 7 }
 ---
 
 # Increment: informatik-algorithmen-9-10
@@ -224,7 +224,7 @@ links↔rechts, Schleife falsch geschachtelt, Parameter fest statt variabel), Vo
 - [x] Seite text/programm-testen (programm-testen): Testfälle und Grenzfälle, Challenges testen-1/2 (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)
 - [x] Recap-Seite variablen/das-brauchst-du (datentypen, rechnen-und-vergleichen, logische-verknuepfungen aus informatik-tabellen, verlinkt) (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)
 - [x] Seite variablen/variable (variable): Kiste, Wertzuweisung, Wertetabelle, Challenges variable-1/2/3, tabelle-1/2 (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)
-- [ ] Seite variablen/unterprogramme (unterprogramme): BEFEHL/def, aufrufen, Challenge unterprogramm-1 (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)
+- [x] Seite variablen/unterprogramme (unterprogramme): BEFEHL/def, aufrufen, Challenge unterprogramm-1 (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)
 - [ ] Seite variablen/parameter (parameter): Parameter übergeben, Challenges parameter-1/2; Rückblick auf die App (kein Sub-Agent: gemeinsame Bild- und Challenge-Quelle)
 <!-- tasks: slices (12 added): one per competency, as written in Plan -->
 - [ ] **Checkpoint:** the pattern page, after the first slice. A slice in a pattern the app already has: show it to

@@ -97,7 +97,11 @@ Kapitel 5 `variablen` · Variablen und Unterprogramme (9-10, Klasse 9b)
   Ablaufverfolgung mit Spalte je Variable · Übungen `zeile-vier`, `wert-am-ende`, `zwei-variablen`,
   `zuweisung-schreiben`, `startwert-noetig` · Challenges `kiko-variable-1` (Turtle), `-2`, `-3`, `kiko-tabelle-1`,
   `kiko-tabelle-2` (Vorhersage mit Ablaufverfolgung). Variablennamen bleiben auch auf Englisch deutsch (wie in coding).
-- `unterprogramme`, `parameter`: folgen (Plan 02).
+- `unterprogramme` · „Ich kann ein Programm in Teile zerlegen und wiederkehrende Abläufe als Unterprogramm definieren und
+  aufrufen.“ · `src/variablen/unterprogramme.yaml` · Unterprogramm = „neuer Befehl, den du Kiko beibringst“, definieren
+  vs. aufrufen, Aufruf im Struktogramm mit doppelten Seitenlinien · Übungen `was-macht-aufruf`, `definition-ohne-aufruf`,
+  `befehle-durch-aufrufe`, `teil-finden`, `schleife-im-unterprogramm` · Challenge `kiko-unterprogramm-1` (Turtle)
+- `parameter`: folgt (Plan 02).
 
 Kapitel 1–4: keine Recap-Seite und kein `ahead`; jede Voraussetzung liegt im Strang und kommt auf einer früheren Seite.
 
