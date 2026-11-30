@@ -3,6 +3,11 @@
 import { expect, test } from "vite-plus/test";
 import { check } from "../scripts/challenges.ts";
 
-test("jede Challenge besteht das Prüfskript mit Musterlösung, alle Werkstatt-Links stimmen", () => {
-  expect(check()).toEqual([]);
-});
+// Das Prüfskript läuft je Challenge und falscher Lösung einmal (über 80 Läufe): mehr Zeit als die üblichen 5 Sekunden.
+test(
+  "jede Challenge besteht das Prüfskript mit Musterlösung, alle Werkstatt-Links stimmen",
+  { timeout: 120_000 },
+  () => {
+    expect(check()).toEqual([]);
+  },
+);

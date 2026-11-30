@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Algorithmen aufschreiben
+  en: Writing down algorithms
+summary:
+  de: "Du schreibst Kikos Programme ohne Blöcke auf: als Struktogramm, Programmablaufplan und Pseudocode, und überträgst sie von einer Form in die andere."
+  en: "You write down Kiko's programs without blocks: as a structogram, a flowchart and pseudocode, and convert them from one form to another."
+pages: [struktogramm, programmablaufplan, pseudocode, darstellungen-ueberfuehren]
+selfAssessment:
+  pages:
+    - exercises:
+        - /darstellen/struktogramm/#wo-nach-struktogramm
+        - /darstellen/struktogramm/#verschachtelt-zaehlen
+        - /darstellen/programmablaufplan/#welcher-pap
+        - /darstellen/programmablaufplan/#raute-zaehlen
+    - exercises:
+        - /darstellen/pseudocode/#zeilen-ordnen
+        - /darstellen/pseudocode/#zeilen-zaehlen
+        - /darstellen/darstellungen-ueberfuehren/#struktogramm-zu-pseudocode
+        - /darstellen/darstellungen-ueberfuehren/#ende-zeilen

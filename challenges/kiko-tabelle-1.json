@@ -1,0 +1,140 @@
+{
+  "format": 1,
+  "id": "kiko-tabelle-1",
+  "title": {
+    "de": "Zwei Kisten im Blick",
+    "en": "Watching two boxes"
+  },
+  "task": {
+    "de": "Du sagst voraus, welche Werte die Kisten seite und laenge beim Ablauf haben. 1. Zähl, wie oft Zeile 7 läuft, und leg so viele Reihen an („Reihe dazu“). 2. Schreib in jede Reihe die Werte, die seite und laenge haben, nachdem Zeile 7 gelaufen ist. 3. Drück „Start“: Kiko führt das Programm aus, die Werkstatt vergleicht. Achtung: Zeile 6 rechnet mit dem Wert, den seite gerade hat.",
+    "en": "You predict which values the boxes seite and laenge have while the program runs. 1. Count how often line 7 runs and make that many rows (“Add row”). 2. Write into each row the values seite and laenge have after line 7 has run. 3. Press “Run”: Kiko carries out the program, the workshop compares. Careful: line 6 calculates with the value seite has at that moment."
+  },
+  "world": {
+    "type": "turtle",
+    "version": 1,
+    "config": {
+      "ziel": {
+        "main": []
+      },
+      "start": {
+        "x": 60,
+        "y": 150,
+        "winkel": 0
+      }
+    }
+  },
+  "toolbox": ["gehe", "drehe-rechts-um", "wiederhole", "setze", "variable", "rechne"],
+  "start": {
+    "main": [
+      {
+        "s": "set",
+        "name": "seite",
+        "value": {
+          "e": "num",
+          "value": 10
+        }
+      },
+      {
+        "s": "set",
+        "name": "laenge",
+        "value": {
+          "e": "num",
+          "value": 0
+        }
+      },
+      {
+        "s": "repeat",
+        "times": {
+          "e": "num",
+          "value": 4
+        },
+        "body": [
+          {
+            "s": "cmd",
+            "name": "gehe",
+            "args": [
+              {
+                "e": "var",
+                "name": "seite"
+              }
+            ]
+          },
+          {
+            "s": "cmd",
+            "name": "drehe-rechts-um",
+            "args": [
+              {
+                "e": "num",
+                "value": 90
+              }
+            ]
+          },
+          {
+            "s": "set",
+            "name": "laenge",
+            "value": {
+              "e": "arith",
+              "op": "+",
+              "a": {
+                "e": "var",
+                "name": "laenge"
+              },
+              "b": {
+                "e": "var",
+                "name": "seite"
+              }
+            }
+          },
+          {
+            "s": "set",
+            "name": "seite",
+            "value": {
+              "e": "arith",
+              "op": "+",
+              "a": {
+                "e": "var",
+                "name": "seite"
+              },
+              "b": {
+                "e": "num",
+                "value": 10
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "limits": {
+    "steps": 100
+  },
+  "tests": [],
+  "checks": ["vorhersage"],
+  "vorhersage": {
+    "tabelle": {
+      "zeile": 7,
+      "variablen": ["seite", "laenge"]
+    }
+  },
+  "hints": [
+    {
+      "de": "Geh die Schleife Runde für Runde durch. In Runde 1 ist seite noch 10: laenge wird 0 + 10.",
+      "en": "Go through the loop round by round. In round 1 seite is still 10: laenge becomes 0 + 10."
+    },
+    {
+      "de": "Erst danach wird seite um 10 größer. Die erste Reihe ist also: seite 20, laenge 10.",
+      "en": "Only after that does seite grow by 10. So the first row is: seite 20, laenge 10."
+    }
+  ],
+  "view": "text",
+  "back": {
+    "url": {
+      "de": "/informatik-algorithmen/variablen/variable/",
+      "en": "/informatik-algorithmen/en/variablen/variable/"
+    },
+    "label": {
+      "de": "Zurück zur Seite „Variable“",
+      "en": "Back to the page “Variable”"
+    }
+  }
+}

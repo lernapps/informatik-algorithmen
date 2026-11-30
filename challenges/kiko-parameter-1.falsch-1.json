@@ -1,0 +1,56 @@
+{
+  "main": [
+    {
+      "s": "call",
+      "name": "quadrat",
+      "args": []
+    },
+    {
+      "s": "call",
+      "name": "quadrat",
+      "args": []
+    },
+    {
+      "s": "call",
+      "name": "quadrat",
+      "args": []
+    }
+  ],
+  "procs": [
+    {
+      "name": "quadrat",
+      "params": [],
+      "body": [
+        {
+          "s": "repeat",
+          "times": {
+            "e": "num",
+            "value": 4
+          },
+          "body": [
+            {
+              "s": "cmd",
+              "name": "gehe",
+              "args": [
+                {
+                  "e": "num",
+                  "value": 40
+                }
+              ]
+            },
+            {
+              "s": "cmd",
+              "name": "drehe-links-um",
+              "args": [
+                {
+                  "e": "num",
+                  "value": 90
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

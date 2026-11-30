@@ -1,0 +1,292 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Unterprogramme
+  en: Subroutines
+description:
+  de: "Kiko einen neuen Befehl beibringen: Unterprogramme definieren und aufrufen."
+  en: "Teaching Kiko a new command: defining and calling subroutines."
+competencies: [unterprogramme]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Ein neuer Befehl für Kiko
+      en: A new command for Kiko
+    blocks:
+      - type: text
+        text:
+          de: |-
+            **Lea:** Für jede Treppenstufe tippe ich dieselben vier Zeilen.
+
+            **Frau Berg:** Bring Kiko einen neuen Befehl „stufe“ bei.
+
+            **Lea:** So? Dann steht unten nur noch zweimal „stufe()“.
+          en: |-
+            **Lea:** For every step of the stairs I type the same four lines.
+
+            **Frau Berg:** Teach Kiko a new command “stufe” (step).
+
+            **Lea:** Like this? Then at the bottom there's just “stufe()” twice.
+      - type: single-choice
+        id: was-macht-aufruf
+        text:
+          de: Was passiert in Zeile 7, „stufe()“?
+          en: What happens in line 7, “stufe()”?
+        material:
+          - type: figure
+            image:
+              de: images/kiko-up-einstieg-de.svg
+              en: images/kiko-up-einstieg-en.svg
+            alt:
+              de: "Python-Programm mit Zeilennummern: 1 def stufe():; 2 eingerückt vorwaerts(); 3 eingerückt links(); 4 eingerückt vorwaerts(); 5 eingerückt rechts(); 6 (leere Zeile); 7 stufe(); 8 stufe()"
+              en: "Python program with line numbers: 1 def stufe():; 2 indented forward(); 3 indented left(); 4 indented forward(); 5 indented right(); 6 (empty line); 7 stufe(); 8 stufe()"
+            caption:
+              de: Leas Programm
+              en: Lea's program
+            source:
+              de: eigene Darstellung nach lernapps.net/coding
+              en: own rendering after lernapps.net/coding
+            licence: CC-BY-4.0
+        options:
+          - text:
+              de: Kiko lernt hier den Befehl „stufe“.
+              en: Kiko learns the command “stufe” here.
+            correct: false
+            info:
+              de: Gelernt hat Kiko den Befehl schon in Zeile 1 bis 5. Zeile 7 benutzt ihn.
+              en: Kiko already learned the command in lines 1 to 5. Line 7 uses it.
+          - text:
+              de: Nichts, weil „stufe“ kein Befehl von Kiko ist.
+              en: Nothing, because “stufe” is not one of Kiko's commands.
+            correct: false
+            info:
+              de: Seit Zeile 1 ist es einer. „def“ bringt Kiko den Befehl bei.
+              en: Since line 1 it is one. “def” teaches Kiko the command.
+          - text:
+              de: Kiko macht nur Zeile 2.
+              en: Kiko only does line 2.
+            correct: false
+            info:
+              de: Alle eingerückten Zeilen unter „def stufe():“ gehören zum Befehl.
+              en: All indented lines under “def stufe():” belong to the command.
+          - text:
+              de: Kiko führt die Zeilen 2 bis 5 aus, also eine ganze Stufe.
+              en: Kiko carries out lines 2 to 5, so one whole step.
+            correct: true
+            info:
+              de: Der Aufruf „stufe()“ springt in den neuen Befehl und danach zurück zu Zeile 8.
+              en: The call “stufe()” jumps into the new command and then back to line 8.
+        explanation:
+          de: "Jeder Aufruf von „stufe()“ führt alle Zeilen des neuen Befehls aus. Zwei Aufrufe: zwei Stufen."
+          en: "Each call of “stufe()” carries out all lines of the new command. Two calls: two steps."
+  - type: section
+    id: idee
+    title:
+      de: Definieren und aufrufen
+      en: Defining and calling
+    blocks:
+      - type: definition
+        term:
+          de: Unterprogramm
+          en: subroutine
+        explanation:
+          de: "Ein Unterprogramm ist ein neuer Befehl, den du Kiko beibringst: ein Name und darunter die Zeilen, die er ausführen soll. In Python heißt es Funktion und beginnt mit „def“, im Pseudocode mit „BEFEHL … ENDE BEFEHL“."
+          en: "A subroutine (also called a procedure or function) is a new command you teach Kiko: a name and below it the lines it should carry out. In Python you write “def”, in pseudocode “COMMAND … END COMMAND”."
+      - type: figure
+        image:
+          de: images/kiko-up-struktogramm-de.svg
+          en: images/kiko-up-struktogramm-en.svg
+        alt:
+          de: "Zwei Struktogramme. Oben „BEFEHL stufe()“ mit gehe vorwärts, drehe dich nach links, gehe vorwärts, drehe dich nach rechts. Darunter das Hauptprogramm: zweimal ein Kasten „stufe()“ mit doppelten Seitenlinien."
+          en: "Two structograms. At the top “COMMAND stufe()” with move forward, turn left, move forward, turn right. Below it the main program: twice a box “stufe()” with double side lines."
+        caption:
+          de: "Im Struktogramm hat ein Aufruf doppelte Seitenlinien. Oben das Unterprogramm, unten das Hauptprogramm."
+          en: "In a structogram a call has double side lines. At the top the subroutine, below it the main program."
+        source:
+          de: eigene Zeichnung nach lernapps.net/coding
+          en: own drawing after lernapps.net/coding
+        licence: CC-BY-4.0
+      - type: text
+        text:
+          de: |-
+            - **Definieren:** Mit „def stufe():“ und den eingerückten Zeilen darunter lernt Kiko den Befehl. Dabei bewegt er sich noch nicht.
+            - **Aufrufen:** Erst „stufe()“ lässt Kiko die Zeilen ausführen, so oft du den Befehl aufrufst.
+          en: |-
+            - **Defining:** with “def stufe():” and the indented lines below it, Kiko learns the command. It doesn't move yet.
+            - **Calling:** only “stufe()” makes Kiko carry out the lines, as often as you call the command.
+      - type: note
+        title:
+          de: Merke
+          en: Remember
+        blocks:
+          - type: text
+            text:
+              de: >-
+                Die Definition steht vor dem ersten Aufruf. Beim Aufruf gehören die Klammern dazu: „stufe()“. Ein
+                Unterprogramm lohnt sich, wenn sich ein Teil wiederholt oder einen eigenen Namen verdient.
+              en: >-
+                The definition comes before the first call. The brackets belong to the call: “stufe()”. A subroutine is
+                worth it when a part repeats or deserves a name of its own.
+  - type: section
+    id: ausprobieren
+    title:
+      de: Selbst ausprobieren
+      en: Try it yourself
+    blocks:
+      - type: text
+        text:
+          de: |-
+            **In der Werkstatt, Challenge:**
+
+            1. Öffne die [Challenge „Drei Quadrate“](https://lernapps.net/coding/app/?c=7VbNbuM2EH6VAU8JIDtOEyywurVYtIf20MLbyy5yGIkjkTBFaknKih0YyDv0uu2T7G3fJE9SDGXLcuJssfeeZJjz8_Gb0ffpQVTONxhFfp0JLUUuVnrlZp2N5Fvvao9NM7sWmYg6GhL5g5AkcvHOk4Y_OpQeI4lMkBW5eK88EYRPHXoKYpeJiGF1TMEAv-8rwpZ0qSxFIG0PdaCzEmpSESRam06W8euXcgU96Uh-Dr_qlYPgjAE57Q-WCrKkLVpJ_lDbzmFZKk-6AIlhbCKx-vrFA5oAf04vmYOkCj4NUReXOTQ6giQLH0gbsiBprBFAok8MzeEdQ_XdJBOCA-yqjLsGkJoGsLXHjuwRM9kYIimy8yN9BHs0ID32AXBPJqCVEBVZaNyaAjgLCIWOB0aU64xMORCnM4CgJUGxSc85_Ow8RIUxg97rSFxxbJCadcW-_wsyeh1VijfaMoBqmlyQcT0wnPeMsURjTungpilhQFd72owQsW0J_ZzXpXfeSN6XuGl5Y2LneecysSYftLNpR0tnK11z1FaT4WeD2or844MIIheeWsKY9rWhwMdcyXYNl0HTkchvdpkonNx8T87t85yykSITFhsOrUkxTPR1SAEv0xe7u112JlN6UjQz2q7CLCW8XuMt1zhfJURdxZlypTpWOB_5n0jfLL7ZY1j7aZeESYSIPjJz9yL_YZGJjciv-dlru-IpvV3sdiwIzpnC3Yv84wHJCwKGPzyVKu7_ObndMxi9JkleubQmJ6Il7iaovndF_h_36-POhNGNjom4EKkNPPEFD5dCTEGZKBWVK_4tCm3krDYsyc8nlO81Il_wrJS2cQCZ3OIXtFtwBVlglYzP9ejp8a9RhDO4hd-IfNJ9SsZRk2fjiNlRf8_J-AWfVs7P0mHyH608wbY_JlhXqr0BTStfjrL94yBta_IbiK6F2lE4B_egkhloK8lGkqzMtxBaLClkE308p7EX_LtyPh0mP9AxQOzdPnqsWXU-KvKXrKh7LpPPgaTm1PEyGN4eqJnrtJQ5X5HYNw3pigb6bmYNTgUdu8p31WDXEi2WKnkl72NNW1eTpQaWvD_wZrGnjm19ZOynxES63Og4GeCER0NVBKxR2xwQjHPt4CFsLWEC5QbSO3zGH7nzwbNastC1c7G7y8RaU8_WQvesAAWW6QOl82b8TrnSdvgk0qsZmtp5HVVD9mqNXmNhyF6dbDFdHa71WuI3c_l1woKO7T90acFg23lYMnfw9PjPydzo6fHzSCWWK4huuCbWHPx52RXedZHX4unxb7Hb7f4F). Kiko zeichnet Linien.
+            2. Schreib „def quadrat():“ und rück die Zeilen, die das Quadrat zeichnen, darunter ein.
+            3. Ruf „quadrat()“ in einer Schleife dreimal auf, jedes Mal gefolgt von den Zeilen, die Kiko weiterschieben: „stift_hoch()“ hebt den Stift, „stift_runter()“ setzt ihn ab.
+            4. Drück „Start“ und vergleich mit den drei grauen Quadraten.
+
+            **Ohne Computer:** Denk dir einen neuen Befehl für deinen Schulweg aus, zum Beispiel „ampel()“, und schreib auf, welche Schritte dazugehören.
+          en: |-
+            **In the workshop, challenge:**
+
+            1. Open the [challenge “Three squares”](https://lernapps.net/coding/en/app/?c=7VbNbuM2EH6VAU8JIDtOEyywurVYtIf20MLbyy5yGIkjkTBFaknKih0YyDv0uu2T7G3fJE9SDGXLcuJssfeeZJjz8_Gb0ffpQVTONxhFfp0JLUUuVnrlZp2N5Fvvao9NM7sWmYg6GhL5g5AkcvHOk4Y_OpQeI4lMkBW5eK88EYRPHXoKYpeJiGF1TMEAv-8rwpZ0qSxFIG0PdaCzEmpSESRam06W8euXcgU96Uh-Dr_qlYPgjAE57Q-WCrKkLVpJ_lDbzmFZKk-6AIlhbCKx-vrFA5oAf04vmYOkCj4NUReXOTQ6giQLH0gbsiBprBFAok8MzeEdQ_XdJBOCA-yqjLsGkJoGsLXHjuwRM9kYIimy8yN9BHs0ID32AXBPJqCVEBVZaNyaAjgLCIWOB0aU64xMORCnM4CgJUGxSc85_Ow8RIUxg97rSFxxbJCadcW-_wsyeh1VijfaMoBqmlyQcT0wnPeMsURjTungpilhQFd72owQsW0J_ZzXpXfeSN6XuGl5Y2LneecysSYftLNpR0tnK11z1FaT4WeD2or844MIIheeWsKY9rWhwMdcyXYNl0HTkchvdpkonNx8T87t85yykSITFhsOrUkxTPR1SAEv0xe7u112JlN6UjQz2q7CLCW8XuMt1zhfJURdxZlypTpWOB_5n0jfLL7ZY1j7aZeESYSIPjJz9yL_YZGJjciv-dlru-IpvV3sdiwIzpnC3Yv84wHJCwKGPzyVKu7_ObndMxi9JkleubQmJ6Il7iaovndF_h_36-POhNGNjom4EKkNPPEFD5dCTEGZKBWVK_4tCm3krDYsyc8nlO81Il_wrJS2cQCZ3OIXtFtwBVlglYzP9ejp8a9RhDO4hd-IfNJ9SsZRk2fjiNlRf8_J-AWfVs7P0mHyH608wbY_JlhXqr0BTStfjrL94yBta_IbiK6F2lE4B_egkhloK8lGkqzMtxBaLClkE308p7EX_LtyPh0mP9AxQOzdPnqsWXU-KvKXrKh7LpPPgaTm1PEyGN4eqJnrtJQ5X5HYNw3pigb6bmYNTgUdu8p31WDXEi2WKnkl72NNW1eTpQaWvD_wZrGnjm19ZOynxES63Og4GeCER0NVBKxR2xwQjHPt4CFsLWEC5QbSO3zGH7nzwbNastC1c7G7y8RaU8_WQvesAAWW6QOl82b8TrnSdvgk0qsZmtp5HVVD9mqNXmNhyF6dbDFdHa71WuI3c_l1woKO7T90acFg23lYMnfw9PjPydzo6fHzSCWWK4huuCbWHPx52RXedZHX4unxb7Hb7f4F). Kiko draws lines.
+            2. Write “def quadrat():” and indent the lines that draw the square below it.
+            3. Call “quadrat()” three times in a loop, each time followed by the lines that move Kiko on: “pen_up()” lifts the pen, “pen_down()” puts it down.
+            4. Press “Run” and compare with the three grey squares.
+
+            **Without a computer:** think of a new command for your way to school, for example “traffic_light()”, and write down which steps belong to it.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: number
+        id: definition-ohne-aufruf
+        text:
+          de: Wie oft geht Kiko bei Bens Programm vorwärts?
+          en: How many times does Kiko move forward with Ben's program?
+        material:
+          - type: figure
+            image:
+              de: images/kiko-up-ohne-aufruf-de.svg
+              en: images/kiko-up-ohne-aufruf-en.svg
+            alt:
+              de: "Python-Programm mit Zeilennummern: 1 def zwei():; 2 eingerückt vorwaerts(); 3 eingerückt vorwaerts(); 4 (leere Zeile); 5 vorwaerts()"
+              en: "Python program with line numbers: 1 def zwei():; 2 indented forward(); 3 indented forward(); 4 (empty line); 5 forward()"
+            caption:
+              de: Bens Programm
+              en: Ben's program
+            source:
+              de: eigene Darstellung nach lernapps.net/coding
+              en: own rendering after lernapps.net/coding
+            licence: CC-BY-4.0
+        answer: 1
+        tolerance: 0
+        mistakes:
+          - answer: 3
+            message:
+              de: Zeile 2 und 3 laufen nur, wenn „zwei()“ aufgerufen wird. Das passiert hier nie.
+              en: Lines 2 and 3 only run when “zwei()” is called. That never happens here.
+          - answer: 2
+            message:
+              de: Die Definition allein bewegt Kiko nicht. Nur Zeile 5 läuft.
+              en: The definition alone doesn't move Kiko. Only line 5 runs.
+        explanation:
+          de: Ben hat „zwei“ definiert, aber nie aufgerufen. Kiko geht nur in Zeile 5 vorwärts.
+          en: Ben defined “zwei” but never called it. Kiko only moves forward in line 5.
+      - type: generated
+        id: befehle-durch-aufrufe
+        given:
+          a: { int: [2, 6] }
+          b: { int: [2, 5] }
+        where: ["a != b", "a * b != a + b"]
+        task:
+          text:
+            de: "Ein Unterprogramm hat {{b}} Befehle. Das Hauptprogramm ruft es in „for i in range({{a}}):“ einmal je Durchlauf auf, sonst nichts. Wie viele Befehle führt Kiko insgesamt aus?"
+            en: "A subroutine has {{b}} commands. The main program calls it once per pass in “for i in range({{a}}):”, nothing else. How many commands does Kiko carry out in total?"
+        answer: { value: "a * b", compare: { number: { format: integer } } }
+        mistakes:
+          - value: "a + b"
+            message:
+              de: Du hast addiert. Jeder der {{a}} Aufrufe führt alle {{b}} Befehle aus.
+              en: You added. Each of the {{a}} calls carries out all {{b}} commands.
+          - value: "b"
+            message:
+              de: Das ist ein Aufruf. Das Unterprogramm wird {{a}}-mal aufgerufen.
+              en: That is one call. The subroutine is called {{a}} times.
+          - value: "a"
+            message:
+              de: Das ist die Zahl der Aufrufe. Jeder bringt {{b}} Befehle.
+              en: That is the number of calls. Each brings {{b}} commands.
+        hint:
+          de: Wie viele Befehle bringt ein einziger Aufruf?
+          en: How many commands does a single call bring?
+        steps:
+          - de: "Ein Aufruf: {{b}} Befehle."
+            en: "One call: {{b}} commands."
+          - de: "{{a}} Aufrufe: {{a}} · {{b}} = {{answer}}."
+            en: "{{a}} calls: {{a}} · {{b}} = {{answer}}."
+      - type: single-choice
+        id: teil-finden
+        text:
+          de: Selin will das Programm kürzer schreiben. Welche Zeilen lohnen sich als Unterprogramm?
+          en: Selin wants to write the program more briefly. Which lines are worth making a subroutine?
+        material:
+          - type: figure
+            image:
+              de: images/kiko-up-teil-de.svg
+              en: images/kiko-up-teil-en.svg
+            alt:
+              de: "Python-Programm mit Zeilennummern: 1 vorwaerts(); 2 links(); 3 vorwaerts(); 4 rechts(); 5 vorwaerts(); 6 links(); 7 vorwaerts(); 8 rechts()"
+              en: "Python program with line numbers: 1 forward(); 2 left(); 3 forward(); 4 right(); 5 forward(); 6 left(); 7 forward(); 8 right()"
+            caption:
+              de: Ein langes Programm
+              en: A long program
+            source:
+              de: eigene Darstellung nach lernapps.net/coding
+              en: own rendering after lernapps.net/coding
+            licence: CC-BY-4.0
+        options:
+          - text: { de: Zeile 1 und 2, en: lines 1 and 2 }
+            correct: false
+            info:
+              de: Danach folgt nicht noch einmal „vorwaerts(), links()“, sondern „vorwaerts(), rechts()“. Das Muster ist länger.
+              en: What follows is not “forward(), left()” again but “forward(), right()”. The pattern is longer.
+          - text: { de: Zeile 1 bis 4, en: lines 1 to 4 }
+            correct: true
+            info:
+              de: Zeile 5 bis 8 sind genau dieselben vier Befehle. Mit einem Unterprogramm reichen zwei Aufrufe.
+              en: Lines 5 to 8 are exactly the same four commands. With a subroutine two calls are enough.
+          - text: { de: nur Zeile 8, en: only line 8 }
+            correct: false
+            info:
+              de: Für einen einzigen Befehl lohnt sich kein neuer Befehl.
+              en: A single command is not worth a new command.
+          - text: { de: alle 8 Zeilen, en: all 8 lines }
+            correct: false
+            info:
+              de: Dann hättest du ein Unterprogramm, das nur einmal aufgerufen wird. Kürzer wird es nicht.
+              en: Then you'd have a subroutine that is called only once. It doesn't get shorter.
+        explanation:
+          de: Such den Teil, der sich wiederholt. Er wird zum Unterprogramm, hier eine Treppenstufe.
+          en: Look for the part that repeats. It becomes the subroutine, here a step of the stairs.
+      - type: true-false
+        id: schleife-im-unterprogramm
+        text:
+          de: "Lea fragt: „Darf in einem Unterprogramm auch eine Schleife stehen?“ Ben sagt: „Ja, darin darf alles stehen, was auch sonst im Programm stehen darf.“ Stimmt das?"
+          en: "Lea asks: “Can a subroutine contain a loop too?” Ben says: “Yes, it can contain anything that can also be in the program otherwise.” Is that true?"
+        answer: true
+        explanation:
+          de: In der Challenge „Drei Quadrate“ steht die Schleife des Quadrats im Unterprogramm.
+          en: In the challenge “Three squares” the loop of the square is inside the subroutine.
+  - type: section
+    id: weiter
+    title:
+      de: Wie es weitergeht
+      en: What comes next
+    blocks:
+      - type: text
+        text:
+          de: >-
+            Du kannst jetzt Unterprogramme definieren und aufrufen. Als Nächstes gibst du einem Unterprogramm beim Aufruf einen Wert mit, zum Beispiel wie weit Kiko gehen soll.
+          en: >-
+            You can now define and call subroutines. Next you give a subroutine a value when you call it, for example how far Kiko should go.

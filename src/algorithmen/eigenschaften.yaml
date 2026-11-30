@@ -57,19 +57,19 @@ blocks:
             licence: CC-BY-4.0
         options:
           - text:
-              de: Jede und jeder versteht etwas anderes darunter.
-              en: Everyone understands something different by it.
-            correct: true
-            info:
-              de: Ein Feld? Drei Felder? Bis zur Wand? Wer die Karte ausführt, muss raten.
-              en: One square? Three squares? Up to the wall? Whoever carries out the card has to guess.
-          - text:
               de: Kiko kann das gar nicht.
               en: Kiko can't do that at all.
             correct: false
             info:
               de: Gehen kann Kiko. Unklar ist nur, wie weit. Das gilt für „spring über die Wand“.
               en: Kiko can move. It's only unclear how far. That applies to “jump over the wall”.
+          - text:
+              de: Jede und jeder versteht etwas anderes darunter.
+              en: Everyone understands something different by it.
+            correct: true
+            info:
+              de: Ein Feld? Drei Felder? Bis zur Wand? Wer die Karte ausführt, muss raten.
+              en: One square? Three squares? Up to the wall? Whoever carries out the card has to guess.
           - text:
               de: Kiko hört dann nie mehr auf.
               en: Kiko then never stops.

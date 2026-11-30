@@ -1,0 +1,119 @@
+{
+  "format": 1,
+  "id": "kiko-tabelle-2",
+  "title": {
+    "de": "Ist der Weg frei?",
+    "en": "Is the way clear?"
+  },
+  "task": {
+    "de": "In der Kiste frei steht True, wenn vor Kiko keine Wand ist, sonst False. Du sagst voraus, welche Werte schritte und frei beim Ablauf haben. 1. Zähl, wie oft Zeile 6 läuft, und leg so viele Reihen an („Reihe dazu“). 2. Schreib in jede Reihe die Werte, die schritte und frei haben, nachdem Zeile 6 gelaufen ist. 3. Drück „Start“. Das Startfeld zählt nicht als Schritt.",
+    "en": "The box frei holds True when there is no wall in front of Kiko, else False. You predict which values schritte and frei have while the program runs. 1. Count how often line 6 runs and make that many rows (“Add row”). 2. Write into each row the values schritte and frei have after line 6 has run. 3. Press “Run”. The start square does not count as a step."
+  },
+  "world": {
+    "type": "labyrinth",
+    "version": 1,
+    "config": {
+      "map": ["#######", "#S...##", "####Z##", "#######"],
+      "facing": "east"
+    }
+  },
+  "toolbox": ["vorwaerts", "solange", "nicht", "wand-voraus", "setze", "variable", "rechne"],
+  "start": {
+    "main": [
+      {
+        "s": "set",
+        "name": "schritte",
+        "value": {
+          "e": "num",
+          "value": 0
+        }
+      },
+      {
+        "s": "set",
+        "name": "frei",
+        "value": {
+          "e": "not",
+          "a": {
+            "e": "sense",
+            "name": "wand-voraus",
+            "args": []
+          }
+        }
+      },
+      {
+        "s": "while",
+        "cond": {
+          "e": "var",
+          "name": "frei"
+        },
+        "body": [
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          },
+          {
+            "s": "set",
+            "name": "schritte",
+            "value": {
+              "e": "arith",
+              "op": "+",
+              "a": {
+                "e": "var",
+                "name": "schritte"
+              },
+              "b": {
+                "e": "num",
+                "value": 1
+              }
+            }
+          },
+          {
+            "s": "set",
+            "name": "frei",
+            "value": {
+              "e": "not",
+              "a": {
+                "e": "sense",
+                "name": "wand-voraus",
+                "args": []
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "limits": {
+    "steps": 100
+  },
+  "tests": [],
+  "checks": ["vorhersage"],
+  "vorhersage": {
+    "tabelle": {
+      "zeile": 6,
+      "variablen": ["schritte", "frei"]
+    }
+  },
+  "hints": [
+    {
+      "de": "not dreht eine Antwort um: Ist vor Kiko eine Wand (True), dann ist frei False.",
+      "en": "not turns an answer round: if there is a wall in front of Kiko (True), frei is False."
+    },
+    {
+      "de": "In der letzten Reihe steht Kiko vor der Wand. Danach prüft while frei: noch einmal und hört auf.",
+      "en": "In the last row Kiko stands in front of the wall. Then while frei: checks once more and stops."
+    }
+  ],
+  "view": "text",
+  "back": {
+    "url": {
+      "de": "/informatik-algorithmen/variablen/variable/",
+      "en": "/informatik-algorithmen/en/variablen/variable/"
+    },
+    "label": {
+      "de": "Zurück zur Seite „Variable“",
+      "en": "Back to the page “Variable”"
+    }
+  }
+}

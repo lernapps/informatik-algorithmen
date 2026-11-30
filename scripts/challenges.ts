@@ -9,7 +9,8 @@
 //    im deutschen Text /coding/app/?c=…, im englischen /coding/en/app/?c=….
 // 4. Jede Challenge ist auf der Seite verlinkt, auf die ihr back.url zeigt, in beiden Sprachen.
 // 5. Jede falsche Lösung challenges/<id>.falsch-<n>.json fällt durch (mindestens eine je Challenge).
-// 6. Eine Vorhersage-Aufgabe (Prüfung „vorhersage“) hat keine Musterlösung; ihr festes Startprogramm muss durchlaufen.
+// 6. Eine Vorhersage- oder Test-Aufgabe („vorhersage“, „testfall-findet-fehler“) hat keine Musterlösung; ihr festes
+//    Programm prüft das Prüfskript selbst.
 //
 // Aufruf: node scripts/challenges.ts          prüft alles (auch test/challenges.test.ts)
 //         node scripts/challenges.ts --links  gibt die Links je Challenge aus (zum Einfügen in eine Seite)
@@ -55,8 +56,11 @@ export function challenges(): { list: Challenge[]; problems: string[] } {
       checks?: unknown;
     };
     // Eine Vorhersage-Aufgabe (Prüfung „vorhersage“) hat keine Musterlösung: Lernende lesen das feste Startprogramm
-    // und sagen den Weg voraus. Das Prüfskript prüft, dass das Startprogramm durchläuft.
-    const prediction = Array.isArray(c.checks) && c.checks.includes("vorhersage");
+    // und sagen den Weg voraus. Das Prüfskript prüft, dass das Startprogramm durchläuft. Ebenso eine Test-Aufgabe
+    // („testfall-findet-fehler“): Das Programm ist gegeben, Lernende wählen das Rätsel, das den Fehler zeigt; das
+    // Prüfskript prüft, dass es in manchen Rätseln gelingt und in anderen scheitert.
+    const prediction =
+      Array.isArray(c.checks) && (c.checks.includes("vorhersage") || c.checks.includes("testfall-findet-fehler"));
     if (c.id !== id) fail(where, `"id" ist „${String(c.id)}“, der Dateiname sagt „${id}“.`);
     if (c.format !== 1) fail(where, `"format" ist ${String(c.format)}, das Prüfskript v1 kennt Format 1.`);
     if (c.world?.version !== 1) fail(where, `Die Welt hat Version ${String(c.world?.version)}, erwartet 1.`);
@@ -95,7 +99,7 @@ export function challenges(): { list: Challenge[]; problems: string[] } {
     // Falsche Lösungen (challenges/<id>.falsch-<n>.json): Jede muss das Prüfskript ablehnen. Mindestens eine.
     const wrong = all.filter((n) => n.startsWith(`${id}.falsch-`) && n.endsWith(".json")).sort();
     if (prediction && (wrong.length > 0 || all.includes(`${id}.loesung.json`)))
-      fail(where, "Eine Vorhersage-Aufgabe hat keine Musterlösung und keine falschen Lösungen.");
+      fail(where, "Eine Vorhersage- oder Test-Aufgabe hat keine Musterlösung und keine falschen Lösungen.");
     if (!prediction && wrong.length === 0)
       fail(where, `Es fehlt eine falsche Lösung challenges/${id}.falsch-1.json, die durchfallen muss.`);
     for (const w of wrong) {

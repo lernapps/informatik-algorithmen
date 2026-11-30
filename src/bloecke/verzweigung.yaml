@@ -68,16 +68,16 @@ blocks:
               en: own drawing, Kiko after lernapps.net/coding
             licence: CC-BY-4.0
         options:
-          - text: { de: Kiko endet auf Feld A., en: Kiko ends on square A. }
-            correct: true
-            info:
-              de: "Wand voraus? Ja: Kiko dreht sich nach rechts und schaut im Bild nach unten. Dann der Block nach der Verzweigung: ein Feld vorwärts."
-              en: "Wall ahead? Yes: Kiko turns right and faces down the board. Then the block after the selection: one square forward."
           - text: { de: Kiko endet auf Feld B., en: Kiko ends on square B. }
             correct: false
             info:
               de: Du hast beide Zweige ausgeführt. Kiko macht entweder „dann“ oder „sonst“, nie beides.
               en: You carried out both branches. Kiko does either “then” or “else”, never both.
+          - text: { de: Kiko endet auf Feld A., en: Kiko ends on square A. }
+            correct: true
+            info:
+              de: "Wand voraus? Ja: Kiko dreht sich nach rechts und schaut im Bild nach unten. Dann der Block nach der Verzweigung: ein Feld vorwärts."
+              en: "Wall ahead? Yes: Kiko turns right and faces down the board. Then the block after the selection: one square forward."
           - text: { de: Kiko läuft gegen die Wand., en: Kiko walks into the wall. }
             correct: false
             info:

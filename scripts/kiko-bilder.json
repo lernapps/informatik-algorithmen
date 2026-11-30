@@ -91,6 +91,69 @@
       "title": "Spielfeld 1 der Challenge „Um jede Ecke“",
       "map": ["########", "#S.....#", "######.#", "#Z.....#", "########"],
       "facing": "east"
+    },
+    "struktogramm-wo": {
+      "title": "Spielfeld mit Kiko und vier markierten Feldern A bis D",
+      "map": ["#######", "#.....#", "#.....#", "#.....#", "#.....#", "#S....#", "#######"],
+      "facing": "east",
+      "marks": {
+        "A": [4, 5],
+        "B": [3, 3],
+        "C": [3, 4],
+        "D": [2, 5]
+      }
+    },
+    "pap-wo": {
+      "title": "Spielfeld mit Kiko und vier markierten Feldern A bis D",
+      "map": ["#######", "#.....#", "#.....#", "#S....#", "#.....#", "#.....#", "#######"],
+      "facing": "east",
+      "marks": {
+        "A": [6, 6],
+        "B": [3, 2],
+        "C": [6, 2],
+        "D": [6, 3]
+      }
+    },
+    "ausfuehren-einstieg": {
+      "title": "Spielfeld mit Kiko in Spalte 2, Zeile 5",
+      "map": ["#######", "#.....#", "#.....#", "#.....#", "#S....#", "#.....#", "#######"],
+      "facing": "east"
+    },
+    "ausfuehren-schleife": {
+      "title": "Spielfeld mit Kiko in Spalte 2, Zeile 2",
+      "map": ["#######", "#S....#", "#.....#", "#.....#", "#.....#", "#.....#", "#######"],
+      "facing": "east"
+    },
+    "ausfuehren-wo": {
+      "title": "Spielfeld mit Kiko und vier markierten Feldern A bis D",
+      "map": ["#######", "#.....#", "#.....#", "#S....#", "#.....#", "#.....#", "#######"],
+      "facing": "east",
+      "marks": {
+        "A": [6, 5],
+        "B": [6, 3],
+        "C": [5, 5],
+        "D": [6, 4]
+      }
+    },
+    "testen-a": {
+      "title": "Spielfeld A: Gang mit Ecke nach 4 Feldern",
+      "map": ["#######", "#S....#", "#####Z#", "#######"],
+      "facing": "east"
+    },
+    "testen-b": {
+      "title": "Spielfeld B: Gang mit Ecke nach 5 Feldern",
+      "map": ["########", "#S.....#", "######Z#", "########"],
+      "facing": "east"
+    },
+    "testen-c": {
+      "title": "Spielfeld C: Raum mit Ecke nach 4 Feldern",
+      "map": ["#######", "#.....#", "#S....#", "#####Z#", "#######"],
+      "facing": "east"
+    },
+    "testen-grenzfall": {
+      "title": "Grenzfall: ein Gang mit nur einem freien Feld",
+      "map": ["####", "#SZ#", "####"],
+      "facing": "east"
     }
   },
   "programme": {
@@ -466,6 +529,1941 @@
           {
             "s": "cmd",
             "name": "rechts",
+            "args": []
+          }
+        ]
+      }
+    },
+    "struktogramm-einstieg-bloecke": {
+      "title": {
+        "de": "Ein Programm aus Blöcken",
+        "en": "A program made of blocks"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 4
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              }
+            ]
+          },
+          {
+            "s": "cmd",
+            "name": "rechts",
+            "args": []
+          },
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          }
+        ]
+      }
+    },
+    "struktogramm-einstieg": {
+      "als": "struktogramm",
+      "title": {
+        "de": "Dasselbe Programm als Struktogramm",
+        "en": "The same program as a structogram"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 4
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              }
+            ]
+          },
+          {
+            "s": "cmd",
+            "name": "rechts",
+            "args": []
+          },
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          }
+        ]
+      }
+    },
+    "struktogramm-bausteine": {
+      "als": "struktogramm",
+      "title": {
+        "de": "Ein Struktogramm mit allen drei Strukturblöcken",
+        "en": "A structogram with all three kinds of block"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          },
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 3
+            },
+            "body": [
+              {
+                "s": "if",
+                "cond": {
+                  "e": "sense",
+                  "name": "wand-voraus",
+                  "args": []
+                },
+                "then": [
+                  {
+                    "s": "cmd",
+                    "name": "links",
+                    "args": []
+                  }
+                ],
+                "else": [
+                  {
+                    "s": "cmd",
+                    "name": "vorwaerts",
+                    "args": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "struktogramm-wo": {
+      "als": "struktogramm",
+      "title": {
+        "de": "Ein Struktogramm mit Wiederholung",
+        "en": "A structogram with a loop"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 2
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              },
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              },
+              {
+                "s": "cmd",
+                "name": "links",
+                "args": []
+              }
+            ]
+          },
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          }
+        ]
+      }
+    },
+    "struktogramm-passt-bloecke": {
+      "title": {
+        "de": "Die Blöcke",
+        "en": "The blocks"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 3
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              },
+              {
+                "s": "cmd",
+                "name": "links",
+                "args": []
+              }
+            ]
+          },
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          }
+        ]
+      }
+    },
+    "struktogramm-passt-a": {
+      "als": "struktogramm",
+      "title": {
+        "de": "Struktogramm A",
+        "en": "Structogram A"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 3
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              }
+            ]
+          },
+          {
+            "s": "cmd",
+            "name": "links",
+            "args": []
+          },
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          }
+        ]
+      }
+    },
+    "struktogramm-passt-b": {
+      "als": "struktogramm",
+      "title": {
+        "de": "Struktogramm B",
+        "en": "Structogram B"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 3
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              },
+              {
+                "s": "cmd",
+                "name": "links",
+                "args": []
+              }
+            ]
+          },
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          }
+        ]
+      }
+    },
+    "struktogramm-passt-c": {
+      "als": "struktogramm",
+      "title": {
+        "de": "Struktogramm C",
+        "en": "Structogram C"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 3
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              },
+              {
+                "s": "cmd",
+                "name": "links",
+                "args": []
+              },
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "pap-einstieg-bloecke": {
+      "als": "bloecke",
+      "title": {
+        "de": "Ein Programm mit solange-Schleife als Blöcke",
+        "en": "A program with a while loop as blocks"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "while",
+            "cond": {
+              "e": "not",
+              "a": {
+                "e": "sense",
+                "name": "wand-voraus",
+                "args": []
+              }
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              }
+            ]
+          },
+          {
+            "s": "cmd",
+            "name": "rechts",
+            "args": []
+          }
+        ]
+      }
+    },
+    "pap-einstieg": {
+      "als": "pap",
+      "title": {
+        "de": "Ein Programmablaufplan mit Schleife",
+        "en": "A flowchart with a loop"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "while",
+            "cond": {
+              "e": "not",
+              "a": {
+                "e": "sense",
+                "name": "wand-voraus",
+                "args": []
+              }
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              }
+            ]
+          },
+          {
+            "s": "cmd",
+            "name": "rechts",
+            "args": []
+          }
+        ]
+      }
+    },
+    "pap-bausteine": {
+      "als": "pap",
+      "title": {
+        "de": "Ein Programmablaufplan mit allen Symbolen",
+        "en": "A flowchart with all symbols"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          },
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 3
+            },
+            "body": [
+              {
+                "s": "if",
+                "cond": {
+                  "e": "sense",
+                  "name": "wand-voraus",
+                  "args": []
+                },
+                "then": [
+                  {
+                    "s": "cmd",
+                    "name": "links",
+                    "args": []
+                  }
+                ],
+                "else": [
+                  {
+                    "s": "cmd",
+                    "name": "vorwaerts",
+                    "args": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "pap-wo": {
+      "als": "pap",
+      "title": {
+        "de": "Ein Programmablaufplan für Kiko",
+        "en": "A flowchart for Kiko"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "while",
+            "cond": {
+              "e": "not",
+              "a": {
+                "e": "sense",
+                "name": "wand-voraus",
+                "args": []
+              }
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              }
+            ]
+          },
+          {
+            "s": "cmd",
+            "name": "links",
+            "args": []
+          },
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          },
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          }
+        ]
+      }
+    },
+    "pap-passt-bloecke": {
+      "als": "bloecke",
+      "title": {
+        "de": "Die Blöcke",
+        "en": "The blocks"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 2
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              },
+              {
+                "s": "cmd",
+                "name": "rechts",
+                "args": []
+              }
+            ]
+          },
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          }
+        ]
+      }
+    },
+    "pap-passt-a": {
+      "als": "pap",
+      "title": {
+        "de": "Programmablaufplan A",
+        "en": "Flowchart A"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 2
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              }
+            ]
+          },
+          {
+            "s": "cmd",
+            "name": "rechts",
+            "args": []
+          },
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          }
+        ]
+      }
+    },
+    "pap-passt-b": {
+      "als": "pap",
+      "title": {
+        "de": "Programmablaufplan B",
+        "en": "Flowchart B"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 2
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              },
+              {
+                "s": "cmd",
+                "name": "rechts",
+                "args": []
+              }
+            ]
+          },
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          }
+        ]
+      }
+    },
+    "pap-passt-c": {
+      "als": "pap",
+      "title": {
+        "de": "Programmablaufplan C",
+        "en": "Flowchart C"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 2
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              },
+              {
+                "s": "cmd",
+                "name": "rechts",
+                "args": []
+              },
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "pseudocode-passt-bloecke": {
+      "als": "bloecke",
+      "title": {
+        "de": "Die Blöcke",
+        "en": "The blocks"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 4
+            },
+            "body": [
+              {
+                "s": "if",
+                "cond": {
+                  "e": "sense",
+                  "name": "wand-voraus",
+                  "args": []
+                },
+                "then": [
+                  {
+                    "s": "cmd",
+                    "name": "rechts",
+                    "args": []
+                  }
+                ],
+                "else": [
+                  {
+                    "s": "cmd",
+                    "name": "vorwaerts",
+                    "args": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "pseudocode-einstieg": {
+      "als": "pseudocode",
+      "title": {
+        "de": "Bens Pseudocode",
+        "en": "Ben's pseudocode"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          },
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 3
+            },
+            "body": [
+              {
+                "s": "if",
+                "cond": {
+                  "e": "sense",
+                  "name": "wand-voraus",
+                  "args": []
+                },
+                "then": [
+                  {
+                    "s": "cmd",
+                    "name": "links",
+                    "args": []
+                  }
+                ],
+                "else": [
+                  {
+                    "s": "cmd",
+                    "name": "vorwaerts",
+                    "args": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "pseudocode-passt-a": {
+      "als": "pseudocode",
+      "title": {
+        "de": "Pseudocode A",
+        "en": "Pseudocode A"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 4
+            },
+            "body": [
+              {
+                "s": "if",
+                "cond": {
+                  "e": "sense",
+                  "name": "wand-voraus",
+                  "args": []
+                },
+                "then": [
+                  {
+                    "s": "cmd",
+                    "name": "vorwaerts",
+                    "args": []
+                  }
+                ],
+                "else": [
+                  {
+                    "s": "cmd",
+                    "name": "rechts",
+                    "args": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "pseudocode-passt-b": {
+      "als": "pseudocode",
+      "title": {
+        "de": "Pseudocode B",
+        "en": "Pseudocode B"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 4
+            },
+            "body": [
+              {
+                "s": "if",
+                "cond": {
+                  "e": "sense",
+                  "name": "wand-voraus",
+                  "args": []
+                },
+                "then": [
+                  {
+                    "s": "cmd",
+                    "name": "rechts",
+                    "args": []
+                  }
+                ]
+              },
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "pseudocode-passt-c": {
+      "als": "pseudocode",
+      "title": {
+        "de": "Pseudocode C",
+        "en": "Pseudocode C"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 4
+            },
+            "body": [
+              {
+                "s": "if",
+                "cond": {
+                  "e": "sense",
+                  "name": "wand-voraus",
+                  "args": []
+                },
+                "then": [
+                  {
+                    "s": "cmd",
+                    "name": "rechts",
+                    "args": []
+                  }
+                ],
+                "else": [
+                  {
+                    "s": "cmd",
+                    "name": "vorwaerts",
+                    "args": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ueberfuehren-a": {
+      "als": "struktogramm",
+      "title": {
+        "de": "Struktogramm A",
+        "en": "Structogram A"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "while",
+            "cond": {
+              "e": "not",
+              "a": {
+                "e": "sense",
+                "name": "wand-voraus",
+                "args": []
+              }
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              }
+            ]
+          },
+          {
+            "s": "cmd",
+            "name": "links",
+            "args": []
+          },
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          },
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          }
+        ]
+      }
+    },
+    "ueberfuehren-b": {
+      "als": "struktogramm",
+      "title": {
+        "de": "Struktogramm B",
+        "en": "Structogram B"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "while",
+            "cond": {
+              "e": "not",
+              "a": {
+                "e": "sense",
+                "name": "wand-voraus",
+                "args": []
+              }
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              },
+              {
+                "s": "cmd",
+                "name": "links",
+                "args": []
+              }
+            ]
+          },
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          },
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          }
+        ]
+      }
+    },
+    "ueberfuehren-c": {
+      "als": "struktogramm",
+      "title": {
+        "de": "Struktogramm C",
+        "en": "Structogram C"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "while",
+            "cond": {
+              "e": "sense",
+              "name": "wand-voraus",
+              "args": []
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              }
+            ]
+          },
+          {
+            "s": "cmd",
+            "name": "links",
+            "args": []
+          },
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          },
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          }
+        ]
+      }
+    },
+    "ueberfuehren-ordnen": {
+      "als": "struktogramm",
+      "title": {
+        "de": "Ein Struktogramm mit Schachtelung",
+        "en": "A structogram with nesting"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 2
+            },
+            "body": [
+              {
+                "s": "while",
+                "cond": {
+                  "e": "not",
+                  "a": {
+                    "e": "sense",
+                    "name": "wand-voraus",
+                    "args": []
+                  }
+                },
+                "body": [
+                  {
+                    "s": "cmd",
+                    "name": "vorwaerts",
+                    "args": []
+                  }
+                ]
+              },
+              {
+                "s": "cmd",
+                "name": "rechts",
+                "args": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ueberfuehren-ende": {
+      "als": "struktogramm",
+      "title": {
+        "de": "Ein Struktogramm",
+        "en": "A structogram"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "while",
+            "cond": {
+              "e": "not",
+              "a": {
+                "e": "sense",
+                "name": "am-ziel",
+                "args": []
+              }
+            },
+            "body": [
+              {
+                "s": "if",
+                "cond": {
+                  "e": "sense",
+                  "name": "wand-voraus",
+                  "args": []
+                },
+                "then": [
+                  {
+                    "s": "cmd",
+                    "name": "rechts",
+                    "args": []
+                  }
+                ],
+                "else": [
+                  {
+                    "s": "cmd",
+                    "name": "vorwaerts",
+                    "args": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 2
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "links",
+                "args": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "text-einstieg-bloecke": {
+      "als": "bloecke",
+      "title": {
+        "de": "Das Programm als Blöcke",
+        "en": "The program as blocks"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 3
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              },
+              {
+                "s": "cmd",
+                "name": "links",
+                "args": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "text-einstieg": {
+      "als": "python",
+      "title": {
+        "de": "Dasselbe Programm als Python-Text",
+        "en": "The same program as Python text"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 3
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              },
+              {
+                "s": "cmd",
+                "name": "links",
+                "args": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "text-fehler": {
+      "als": "python",
+      "title": {
+        "de": "Bens Python-Programm",
+        "en": "Ben's Python program"
+      },
+      "texte": {
+        "de": ["for i in range(2):", "    vorwaerts()", "    links", "vorwaerts()"],
+        "en": ["for i in range(2):", "    forward()", "    left", "forward()"]
+      }
+    },
+    "text-einrueckung": {
+      "als": "python",
+      "title": {
+        "de": "Ein Python-Programm",
+        "en": "A Python program"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 3
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              },
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              }
+            ]
+          },
+          {
+            "s": "cmd",
+            "name": "links",
+            "args": []
+          },
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          }
+        ]
+      }
+    },
+    "ausfuehren-einstieg": {
+      "als": "python",
+      "title": {
+        "de": "Jonas Programm",
+        "en": "Jona's program"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          },
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          },
+          {
+            "s": "cmd",
+            "name": "links",
+            "args": []
+          },
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          }
+        ]
+      }
+    },
+    "ausfuehren-schleife": {
+      "als": "python",
+      "title": {
+        "de": "Ein Programm mit Schleife",
+        "en": "A program with a loop"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 2
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              },
+              {
+                "s": "cmd",
+                "name": "rechts",
+                "args": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ausfuehren-fehler": {
+      "als": "python",
+      "title": {
+        "de": "Das Programm zu Jonas Tabelle",
+        "en": "The program for Jona's table"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          },
+          {
+            "s": "cmd",
+            "name": "rechts",
+            "args": []
+          },
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          },
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          }
+        ]
+      }
+    },
+    "ausfuehren-wo": {
+      "als": "python",
+      "title": {
+        "de": "Ein Programm mit Sensor",
+        "en": "A program with a sensor"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "while",
+            "cond": {
+              "e": "not",
+              "a": {
+                "e": "sense",
+                "name": "wand-voraus",
+                "args": []
+              }
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              }
+            ]
+          },
+          {
+            "s": "cmd",
+            "name": "rechts",
+            "args": []
+          },
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          }
+        ]
+      }
+    },
+    "aendern-einstieg": {
+      "als": "python",
+      "title": {
+        "de": "Das Programm vom letzten Jahr",
+        "en": "Last year's program"
+      },
+      "texte": {
+        "de": [
+          "# zum Ziel laufen",
+          "while not am_ziel():",
+          "    # an der Wand abbiegen",
+          "    if wand_voraus():",
+          "        rechts()",
+          "    else:",
+          "        vorwaerts()"
+        ],
+        "en": [
+          "# walk to the goal",
+          "while not at_goal():",
+          "    # turn at the wall",
+          "    if wall_ahead():",
+          "        right()",
+          "    else:",
+          "        forward()"
+        ]
+      }
+    },
+    "aendern-quadrat": {
+      "als": "python",
+      "title": {
+        "de": "Ein Programm mit Kommentar",
+        "en": "A program with a comment"
+      },
+      "texte": {
+        "de": [
+          "# Kiko läuft ein Quadrat ab",
+          "for i in range(4):",
+          "    vorwaerts()",
+          "    vorwaerts()",
+          "    rechts()"
+        ],
+        "en": ["# Kiko walks round a square", "for i in range(4):", "    forward()", "    forward()", "    right()"]
+      }
+    },
+    "aendern-kommentar": {
+      "als": "python",
+      "title": {
+        "de": "Ein Programm mit fehlendem Kommentar",
+        "en": "A program with a missing comment"
+      },
+      "texte": {
+        "de": ["# ???", "while not wand_voraus():", "    vorwaerts()", "rechts()"],
+        "en": ["# ???", "while not wall_ahead():", "    forward()", "right()"]
+      }
+    },
+    "aendern-auskommentiert": {
+      "als": "python",
+      "title": {
+        "de": "Ein Programm mit auskommentierter Zeile",
+        "en": "A program with a commented-out line"
+      },
+      "texte": {
+        "de": ["for i in range(3):", "    vorwaerts()", "    # vorwaerts()", "    links()", "vorwaerts()"],
+        "en": ["for i in range(3):", "    forward()", "    # forward()", "    left()", "forward()"]
+      }
+    },
+    "testen-einstieg": {
+      "als": "python",
+      "title": {
+        "de": "Bens Programm",
+        "en": "Ben's program"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 4
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              }
+            ]
+          },
+          {
+            "s": "cmd",
+            "name": "rechts",
+            "args": []
+          },
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          }
+        ]
+      }
+    },
+    "variable-einstieg": {
+      "als": "python",
+      "title": {
+        "de": "Jonas Programm",
+        "en": "Jona's program"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "set",
+            "name": "schritte",
+            "value": {
+              "e": "num",
+              "value": 0
+            }
+          },
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 3
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              },
+              {
+                "s": "set",
+                "name": "schritte",
+                "value": {
+                  "e": "arith",
+                  "op": "+",
+                  "a": {
+                    "e": "var",
+                    "name": "schritte"
+                  },
+                  "b": {
+                    "e": "num",
+                    "value": 1
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "variable-pseudocode": {
+      "als": "pseudocode",
+      "title": {
+        "de": "Dasselbe Programm als Pseudocode",
+        "en": "The same program as pseudocode"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "set",
+            "name": "schritte",
+            "value": {
+              "e": "num",
+              "value": 0
+            }
+          },
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 3
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              },
+              {
+                "s": "set",
+                "name": "schritte",
+                "value": {
+                  "e": "arith",
+                  "op": "+",
+                  "a": {
+                    "e": "var",
+                    "name": "schritte"
+                  },
+                  "b": {
+                    "e": "num",
+                    "value": 1
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "variable-zwei": {
+      "als": "python",
+      "title": {
+        "de": "Ein Programm mit zwei Variablen",
+        "en": "A program with two variables"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "set",
+            "name": "seite",
+            "value": {
+              "e": "num",
+              "value": 10
+            }
+          },
+          {
+            "s": "set",
+            "name": "laenge",
+            "value": {
+              "e": "num",
+              "value": 0
+            }
+          },
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 3
+            },
+            "body": [
+              {
+                "s": "set",
+                "name": "laenge",
+                "value": {
+                  "e": "arith",
+                  "op": "+",
+                  "a": {
+                    "e": "var",
+                    "name": "laenge"
+                  },
+                  "b": {
+                    "e": "var",
+                    "name": "seite"
+                  }
+                }
+              },
+              {
+                "s": "set",
+                "name": "seite",
+                "value": {
+                  "e": "arith",
+                  "op": "+",
+                  "a": {
+                    "e": "var",
+                    "name": "seite"
+                  },
+                  "b": {
+                    "e": "num",
+                    "value": 10
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "up-einstieg": {
+      "als": "python",
+      "title": {
+        "de": "Leas Programm",
+        "en": "Lea's program"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "call",
+            "name": "stufe",
+            "args": []
+          },
+          {
+            "s": "call",
+            "name": "stufe",
+            "args": []
+          }
+        ],
+        "procs": [
+          {
+            "name": "stufe",
+            "params": [],
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              },
+              {
+                "s": "cmd",
+                "name": "links",
+                "args": []
+              },
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              },
+              {
+                "s": "cmd",
+                "name": "rechts",
+                "args": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "up-struktogramm": {
+      "als": "struktogramm",
+      "title": {
+        "de": "Leas Programm als Struktogramm",
+        "en": "Lea's program as a structogram"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "call",
+            "name": "stufe",
+            "args": []
+          },
+          {
+            "s": "call",
+            "name": "stufe",
+            "args": []
+          }
+        ],
+        "procs": [
+          {
+            "name": "stufe",
+            "params": [],
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              },
+              {
+                "s": "cmd",
+                "name": "links",
+                "args": []
+              },
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              },
+              {
+                "s": "cmd",
+                "name": "rechts",
+                "args": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "up-ohne-aufruf": {
+      "als": "python",
+      "title": {
+        "de": "Bens Programm",
+        "en": "Ben's program"
+      },
+      "texte": {
+        "de": ["def zwei():", "    vorwaerts()", "    vorwaerts()", "", "vorwaerts()"],
+        "en": ["def zwei():", "    forward()", "    forward()", "", "forward()"]
+      }
+    },
+    "up-teil": {
+      "als": "python",
+      "title": {
+        "de": "Ein langes Programm",
+        "en": "A long program"
+      },
+      "texte": {
+        "de": [
+          "vorwaerts()",
+          "links()",
+          "vorwaerts()",
+          "rechts()",
+          "vorwaerts()",
+          "links()",
+          "vorwaerts()",
+          "rechts()"
+        ],
+        "en": ["forward()", "left()", "forward()", "right()", "forward()", "left()", "forward()", "right()"]
+      }
+    },
+    "param-einstieg": {
+      "als": "python",
+      "title": {
+        "de": "Jonas Programm",
+        "en": "Jona's program"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "call",
+            "name": "gang",
+            "args": [
+              {
+                "e": "num",
+                "value": 3
+              }
+            ]
+          },
+          {
+            "s": "cmd",
+            "name": "rechts",
+            "args": []
+          },
+          {
+            "s": "call",
+            "name": "gang",
+            "args": [
+              {
+                "e": "num",
+                "value": 2
+              }
+            ]
+          }
+        ],
+        "procs": [
+          {
+            "name": "gang",
+            "params": ["laenge"],
+            "body": [
+              {
+                "s": "repeat",
+                "times": {
+                  "e": "var",
+                  "name": "laenge"
+                },
+                "body": [
+                  {
+                    "s": "cmd",
+                    "name": "vorwaerts",
+                    "args": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "param-pseudocode": {
+      "als": "pseudocode",
+      "title": {
+        "de": "Jonas Programm als Pseudocode",
+        "en": "Jona's program as pseudocode"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "call",
+            "name": "gang",
+            "args": [
+              {
+                "e": "num",
+                "value": 3
+              }
+            ]
+          },
+          {
+            "s": "cmd",
+            "name": "rechts",
+            "args": []
+          },
+          {
+            "s": "call",
+            "name": "gang",
+            "args": [
+              {
+                "e": "num",
+                "value": 2
+              }
+            ]
+          }
+        ],
+        "procs": [
+          {
+            "name": "gang",
+            "params": ["laenge"],
+            "body": [
+              {
+                "s": "repeat",
+                "times": {
+                  "e": "var",
+                  "name": "laenge"
+                },
+                "body": [
+                  {
+                    "s": "cmd",
+                    "name": "vorwaerts",
+                    "args": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "param-quadrat": {
+      "als": "python",
+      "title": {
+        "de": "Ein Unterprogramm mit Parameter",
+        "en": "A subroutine with a parameter"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "call",
+            "name": "quadrat",
+            "args": [
+              {
+                "e": "num",
+                "value": 20
+              }
+            ]
+          },
+          {
+            "s": "call",
+            "name": "quadrat",
+            "args": [
+              {
+                "e": "num",
+                "value": 40
+              }
+            ]
+          }
+        ],
+        "procs": [
+          {
+            "name": "quadrat",
+            "params": ["seite"],
+            "body": [
+              {
+                "s": "repeat",
+                "times": {
+                  "e": "num",
+                  "value": 4
+                },
+                "body": [
+                  {
+                    "s": "cmd",
+                    "name": "gehe",
+                    "args": [
+                      {
+                        "e": "var",
+                        "name": "seite"
+                      }
+                    ]
+                  },
+                  {
+                    "s": "cmd",
+                    "name": "drehe-links-um",
+                    "args": [
+                      {
+                        "e": "num",
+                        "value": 90
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "struktogramm-zeichnen-bloecke": {
+      "als": "bloecke",
+      "title": {
+        "de": "Die Blöcke",
+        "en": "The blocks"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "cmd",
+            "name": "links",
+            "args": []
+          },
+          {
+            "s": "repeat",
+            "times": {
+              "e": "num",
+              "value": 2
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              },
+              {
+                "s": "cmd",
+                "name": "rechts",
+                "args": []
+              }
+            ]
+          },
+          {
+            "s": "cmd",
+            "name": "vorwaerts",
+            "args": []
+          }
+        ]
+      }
+    },
+    "pap-zeichnen-bloecke": {
+      "als": "bloecke",
+      "title": {
+        "de": "Die Blöcke",
+        "en": "The blocks"
+      },
+      "program": {
+        "main": [
+          {
+            "s": "while",
+            "cond": {
+              "e": "not",
+              "a": {
+                "e": "sense",
+                "name": "wand-voraus",
+                "args": []
+              }
+            },
+            "body": [
+              {
+                "s": "cmd",
+                "name": "vorwaerts",
+                "args": []
+              }
+            ]
+          },
+          {
+            "s": "cmd",
+            "name": "links",
             "args": []
           }
         ]

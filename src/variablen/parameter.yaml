@@ -1,0 +1,274 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Parameter
+  en: Parameters
+description:
+  de: "Einem Unterprogramm beim Aufruf einen Wert mitgeben: Parameter und Argument."
+  en: "Giving a subroutine a value when calling it: parameter and argument."
+competencies: [parameter]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Wie weit soll Kiko gehen?
+      en: How far should Kiko go?
+    blocks:
+      - type: text
+        text:
+          de: |-
+            **Jona:** Meine Gänge sind verschieden lang. Ich will nicht für jede Länge einen eigenen Befehl.
+
+            **Selin:** Dann sag dem Befehl beim Aufruf, wie weit.
+
+            **Jona:** So, mit einer Zahl in den Klammern?
+          en: |-
+            **Jona:** My corridors have different lengths. I don't want a separate command for every length.
+
+            **Selin:** Then tell the command how far when you call it.
+
+            **Jona:** Like this, with a number in the brackets?
+      - type: single-choice
+        id: was-heisst-gang-drei
+        text:
+          de: Was passiert in Zeile 5, „gang(3)“?
+          en: What happens in line 5, “gang(3)”?
+        material:
+          - type: figure
+            image:
+              de: images/kiko-param-einstieg-de.svg
+              en: images/kiko-param-einstieg-en.svg
+            alt:
+              de: "Python-Programm mit Zeilennummern: 1 def gang(laenge):; 2 eingerückt for i in range(laenge):; 3 doppelt eingerückt vorwaerts(); 4 (leere Zeile); 5 gang(3); 6 rechts(); 7 gang(2)"
+              en: "Python program with line numbers: 1 def gang(laenge):; 2 indented for i in range(laenge):; 3 indented twice forward(); 4 (empty line); 5 gang(3); 6 right(); 7 gang(2)"
+            caption:
+              de: Jonas Programm
+              en: Jona's program
+            source:
+              de: eigene Darstellung nach lernapps.net/coding
+              en: own rendering after lernapps.net/coding
+            licence: CC-BY-4.0
+        options:
+          - text:
+              de: Das Unterprogramm wird 3-mal aufgerufen.
+              en: The subroutine is called 3 times.
+            correct: false
+            info:
+              de: Es wird einmal aufgerufen. Die 3 sagt, wie weit Kiko in diesem einen Aufruf geht.
+              en: It is called once. The 3 says how far Kiko goes in this one call.
+          - text:
+              de: Kiko geht in den Gang mit der Nummer 3.
+              en: Kiko goes into the corridor with number 3.
+            correct: false
+            info:
+              de: Gänge haben keine Nummern. Die Zahl ist der Wert für „laenge“.
+              en: Corridors have no numbers. The number is the value for “laenge”.
+          - text:
+              de: Im Unterprogramm bekommt „laenge“ den Wert 3, also geht Kiko 3 Felder.
+              en: In the subroutine “laenge” gets the value 3, so Kiko moves 3 squares.
+            correct: true
+            info:
+              de: Die 3 kommt in „laenge“, und „range(laenge)“ lässt Kiko 3-mal vorwärts gehen.
+              en: The 3 goes into “laenge”, and “range(laenge)” makes Kiko move forward 3 times.
+          - text:
+              de: Kiko geht immer 3 Felder, auch bei „gang(2)“.
+              en: Kiko always moves 3 squares, even with “gang(2)”.
+            correct: false
+            info:
+              de: Bei jedem Aufruf bekommt „laenge“ den Wert neu. In Zeile 7 ist es 2.
+              en: With each call “laenge” gets its value anew. In line 7 it is 2.
+        explanation:
+          de: „laenge“ ist ein Parameter. Er bekommt bei jedem Aufruf den Wert aus den Klammern.
+          en: “laenge” is a parameter. It gets the value from the brackets with each call.
+  - type: section
+    id: idee
+    title:
+      de: Ein Wert beim Aufruf
+      en: A value when calling
+    blocks:
+      - type: definition
+        term:
+          de: Parameter
+          en: parameter
+        explanation:
+          de: "Ein Parameter ist eine Variable eines Unterprogramms, die beim Aufruf einen Wert bekommt. Den Wert beim Aufruf nennt man auch Argument."
+          en: "A parameter is a variable of a subroutine that gets a value when the subroutine is called. The value in the call is also called the argument."
+      - type: figure
+        image:
+          de: images/kiko-param-pseudocode-de.svg
+          en: images/kiko-param-pseudocode-en.svg
+        alt:
+          de: "Pseudocode mit Zeilennummern: 1 BEFEHL gang(laenge); 2 eingerückt WIEDERHOLE laenge MAL; 3 doppelt eingerückt gehe vorwärts; 4 eingerückt ENDE WIEDERHOLE; 5 ENDE BEFEHL; 6 gang(3); 7 drehe dich nach rechts; 8 gang(2)"
+          en: "Pseudocode with line numbers: 1 COMMAND gang(laenge); 2 indented REPEAT laenge TIMES; 3 indented twice move forward; 4 indented END REPEAT; 5 END COMMAND; 6 gang(3); 7 turn right; 8 gang(2)"
+        caption:
+          de: "Jonas Programm als Pseudocode: In Zeile 1 steht der Parameter „laenge“, in Zeile 6 und 8 der Wert beim Aufruf."
+          en: "Jona's program as pseudocode: line 1 has the parameter “laenge”, lines 6 and 8 the value in the call."
+        source:
+          de: eigene Darstellung nach lernapps.net/coding
+          en: own rendering after lernapps.net/coding
+        licence: CC-BY-4.0
+      - type: note
+        title:
+          de: Merke
+          en: Remember
+        blocks:
+          - type: text
+            text:
+              de: >-
+                Beim Aufruf steht für jeden Parameter genau ein Wert in den Klammern. Im Unterprogramm benutzt du den
+                Namen des Parameters, nicht die Zahl.
+              en: >-
+                In the call there is exactly one value in the brackets for each parameter. Inside the subroutine you use
+                the name of the parameter, not the number.
+  - type: section
+    id: ausprobieren
+    title:
+      de: Selbst ausprobieren
+      en: Try it yourself
+    blocks:
+      - type: text
+        text:
+          de: |-
+            **In der Werkstatt, Challenge 1:**
+
+            1. Öffne die [Challenge „Quadrate wachsen“](https://lernapps.net/coding/app/?c=1VbbatxIEP2Vop9i0IzHxgSitzVZggksWZLdwAY_tKSSVKjVPemu9vjCgD8km_zIvvlP_CVLtS7jcWzYh-xDnmampy6nTh_V0Y2qne81q_woU1SpXHXUucVae90jo18cqUwxsUGV36gKVa5-j7rymhE2umwDWpUptCpXb7zbkG0gfI7aY1DbTLEO3Zz3Wgf4wzL6tXeN130Pn4dKLw7gGqlsLTJQ36MHJAtjG-iJ4WQF7-gSjV3CW-ocBGcM6AI9VB4JZkRjGZvD8SqTrGgreDkmQ-Pd3bcMtDEIF85ChT6gKdDCr2WHoGNYwhsqJliCAi28m6iAgMSYQ4X1jDwdHeSpT4E28jVQa4H6_UmX8FpbCz7WgCFNtI9Px3o50fihRQixGFMfcKTNRl8FqLzeBNAjzeBqqbOWAcMSTiOPDLUumioFA7cecbqWmRo9tB4yoaAmMQO1dz2wYNA9Qum8RS-0XODMi4b1f-FEGsSAQAxkh5LzWEv40KKFUjoSw4a43ce1FPlsnDeV6Iev1qIgjl6EmKkL9IGcTaItna2pkahrQiOfvSar8k83KqhceVyj5iTiHoP8LZVs7KWMNhFVfrLNVOGqqzmn7CuVKat7CW2wlZbaNyEFfJd-vNqeb7MnMiuPLS4M2S4sUsLzNV5JjbnK_4_55CfE_PLHYT7fZiqw9iw4L6V0pq5UfnSyytSGbCc6erXabmWFOWcKd6nyTxPC79oNBx7LlseTwFTzonVlO__wURaCkvpYoW9dEnJ8uCVUpuYHS50_QLgnaHlmdrOPD91u6B1FPyruPFNr78qB0e_CEuIU-OhyfyoRD5Iw1BMnqIFxHeTRXokEMPA4Ydli2cl3VZCpFo0Rw3l8j_nITn4kt9iS5aF5csGz5Dvw1ujkdIMP1RAYW07__CZ7t8KwM57w5H5dwtkjlwEKPCzkZF3wp_akC4N71iIUiWnIPt6t8cZhmLZ04XXZIQeJqrB-rvnjlT52JvGmi7mz3E-a-z1rZpA7fXGyOoAW6e4bixtW4ozpfKi9hFOkHn6Jtdhl5_p-4OUj-mQkFeHEXj7DOl4dzFOe2cCoK4E_tyMWtBaCOOhes49yfOXi5EVZGiup40lWHvWUp-OCcCPuhJci90KX6Z0nejO_-hySHV6zqFto0zhP3PZoDyee7OF8FYfTGM_lPJcm-tUF7pr-Ff3dP2UH19HD-3Q397dfZ1Hd336ZOp3qsgN2oyQaifuyE9_97d9qu93-Cw). Kiko zeichnet Linien.
+            2. Gib „quadrat“ einen Parameter: „def quadrat(seite):“. Schreib im Unterprogramm „seite“ statt 40.
+            3. Ruf „quadrat“ mit 20, 40 und 60 auf, dann drück „Start“.
+
+            **Challenge 2:**
+
+            1. Öffne die [Challenge „Gänge mit Länge“](https://lernapps.net/coding/app/?c=dVXNbtw2EH6VAXNpAFmOC590bIwWQVKgqFsUcODDrDSSmKWG2-HQ67WxQB4kzcmPkZvfxE9SDLW7_gGsi0RyON_w43yfbl0fZUJ1zUnlfOcat_TLeLRCwYmU5OhnVzn1Gsg1t64j17jf7u94IJi8wqfy6SpH7Br3Por4LkqCtdcREALxoKPbVk4xLQ8JPvplhBRDgJs8wYWnUMMZCfxDAywoKY0KmBN0Qh4GEuyIYUblGs4wwd-sJCuJg-A0wYA8_BSQeKC34JNCasfI0GEFuCABSjBYTj9NJMBZgDwTw3k7ilet4ROmZFFzjv082S5D_DP3ttohM_T3PwS-UKkIeSgsJEsnOzIAc1-V6Xn2TGjMPECHN2uf2pLw4v5uDND5J1CYe-hI4COKUlMO-SuFrtotTFBIm8mAQlEFN5ZGgX07qiHW-4uYCR5jDh0MpKARdCQYIoYa_hoJ1rgBn2CyZLEHHYUsq6AfRoV2f49zcMqLHdUvmQYMQthtLLtQBYus4BUwrHGTYI1hmeBLTgqRS9GrGn7HJVmMLe75tpUZi6HFEGy9jwKE7XgoZu4pr2nXVdW-yTQLg2dYkK7J2H0fM2s5cEkMkctgwlUzz_6bUWgm1CdIitx5Hiyui5SAo1GQWWvr3HWU0Fnr6mZlzRtwsRHPOrrKXZEkH7lop43c-8ECJ1y55rN7c3hc5d6c13Vd7wf2PB_U9cVhMO-5rFyPrefBNY4wqduajGIMi3ht6a-irJFEk6tc8Ly0t1A7lom1p45kjMG0mZ-KxVXuoG3DSIqic9WeXfP51iXXOLsFVznGyY5st-4qhzKkEmFznC3VFYZMrjndXm4vK7eS2M4RzzcWQFtw84Ub7iJ2m0e4qXtEe3qwHeSl5d_aOSevyaotN-uak3fvjBVKWsIq147ULgvUjadwRCJk6njJQmOVNSdWyOhZ56KLN32YXpjLQjC3Y1LoclG0STaQ76kqAk4RYq8Q7u9yr9aTdOhqHLQpfeytPQV5oL12mr1SP8y9-URim5iBiTqzzxhXoCMqSOYEmAyK2D4OGJv0Osa22h3KzJUkKc2eZRZ5WuyFBIIxMQv79K25K7MZ76izQJJvR2AT4txckLmb3dQskO_vjJudGR78x1yj95IercSEdrpTXoIQn2EW4Rc003ICKS6E3O0sxBhiun7MVjtrtytPa9c4pWu73wW25Q-TJRx-NMee57-bXx5hGKJ4HSfi4ysUj4tAfHzQwvG-9tf2vLbN2hIX9Ah6keX-R7uEmyxwTl4JHr5-_2O_4eHrtz3SL9gu99a8wsHivh3i0sPX_9x2u_0f).
+            2. Lass „gang(laenge)“ mit einer Schleife „laenge“ Felder gehen.
+            3. Zähl die Felder jedes Gangs auf dem Spielfeld und ruf „gang“ dreimal auf, mit einer Drehung dazwischen. Dann drück „Start“.
+          en: |-
+            **In the workshop, challenge 1:**
+
+            1. Open the [challenge “Growing squares”](https://lernapps.net/coding/en/app/?c=1VbbatxIEP2Vop9i0IzHxgSitzVZggksWZLdwAY_tKSSVKjVPemu9vjCgD8km_zIvvlP_CVLtS7jcWzYh-xDnmampy6nTh_V0Y2qne81q_woU1SpXHXUucVae90jo18cqUwxsUGV36gKVa5-j7rymhE2umwDWpUptCpXb7zbkG0gfI7aY1DbTLEO3Zz3Wgf4wzL6tXeN130Pn4dKLw7gGqlsLTJQ36MHJAtjG-iJ4WQF7-gSjV3CW-ocBGcM6AI9VB4JZkRjGZvD8SqTrGgreDkmQ-Pd3bcMtDEIF85ChT6gKdDCr2WHoGNYwhsqJliCAi28m6iAgMSYQ4X1jDwdHeSpT4E28jVQa4H6_UmX8FpbCz7WgCFNtI9Px3o50fihRQixGFMfcKTNRl8FqLzeBNAjzeBqqbOWAcMSTiOPDLUumioFA7cecbqWmRo9tB4yoaAmMQO1dz2wYNA9Qum8RS-0XODMi4b1f-FEGsSAQAxkh5LzWEv40KKFUjoSw4a43ce1FPlsnDeV6Iev1qIgjl6EmKkL9IGcTaItna2pkahrQiOfvSar8k83KqhceVyj5iTiHoP8LZVs7KWMNhFVfrLNVOGqqzmn7CuVKat7CW2wlZbaNyEFfJd-vNqeb7MnMiuPLS4M2S4sUsLzNV5JjbnK_4_55CfE_PLHYT7fZiqw9iw4L6V0pq5UfnSyytSGbCc6erXabmWFOWcKd6nyTxPC79oNBx7LlseTwFTzonVlO__wURaCkvpYoW9dEnJ8uCVUpuYHS50_QLgnaHlmdrOPD91u6B1FPyruPFNr78qB0e_CEuIU-OhyfyoRD5Iw1BMnqIFxHeTRXokEMPA4Ydli2cl3VZCpFo0Rw3l8j_nITn4kt9iS5aF5csGz5Dvw1ujkdIMP1RAYW07__CZ7t8KwM57w5H5dwtkjlwEKPCzkZF3wp_akC4N71iIUiWnIPt6t8cZhmLZ04XXZIQeJqrB-rvnjlT52JvGmi7mz3E-a-z1rZpA7fXGyOoAW6e4bixtW4ozpfKi9hFOkHn6Jtdhl5_p-4OUj-mQkFeHEXj7DOl4dzFOe2cCoK4E_tyMWtBaCOOhes49yfOXi5EVZGiup40lWHvWUp-OCcCPuhJci90KX6Z0nejO_-hySHV6zqFto0zhP3PZoDyee7OF8FYfTGM_lPJcm-tUF7pr-Ff3dP2UH19HD-3Q397dfZ1Hd336ZOp3qsgN2oyQaifuyE9_97d9qu93-Cw). Kiko draws lines.
+            2. Give “quadrat” a parameter: “def quadrat(seite):”. Inside the subroutine write “seite” instead of 40.
+            3. Call “quadrat” with 20, 40 and 60, then press “Run”.
+
+            **Challenge 2:**
+
+            1. Open the [challenge “Corridors with a length”](https://lernapps.net/coding/en/app/?c=dVXNbtw2EH6VAXNpAFmOC590bIwWQVKgqFsUcODDrDSSmKWG2-HQ67WxQB4kzcmPkZvfxE9SDLW7_gGsi0RyON_w43yfbl0fZUJ1zUnlfOcat_TLeLRCwYmU5OhnVzn1Gsg1t64j17jf7u94IJi8wqfy6SpH7Br3Por4LkqCtdcREALxoKPbVk4xLQ8JPvplhBRDgJs8wYWnUMMZCfxDAywoKY0KmBN0Qh4GEuyIYUblGs4wwd-sJCuJg-A0wYA8_BSQeKC34JNCasfI0GEFuCABSjBYTj9NJMBZgDwTw3k7ilet4ROmZFFzjv082S5D_DP3ttohM_T3PwS-UKkIeSgsJEsnOzIAc1-V6Xn2TGjMPECHN2uf2pLw4v5uDND5J1CYe-hI4COKUlMO-SuFrtotTFBIm8mAQlEFN5ZGgX07qiHW-4uYCR5jDh0MpKARdCQYIoYa_hoJ1rgBn2CyZLEHHYUsq6AfRoV2f49zcMqLHdUvmQYMQthtLLtQBYus4BUwrHGTYI1hmeBLTgqRS9GrGn7HJVmMLe75tpUZi6HFEGy9jwKE7XgoZu4pr2nXVdW-yTQLg2dYkK7J2H0fM2s5cEkMkctgwlUzz_6bUWgm1CdIitx5Hiyui5SAo1GQWWvr3HWU0Fnr6mZlzRtwsRHPOrrKXZEkH7lop43c-8ECJ1y55rN7c3hc5d6c13Vd7wf2PB_U9cVhMO-5rFyPrefBNY4wqduajGIMi3ht6a-irJFEk6tc8Ly0t1A7lom1p45kjMG0mZ-KxVXuoG3DSIqic9WeXfP51iXXOLsFVznGyY5st-4qhzKkEmFznC3VFYZMrjndXm4vK7eS2M4RzzcWQFtw84Ub7iJ2m0e4qXtEe3qwHeSl5d_aOSevyaotN-uak3fvjBVKWsIq147ULgvUjadwRCJk6njJQmOVNSdWyOhZ56KLN32YXpjLQjC3Y1LoclG0STaQ76kqAk4RYq8Q7u9yr9aTdOhqHLQpfeytPQV5oL12mr1SP8y9-URim5iBiTqzzxhXoCMqSOYEmAyK2D4OGJv0Osa22h3KzJUkKc2eZRZ5WuyFBIIxMQv79K25K7MZ76izQJJvR2AT4txckLmb3dQskO_vjJudGR78x1yj95IercSEdrpTXoIQn2EW4Rc003ICKS6E3O0sxBhiun7MVjtrtytPa9c4pWu73wW25Q-TJRx-NMee57-bXx5hGKJ4HSfi4ysUj4tAfHzQwvG-9tf2vLbN2hIX9Ah6keX-R7uEmyxwTl4JHr5-_2O_4eHrtz3SL9gu99a8wsHivh3i0sPX_9x2u_0f).
+            2. Make “gang(laenge)” go “laenge” squares with a loop.
+            3. Count the squares of each corridor on the board and call “gang” three times, with a turn in between. Then press “Run”.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: generated
+        id: felder-insgesamt
+        given:
+          a: { int: [2, 6] }
+          b: { int: [2, 6] }
+        where: ["a != b", "a * b != a + b"]
+        task:
+          text:
+            de: "„gang(laenge)“ lässt Kiko „laenge“ Felder gehen. Das Programm ist „gang({{a}})“, dann „links()“, dann „gang({{b}})“. Wie viele Felder geht Kiko insgesamt?"
+            en: "“gang(laenge)” makes Kiko move “laenge” squares. The program is “gang({{a}})”, then “left()”, then “gang({{b}})”. How many squares does Kiko move in total?"
+        answer: { value: "a + b", compare: { number: { format: integer } } }
+        mistakes:
+          - value: "2"
+            message:
+              de: Das ist die Zahl der Aufrufe. Jeder Aufruf geht so viele Felder, wie in den Klammern steht.
+              en: That is the number of calls. Each call moves as many squares as the brackets say.
+          - value: "a * b"
+            message:
+              de: Du hast multipliziert. Die beiden Gänge kommen nacheinander, also addieren.
+              en: You multiplied. The two corridors come one after the other, so add.
+          - value: "a"
+            message:
+              de: Der zweite Aufruf fehlt noch.
+              en: The second call is still missing.
+        hint:
+          de: Was bekommt „laenge“ beim ersten Aufruf, was beim zweiten?
+          en: What does “laenge” get in the first call, what in the second?
+        steps:
+          - de: "Erster Aufruf: „laenge“ ist {{a}}. Zweiter Aufruf: „laenge“ ist {{b}}."
+            en: "First call: “laenge” is {{a}}. Second call: “laenge” is {{b}}."
+          - de: "{{a}} + {{b}} = {{answer}}."
+            en: "{{a}} + {{b}} = {{answer}}."
+      - type: number
+        id: pixel-insgesamt
+        text:
+          de: Wie viele Pixel lang sind alle Linien zusammen, die Kiko hier zeichnet?
+          en: How many pixels long are all the lines Kiko draws here, added together?
+        material:
+          - type: figure
+            image:
+              de: images/kiko-param-quadrat-de.svg
+              en: images/kiko-param-quadrat-en.svg
+            alt:
+              de: "Python-Programm mit Zeilennummern: 1 def quadrat(seite):; 2 eingerückt for i in range(4):; 3 doppelt eingerückt gehe(seite); 4 doppelt eingerückt drehe_links(90); 5 (leere Zeile); 6 quadrat(20); 7 quadrat(40)"
+              en: "Python program with line numbers: 1 def quadrat(seite):; 2 indented for i in range(4):; 3 indented twice move(seite); 4 indented twice turn_left(90); 5 (empty line); 6 quadrat(20); 7 quadrat(40)"
+            caption:
+              de: Das Programm
+              en: The program
+            source:
+              de: eigene Darstellung nach lernapps.net/coding
+              en: own rendering after lernapps.net/coding
+            licence: CC-BY-4.0
+        answer: 240
+        tolerance: 0
+        unit: { de: Pixel, en: pixels }
+        mistakes:
+          - answer: 60
+            message:
+              de: Jedes Quadrat hat 4 Seiten. 20 und 40 sind nur je eine Seite.
+              en: Each square has 4 sides. 20 and 40 are just one side each.
+          - answer: 160
+            message:
+              de: Das ist nur das zweite Quadrat. Das erste mit „seite“ = 20 kommt dazu.
+              en: That is only the second square. The first one with “seite” = 20 comes on top.
+          - answer: 80
+            message:
+              de: Das ist nur das erste Quadrat. Beim zweiten Aufruf ist „seite“ 40.
+              en: That is only the first square. In the second call “seite” is 40.
+        explanation:
+          de: "Erstes Quadrat: 4 · 20 = 80. Zweites: 4 · 40 = 160. Zusammen 240 Pixel."
+          en: "First square: 4 · 20 = 80. Second: 4 · 40 = 160. Together 240 pixels."
+      - type: matching
+        id: parameter-oder-argument
+        text:
+          de: Was ist was in „def gang(laenge):“ und im Aufruf „gang(3)“?
+          en: What is what in “def gang(laenge):” and in the call “gang(3)”?
+        pairs:
+          - left: { de: „laenge“ in der Zeile mit def, en: “laenge” in the line with def }
+            right: { de: Parameter, en: parameter }
+          - left: { de: „3“ im Aufruf, en: “3” in the call }
+            right: { de: Wert beim Aufruf, en: argument }
+          - left: { de: „gang“, en: “gang” }
+            right: { de: Name des Befehls, en: name of the command }
+        distractors:
+          - { de: Kommentar, en: comment }
+        explanation:
+          de: Der Parameter steht in der Definition, der Wert beim Aufruf (das Argument) in den Klammern des Aufrufs.
+          en: The parameter is in the definition, the value in the call (the argument) in the brackets of the call.
+      - type: true-false
+        id: aufruf-ohne-wert
+        text:
+          de: "Ben ruft „gang()“ ohne Zahl auf. Er sagt: „Dann geht Kiko eben 0 Felder.“ Stimmt das?"
+          en: "Ben calls “gang()” without a number. He says: “Then Kiko just moves 0 squares.” Is that true?"
+        answer: false
+        explanation:
+          de: Der Parameter „laenge“ braucht einen Wert. Ohne ihn meldet das Programm einen Fehler.
+          en: The parameter “laenge” needs a value. Without one the program reports an error.
+  - type: section
+    id: weiter
+    title:
+      de: Rückblick
+      en: Looking back
+    blocks:
+      - type: text
+        text:
+          de: >-
+            **Frau Berg:** Euer Stand für den Tag der offenen Tür steht. Ihr habt Algorithmen beschrieben, mit Blöcken programmiert, als
+            Struktogramm, Programmablaufplan und Pseudocode aufgeschrieben, in Python getippt, von Hand ausgeführt,
+            geändert, getestet und mit Variablen, Unterprogrammen und Parametern gebaut. Am Tag der offenen Tür zeigt ihr
+            das alles. Wer mehr will: In der Werkstatt warten noch weitere Challenges.
+          en: >-
+            **Frau Berg:** Your stand for the open day is ready. You have described algorithms, programmed with blocks, written them
+            down as structograms, flowcharts and pseudocode, typed them in Python, run them by hand, changed them, tested
+            them and built them with variables, subroutines and parameters. At the open day you'll show all of it. If you
+            want more: there are more challenges waiting in the workshop.
